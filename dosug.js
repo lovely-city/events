@@ -80,7 +80,7 @@ function card(e,a){
     if(u && !/t\.me\/c\//.test(u)) links.push(`<a href="${esc(u)}" target="_blank" rel="noopener">${LBL}</a>`);
     if(EDITOR && e.s && e.p) links.push(`<a href="https://t.me/${esc(e.s)}/${esc(e.p)}" target="_blank" rel="noopener">Источник в Telegram (видно только вам) ↗</a>`);
   }
-  return `<article class="item"><div class="date">${dateCell(e,a)}</div><div style="min-width:0">
+  return `<article class="item" data-id="${esc(e.id)}"><div class="date">${dateCell(e,a)}</div><div style="min-width:0">
     <h3>${esc(e.ti)}</h3><div class="meta">${esc(e.pl)}${e.city&&!String(e.pl).includes(e.city)&&!String(e.pl).includes(cityName(e.city))?" · "+esc(cityName(e.city)):""}</div>
     <p>${esc(e.sm)}</p>
     <div class="tags">${[...tagsOf(e)].map(c=>`<span class="tag">${c==="sport"&&e.sub&&SUBS[e.sub]?SUBS[e.sub]:CATS[c]}</span>`).join("")}<span class="tag">${audT}</span>${e.pr?`<span class="tag price">${esc(e.pr)}</span>`:""}</div>
