@@ -1044,32 +1044,6 @@
 "u": "https://www.instagram.com/hunna.art/"
 },
 {
-"aud": "all",
-"cats": [
-"sport"
-],
-"city": "Дубай",
-"d": "2026-11-12",
-"en": "2026-12-06",
-"id": "ig-dubai_calendar-DfmlgGlMACH",
-"p": "",
-"pl": "Al Mamzar Park; с 07:00",
-"pr": "",
-"s": "",
-"sm": "Этап Кубка мира по триатлону среди женщин: плавание, велогонка и бег в один день; можно прийти болеть.",
-"src": "ig",
-"st": "2026-12-06",
-"status": "approved",
-"sub": "run",
-"tags": [
-"sportev",
-"weekend"
-],
-"ti": "World Triathlon Women’s Cup Dubai",
-"ty": "once",
-"u": "https://wtwc.premieronline.com/"
-},
-{
 "aud": "adults",
 "cats": [
 "adults"
@@ -1182,16 +1156,16 @@
 "adults"
 ],
 "city": "Дубай",
-"d": "2026-11-24",
+"d": "2026-12-08",
 "en": "2026-12-18",
 "id": "ig-otdeliskusstv_uae-Df4YJgllqt1",
 "p": "",
-"pl": "Cabinet of Curiosity, Al Quoz; 19:30",
+"pl": "Cabinet of Curiosity, Al Quoz; 17 и 18 декабря, 19:30",
 "pr": "300 AED + VAT до 8.12, затем 330 AED + VAT",
 "s": "",
-"sm": "Спектакль по письмам, стихам и дневникам Блока, Белого, Брюсова — с музыкой и романсами эпохи; на русском.",
+"sm": "Спектакль по письмам, стихам и дневникам Блока, Белого, Брюсова — с музыкой и романсами эпохи; на русском. Добавлена дата 17 декабря.",
 "src": "ig",
-"st": "2026-12-18",
+"st": "2026-12-17",
 "status": "approved",
 "sub": null,
 "tags": [
@@ -1200,7 +1174,7 @@
 "places"
 ],
 "ti": "«Любовь Серебряного века» — спектакль «Отдела Искусств»",
-"ty": "once",
+"ty": "range",
 "u": "https://www.instagram.com/otdeliskusstv_uae/"
 },
 {
@@ -2263,32 +2237,6 @@
 "u": "https://dubai.platinumlist.net/event-tickets/dopa-world"
 },
 {
-"aud": "adults",
-"cats": [
-"adults"
-],
-"city": "Дубай",
-"d": "2026-11-24",
-"en": "2026-12-06",
-"id": "pl-dreamspeak-at-the-junction-in-dubai",
-"p": 0,
-"pl": "The Junction, Al Quoz",
-"pr": "от 75 AED",
-"s": "pl",
-"sm": "Вечер spoken word, поэзии, музыки и искусства; на английском.",
-"src": "pl",
-"st": "2026-12-06",
-"status": "approved",
-"sub": null,
-"tags": [
-"concert",
-"hobby"
-],
-"ti": "Dreamspeak в The Junction",
-"ty": "once",
-"u": "https://dubai.platinumlist.net/event-tickets/110204/dreamspeak-at-the-junction-in-dubai"
-},
-{
 "aud": "all",
 "cats": [
 "kidsfun",
@@ -3230,32 +3178,6 @@
 {
 "aud": "all",
 "cats": [
-"adults"
-],
-"city": "Дубай",
-"d": "2026-11-10",
-"en": "2026-12-06",
-"id": "pl-samaa-festival-dubai-2026",
-"p": 0,
-"pl": "Zabeel Park Amphitheatre; с 15:00",
-"pr": "от 50 AED",
-"s": "pl",
-"sm": "Два вечера живой музыки, поэзии и историй под открытым небом; можно с детьми.",
-"src": "pl",
-"st": "2026-12-05",
-"status": "approved",
-"sub": null,
-"tags": [
-"concert",
-"weekend"
-],
-"ti": "Samaa Festival: ситар, газели и суфийская музыка",
-"ty": "range",
-"u": "https://dubai.platinumlist.net/event-tickets/109636/samaa-festival-dubai-2026"
-},
-{
-"aud": "all",
-"cats": [
 "kidsfun",
 "kidsdev"
 ],
@@ -3678,35 +3600,6 @@
 "u": "https://dubai.platinumlist.net/event-tickets/110050/sven-vath-house-rules-at-the-penthouse"
 },
 {
-"aud": "kids",
-"cats": [
-"kidsdev",
-"kidsfun"
-],
-"city": "Дубай",
-"d": "2026-11-22",
-"en": "2026-12-06",
-"id": "pl-tesla-science-show-at-toda-in-dubai",
-"p": 0,
-"pl": "Theatre of Digital Art (ToDA), Souk Madinat Jumeirah",
-"pr": "",
-"s": "pl",
-"sm": "Молнии катушки Теслы, туман из жидкого азота и опыты с участием зрителей.",
-"src": "pl",
-"st": "2026-12-05",
-"status": "approved",
-"sub": null,
-"tags": [
-"concert",
-"weekend",
-"master",
-"places"
-],
-"ti": "Tesla Science Show в ToDA",
-"ty": "range",
-"u": "https://dubai.platinumlist.net/event-tickets/109970/tesla-science-show-at-toda-in-dubai"
-},
-{
 "aud": "all",
 "cats": [
 "adults",
@@ -4071,33 +3964,6 @@
 "ti": "Подборка: где поесть пельмени",
 "ty": "venue",
 "u": ""
-},
-{
-"aud": "all",
-"cats": [
-"sport",
-"adults"
-],
-"city": "Абу-Даби",
-"d": "2026-08-24",
-"en": "2026-12-06",
-"id": "tg-dubai_petrovich-15238",
-"p": 15238,
-"pl": "Yas Marina Circuit",
-"pr": "",
-"s": "dubai_petrovich",
-"sm": "Финал сезона F1, гонка 6 декабря. Концерты Zara Larsson, Lewis Capaldi, Imagine Dragons.",
-"src": "tg",
-"st": "2026-12-03",
-"status": "approved",
-"sub": "other",
-"tags": [
-"sportev",
-"weekend"
-],
-"ti": "Formula 1: Abu Dhabi Grand Prix и концерты",
-"ty": "range",
-"u": "https://www.yasmarinacircuit.com/en/formula1"
 },
 {
 "aud": "all",
@@ -5150,34 +5016,6 @@
 "u": "https://t.me/dubai_petrovich/16207"
 },
 {
-"aud": "adults",
-"cats": [
-"adults",
-"food"
-],
-"city": "Дубай",
-"d": "2026-11-24",
-"en": "2026-12-06",
-"id": "tg-dubai_petrovich-16282",
-"p": 16282,
-"pl": "KRASOTA, Address Downtown",
-"pr": "от 1200 AED",
-"s": "dubai_petrovich",
-"sm": "Шесть историй Дубая за ужином: проекции 360° от студии Антона Ненашева и сет шефа Владимира Мухина; затем — «Щелкунчик».",
-"src": "tg",
-"st": "2026-11-20",
-"status": "approved",
-"sub": null,
-"tags": [
-"concert",
-"date",
-"places"
-],
-"ti": "Imaginary Dubai — иммерсивный гастротеатр KRASOTA",
-"ty": "range",
-"u": "https://t.me/dubai_petrovich/16282"
-},
-{
 "aud": "all",
 "cats": [
 "adults"
@@ -6199,34 +6037,6 @@
 {
 "aud": "all",
 "cats": [
-"adults",
-"kidsfun"
-],
-"city": "Дубай",
-"d": "2026-10-19",
-"en": "2026-12-06",
-"id": "tg-dubaidecode-2925",
-"p": 2925,
-"pl": "Dubai Opera, сеансы 14:00, 19:00, 20:00",
-"pr": "495–1250 AED",
-"s": "dubaidecode",
-"sm": "Постановка Григоровича с оркестром Большого. Билеты быстро раскупают.",
-"src": "tg",
-"st": "2026-12-04",
-"status": "approved",
-"sub": null,
-"tags": [
-"newyear",
-"concert",
-"expo"
-],
-"ti": "Большой балет: «Щелкунчик»",
-"ty": "range",
-"u": "https://www.dubaiopera.com/en/events/ballet/the-nutcracker"
-},
-{
-"aud": "all",
-"cats": [
 "other",
 "adults"
 ],
@@ -6718,33 +6528,6 @@
 "ti": "Sheikh Zayed Festival",
 "ty": "venue",
 "u": "https://www.khaleejtimes.com/uae/fireworks-laser-show-abu-dhabi-sheikh-zayed-festival-kick-off-october-30"
-},
-{
-"aud": "adults",
-"cats": [
-"adults"
-],
-"city": "Абу-Даби",
-"d": "2026-11-01",
-"en": "2026-12-06",
-"id": "tg-dubaitop777-9541",
-"p": 9541,
-"pl": "Saadiyat Grove Experience Centre, Abu Dhabi",
-"pr": "бесплатно",
-"s": "dubaitop777",
-"sm": "Бесплатная выставка перед аукционом: работы Энди Уорхола, Клода Моне и пионеров современного искусства ОАЭ.",
-"src": "tg",
-"st": "2026-12-04",
-"status": "approved",
-"sub": null,
-"tags": [
-"expo",
-"weekend",
-"hobby"
-],
-"ti": "Sotheby's Collectors' Week: Warhol и Monet",
-"ty": "range",
-"u": "https://t.me/dubaitop777/9541"
 },
 {
 "aud": "adults",
@@ -7767,62 +7550,6 @@
 "status": "approved"
 },
 {
-"id": "mu-aft-adventures-317450145",
-"ti": "Поход Wadi Naqab — Koob Canyon",
-"st": "2026-12-06",
-"en": "2026-12-06",
-"pl": "Wadi Naqab, Ras Al Khaimah; 07:30",
-"pr": "",
-"sm": "Маршрут по каньону с AFT Adventures.",
-"tags": [
-"sport",
-"weekend",
-"places",
-"games"
-],
-"cats": [
-"sport"
-],
-"aud": "adults",
-"u": "https://www.meetup.com/aft-adventures/events/317450145/",
-"src": "mu",
-"s": "",
-"p": "",
-"sub": "outdoor",
-"ty": "once",
-"city": "Дубай",
-"d": "2026-11-26",
-"status": "approved"
-},
-{
-"id": "mu-aft-adventures-317581209",
-"ti": "Поход Wadi Abadillah с AFT",
-"st": "2026-12-06",
-"en": "2026-12-06",
-"pl": "Wadi Abadillah; 08:00",
-"pr": "",
-"sm": "Маршрут по вади с AFT Adventures.",
-"tags": [
-"sport",
-"weekend",
-"places",
-"games"
-],
-"cats": [
-"sport"
-],
-"aud": "adults",
-"u": "https://www.meetup.com/aft-adventures/events/317581209/",
-"src": "mu",
-"s": "",
-"p": "",
-"sub": "outdoor",
-"ty": "once",
-"city": "Дубай",
-"d": "2026-11-26",
-"status": "approved"
-},
-{
 "id": "mu-bibliophiles-dubai-book-club-316827750",
 "ti": "Книжный клуб: «Грозовой перевал»",
 "st": "2026-12-13",
@@ -7921,87 +7648,6 @@
 ],
 "aud": "adults",
 "u": "https://www.instagram.com/bookendsae/",
-"src": "mu",
-"s": "",
-"p": "",
-"sub": null,
-"ty": "once",
-"city": "Дубай",
-"d": "2026-11-26",
-"status": "approved"
-},
-{
-"id": "mu-dubai-booze-book-babes-317513120",
-"ti": "Книжный клуб: «Alchemised»",
-"st": "2026-12-06",
-"en": "2026-12-06",
-"pl": "Дубай, место сообщают после записи; 19:00",
-"pr": "",
-"sm": "Обсуждение книги за бокалом. На английском.",
-"tags": [
-"hobby",
-"weekend",
-"games"
-],
-"cats": [
-"adults"
-],
-"aud": "adults",
-"u": "https://www.meetup.com/dubai-booze-book-babes/events/317513120/",
-"src": "mu",
-"s": "",
-"p": "",
-"sub": null,
-"ty": "once",
-"city": "Дубай",
-"d": "2026-11-26",
-"status": "approved"
-},
-{
-"id": "mu-dubai-women-s-art-club-paint-317449444",
-"ti": "Paint, Sip & Reconnect — рисование для женщин",
-"st": "2026-12-06",
-"en": "2026-12-06",
-"pl": "Starbucks, Spinneys; 10:30",
-"pr": "50 AED",
-"sm": "Рисование и скетчинг за кофе; материалы включены. Только для женщин.",
-"tags": [
-"master",
-"weekend",
-"games"
-],
-"cats": [
-"adults"
-],
-"aud": "adults",
-"u": "https://www.meetup.com/dubai-women-s-art-club-paint-sketch-art-therapy/events/317449444/",
-"src": "mu",
-"s": "",
-"p": "",
-"sub": null,
-"ty": "once",
-"city": "Дубай",
-"d": "2026-11-26",
-"status": "approved"
-},
-{
-"id": "mu-dubai-women-s-art-club-paint-317449541",
-"ti": "Paint your Mood — рисование для женщин",
-"st": "2026-12-06",
-"en": "2026-12-06",
-"pl": "Raw Coffee Company; 10:30",
-"pr": "65 AED",
-"sm": "Рисование и скетчинг за кофе; материалы включены. Только для женщин.",
-"tags": [
-"master",
-"weekend",
-"games"
-],
-"cats": [
-"adults"
-],
-"aud": "adults",
-"u": "https://www.meetup.com/dubai-women-s-art-club-paint-sketch-art-therapy/events/317449541/",
 "src": "mu",
 "s": "",
 "p": "",
@@ -9070,33 +8716,6 @@
 "status": "approved"
 },
 {
-"id": "ig-otdeliskusstv_uae-DgNTA0dxNdF",
-"ti": "«Christian Dior: цветочная революция» — арт-лекция",
-"st": "2026-12-06",
-"en": "2026-12-06",
-"pl": "Babushka, JBR; 13:00",
-"pr": "190 AED + VAT до 1.12, затем 210 AED + VAT",
-"sm": "Цветы в живописи, сады Гранвиля и почему коллекции Dior похожи на букеты. На русском.",
-"tags": [
-"hobby",
-"weekend",
-"expo"
-],
-"cats": [
-"adults"
-],
-"aud": "adults",
-"u": "https://www.instagram.com/otdeliskusstv_uae/",
-"src": "ig",
-"s": "otdeliskusstv_uae",
-"p": "",
-"sub": null,
-"ty": "once",
-"city": "Дубай",
-"d": "2026-11-28",
-"status": "approved"
-},
-{
 "id": "ig-paletteparty.ae-DgP2Fl3RZCT",
 "ti": "The 2027 Vision Edit — мастер-класс по доске желаний",
 "st": "2026-12-12",
@@ -9225,32 +8844,6 @@
 "ty": "once",
 "city": "Дубай",
 "d": "2026-11-28",
-"status": "approved"
-},
-{
-"id": "tg-dubaitop777-9711",
-"ti": "Бесплатный вход в Riverland Dubai ко Дню Союза",
-"st": "2026-12-02",
-"en": "2026-12-06",
-"pl": "Riverland Dubai, Dubai Parks and Resorts",
-"pr": "бесплатно, по предварительной регистрации",
-"sm": "Тематический бульвар Riverland открыт бесплатно на национальные праздники; нужно заранее зарегистрироваться.",
-"tags": [
-"places"
-],
-"cats": [
-"kidsfun",
-"adults"
-],
-"aud": "all",
-"u": "https://t.me/dubaitop777/9711",
-"src": "tg",
-"s": "dubaitop777",
-"p": 9711,
-"sub": null,
-"ty": "range",
-"city": "Дубай",
-"d": "2026-12-01",
 "status": "approved"
 },
 {
@@ -9546,31 +9139,6 @@
 "status": "approved"
 },
 {
-"id": "mu-adventure-partners-317629346",
-"ti": "Закатный поход и кемпинг на пляже в Хорфаккане",
-"st": "2026-12-05",
-"en": "2026-12-06",
-"pl": "Khorfakkan",
-"pr": "",
-"sm": "Поход на закате и ночёвка в палатках на пляже.",
-"tags": [
-"sport"
-],
-"cats": [
-"sport"
-],
-"aud": "adults",
-"u": "https://www.meetup.com/adventure-partners/events/317629346/",
-"src": "mu",
-"s": "",
-"p": "",
-"sub": "outdoor",
-"ty": "range",
-"city": "Дубай",
-"d": "2026-12-01",
-"status": "approved"
-},
-{
 "id": "mu-aft-adventures-317616133",
 "ti": "Wadi Bih — «Затерянная деревня»",
 "st": "2026-12-12",
@@ -9706,33 +9274,6 @@
 "status": "approved"
 },
 {
-"id": "mu-dubai-women-s-art-club-pai-317640313",
-"ti": "Мастер-класс рисования для мам и детей",
-"st": "2026-12-06",
-"en": "2026-12-06",
-"pl": "Paragone by Roasters; 11:00",
-"pr": "75 AED",
-"sm": "Совместное творчество для мам с детьми.",
-"tags": [
-"master",
-"weekend",
-"places"
-],
-"cats": [
-"kidsfun"
-],
-"aud": "all",
-"u": "https://www.meetup.com/dubai-women-s-art-club-paint-sketch-art-therapy/events/317640313/",
-"src": "mu",
-"s": "",
-"p": "",
-"sub": null,
-"ty": "once",
-"city": "Дубай",
-"d": "2026-12-01",
-"status": "approved"
-},
-{
 "id": "mu-exploring-socialising-for-a-317642532",
 "ti": "Наблюдение за звёздами в Al Quaa",
 "st": "2027-01-09",
@@ -9749,33 +9290,6 @@
 ],
 "aud": "adults",
 "u": "https://www.meetup.com/exploring-socialising-for-all-dubai/events/317642532/",
-"src": "mu",
-"s": "",
-"p": "",
-"sub": null,
-"ty": "once",
-"city": "Дубай",
-"d": "2026-12-01",
-"status": "approved"
-},
-{
-"id": "mu-hikeout-adventures-317647616",
-"ti": "Yallah Bowling в Dubai Bowling Centre",
-"st": "2026-12-06",
-"en": "2026-12-06",
-"pl": "Dubai International Bowling Centre, Al Mamzar; 21:00",
-"pr": "",
-"sm": "Воскресный боулинг в компании.",
-"tags": [
-"games",
-"sport",
-"weekend"
-],
-"cats": [
-"adults"
-],
-"aud": "adults",
-"u": "https://www.meetup.com/hikeout-adventures/events/317647616/",
 "src": "mu",
 "s": "",
 "p": "",
@@ -11884,6 +11398,654 @@
 "ty": "range",
 "city": "Дубай",
 "d": "2026-12-07",
+"status": "approved"
+},
+{
+"id": "tg-dubaitop777-9741",
+"ti": "Рождество в Global Village: зажжение ёлки 9 декабря и праздники до 30 декабря",
+"st": "2026-12-09",
+"en": "2026-12-30",
+"pl": "Global Village; 9.12: шоу дронов в 19:00, фейерверк в 19:30",
+"pr": "",
+"sm": "Церемония зажжения одной из самых высоких ёлок ОАЭ, парад Санты и его помощников; затем рождественская и новогодняя программа до 30 декабря.",
+"tags": [
+"newyear",
+"places"
+],
+"cats": [
+"kidsfun",
+"adults"
+],
+"aud": "all",
+"u": "https://t.me/dubaitop777/9741",
+"src": "tg",
+"s": "dubaitop777",
+"p": 9741,
+"sub": null,
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved"
+},
+{
+"id": "tg-dubaidecode-3023",
+"ti": "Winter Wonderland в Al Barari: снежки, Санта и парад",
+"st": "2026-12-11",
+"en": "2026-12-13",
+"pl": "The Bay Lawn, Al Barari (напротив Global Village); 15:00–21:00, с бассейном — с 12:00",
+"pr": "взрослый + ребёнок 199 AED, взрослый 89 AED; с бассейном 279 / 149 AED",
+"sm": "Домик Санты, рождественский парад, зона для снежков и горка, мастер-класс по пряничным домикам, ярмарка и фуд-зона.",
+"tags": [
+"newyear",
+"master",
+"weekend"
+],
+"cats": [
+"kidsfun"
+],
+"aud": "all",
+"u": "https://t.me/dubaidecode/3023",
+"src": "tg",
+"s": "dubaidecode",
+"p": 3023,
+"sub": null,
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved"
+},
+{
+"id": "tg-c2053986524-2516-1",
+"ti": "Воркшоп по керамике: лепка из пластов",
+"st": "2026-12-11",
+"en": "2026-12-11",
+"pl": "The Workshop Dubai; 16:00–18:00",
+"pr": "367,5 AED, материалы включены",
+"sm": "Два часа с глиной: уходите с собственной чашкой или тарелкой.",
+"tags": [
+"master",
+"hobby",
+"weekend"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.theworkshopdubai.com/events-1",
+"src": "tg",
+"s": "c/2053986524",
+"p": 2516,
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved"
+},
+{
+"id": "tg-c2053986524-2516-2",
+"ti": "Fujifilm Short Film Festival в Cinema Akil",
+"st": "2026-12-12",
+"en": "2026-12-12",
+"pl": "Cinema Akil, Alserkal Avenue; 14:00–18:00",
+"pr": "",
+"sm": "Короткометражки молодых режиссёров с Ближнего Востока, из Африки и Центральной Азии: игровое, документальное и экспериментальное кино.",
+"tags": [
+"expo",
+"hobby",
+"weekend"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://ma.to/event/fujifilm-short-film-festival-12-dec-2026",
+"src": "tg",
+"s": "c/2053986524",
+"p": 2516,
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved"
+},
+{
+"id": "tg-c2053986524-2516-3",
+"ti": "«The Sky Held It, The Earth Remembered» в Ishara Art Foundation",
+"st": "2026-12-08",
+"en": "2026-12-15",
+"pl": "Ishara Art Foundation, Alserkal Avenue",
+"pr": "",
+"sm": "Фото, видео и инсталляции трёх художников из Пакистана, Индии и Бангладеш о том, как земля, вода и небо хранят память. Последняя неделя.",
+"tags": [
+"expo",
+"places"
+],
+"cats": [
+"adults"
+],
+"aud": "all",
+"u": "https://www.gulftoday.ae/culture/2026/08/31/man-roasts-nature-toasts-ishara-art-foundation-show-pays-tribute",
+"src": "tg",
+"s": "c/2053986524",
+"p": 2516,
+"sub": null,
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved"
+},
+{
+"id": "tg-c3051419488-2502",
+"ti": "King of the court C/D+ в Rise Padel (LUNA PADEL)",
+"st": "2026-12-09",
+"en": "2026-12-09",
+"pl": "Rise Padel; 13:00–14:30",
+"pr": "120 AED",
+"sm": "Дневной «король корта» от LUNA PADEL; победителю — банка новых мячей, вода включена.",
+"tags": [
+"sport",
+"games"
+],
+"cats": [
+"sport"
+],
+"aud": "adults",
+"u": "",
+"src": "tg",
+"s": "c/3051419488",
+"p": 2502,
+"sub": "padel",
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved"
+},
+{
+"id": "tg-padel_club-45869",
+"ti": "King D/D+ в Padel Pro, 8 декабря",
+"st": "2026-12-08",
+"en": "2026-12-08",
+"pl": "Padel Pro; 20:30–22:00",
+"pr": "120 AED",
+"sm": "«Король корта» для начинающих на 12 игроков.",
+"tags": [
+"sport",
+"games"
+],
+"cats": [
+"sport"
+],
+"aud": "adults",
+"u": "https://t.me/PadelClubUAEBot",
+"src": "tg",
+"s": "padel_club",
+"p": 45869,
+"sub": "padel",
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved"
+},
+{
+"id": "pl-vorovaiki-v-harats-republic-v-dubae",
+"ti": "«Воровайки» в Harat’s Republic",
+"st": "2027-01-23",
+"en": "2027-01-23",
+"pl": "Harat’s Republic, Business Bay",
+"pr": "от 300 AED",
+"sm": "Концерт с хитами 2000-х.",
+"tags": [
+"concert",
+"weekend"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://dubai.platinumlist.net/event-tickets/110422/vorovaiki-v-harats-republic-v-dubae",
+"src": "pl",
+"s": "pl",
+"p": 0,
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved"
+},
+{
+"id": "ig-dubai_womensclub-DgpazBiDSVm",
+"ti": "Рождественская вечеринка на яхте: пилатес, икра и Санта (женский клуб EVA)",
+"st": "2026-12-20",
+"en": "2026-12-20",
+"pl": "Яхта, Дубай; 16:00",
+"pr": "",
+"sm": "Пилатес на палубе, рождественские моктейли, диджей, икра, Санта на борту, подарки и массаж. Только для женщин.",
+"tags": [
+"newyear",
+"weekend",
+"games"
+],
+"cats": [
+"sport",
+"yoga"
+],
+"aud": "adults",
+"u": "https://womensclubeva.com/",
+"src": "ig",
+"s": "dubai_womensclub",
+"p": "",
+"sub": "yoga",
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved"
+},
+{
+"id": "mu-adventure-emarat-317737458",
+"ti": "Hatta Heights — бесплатный утренний поход",
+"st": "2026-12-12",
+"en": "2026-12-12",
+"pl": "Hatta; 6:30",
+"pr": "бесплатно",
+"sm": "Утренний маршрут по горам Хатты с Adventure Eagles.",
+"tags": [
+"sport",
+"weekend",
+"places"
+],
+"cats": [
+"sport"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/adventure-emarat/events/317737458/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "outdoor",
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved"
+},
+{
+"id": "mu-adventure-emarat-317738148",
+"ti": "Hatta After Dark — бесплатный кемпинг со звёздами",
+"st": "2026-12-12",
+"en": "2026-12-13",
+"pl": "Hatta; сбор в 15:30",
+"pr": "бесплатно",
+"sm": "Ночёвка в горах и наблюдение за звёздами.",
+"tags": [
+"sport",
+"places",
+"weekend"
+],
+"cats": [
+"sport"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/adventure-emarat/events/317738148/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "outdoor",
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved"
+},
+{
+"id": "mu-alpinetrekkers-317735693",
+"ti": "Лёгкий поход Hatta Signboard",
+"st": "2026-12-12",
+"en": "2026-12-12",
+"pl": "Hatta; 14:00",
+"pr": "",
+"sm": "Маршрут для начинающих (2/10).",
+"tags": [
+"sport",
+"weekend",
+"places"
+],
+"cats": [
+"sport"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/alpinetrekkers/events/317735693/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "outdoor",
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved"
+},
+{
+"id": "mu-alpinetrekkers-317735552",
+"ti": "Red Wall и деревня Sanet — кольцевой поход",
+"st": "2026-12-13",
+"en": "2026-12-13",
+"pl": "Red Wall / Sanet, Hatta; 8:00",
+"pr": "",
+"sm": "Маршрут уровня 3–4 из 10 для начинающих и среднего уровня.",
+"tags": [
+"sport",
+"weekend",
+"places"
+],
+"cats": [
+"sport"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/alpinetrekkers/events/317735552/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "outdoor",
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved"
+},
+{
+"id": "mu-uae-outdoor-enthusiasts-317735183",
+"ti": "Закатный поход в Хатте",
+"st": "2026-12-13",
+"en": "2026-12-13",
+"pl": "Hatta; 17:00",
+"pr": "",
+"sm": "Лёгкий подъём к закату.",
+"tags": [
+"sport",
+"weekend",
+"places"
+],
+"cats": [
+"sport"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/uae-outdoor-enthusiasts-meetup/events/317735183/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "outdoor",
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved"
+},
+{
+"id": "mu-dubai-explorers-hatta-sunrise",
+"ti": "Рассветный поход в Хатте по вторникам",
+"st": "2026-12-08",
+"en": "2027-03-01",
+"pl": "Hatta; вт 7:00",
+"pr": "",
+"sm": "Лёгкий подъём на рассвете с группой Dubai Explorers.",
+"tags": [
+"sport",
+"places"
+],
+"cats": [
+"sport"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/dubai-explorers/events/317458624/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "outdoor",
+"ty": "recurring",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved",
+"wd": [
+2
+]
+},
+{
+"id": "mu-jbr-run-pilates-club-wed",
+"ti": "JBR Run & Pilates Club по средам",
+"st": "2026-12-09",
+"en": "2027-03-01",
+"pl": "Зелёная зона у пляжа JBR; ср 7:00",
+"pr": "",
+"sm": "Пробежка и пилатес на свежем воздухе у моря.",
+"tags": [
+"sport"
+],
+"cats": [
+"sport",
+"yoga"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/jbr-run-pilates-club/events/317683145/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "run",
+"ty": "recurring",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved",
+"wd": [
+3
+]
+},
+{
+"id": "mu-meetup-group-bomogotl-tue",
+"ti": "Вечер настольных игр в Lokmet Gibran по вторникам",
+"st": "2026-12-08",
+"en": "2027-03-01",
+"pl": "Lokmet Gibran; вт 19:00",
+"pr": "",
+"sm": "Настольные игры и общение; правила объясняют на месте.",
+"tags": [
+"games",
+"places"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/meetup-group-bomogotl/events/317673808/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "recurring",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved",
+"wd": [
+2
+]
+},
+{
+"id": "mu-dice-divergence-dubai-317688001",
+"ti": "Вечер настолок для нейроотличных людей",
+"st": "2026-12-09",
+"en": "2026-12-09",
+"pl": "tile Board Game Cafe; 19:00",
+"pr": "",
+"sm": "Спокойный вечер настольных игр для нейроотличных людей и всех, кому важна дружелюбная атмосфера.",
+"tags": [
+"games"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/dice-divergence-dubai/events/317688001/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved"
+},
+{
+"id": "mu-dxb-dance-317673694",
+"ti": "Урок афробитс в MOOV",
+"st": "2026-12-08",
+"en": "2026-12-08",
+"pl": "MOOV Dance & Fitness Center; 19:00",
+"pr": "",
+"sm": "Энергичный танцевальный урок для любого уровня.",
+"tags": [
+"sport",
+"hobby",
+"master"
+],
+"cats": [
+"sport"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/dxb-dance/events/317673694/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "dance",
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved"
+},
+{
+"id": "mu-dxb-dance-317686104",
+"ti": "Латино-вечеринка на яхте, рождественский выпуск",
+"st": "2026-12-12",
+"en": "2026-12-12",
+"pl": "Dubai Creek Harbour; 16:30",
+"pr": "",
+"sm": "Сальса, бачата и рождественская атмосфера на борту.",
+"tags": [
+"concert",
+"newyear",
+"weekend",
+"places"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/dxb-dance/events/317686104/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "dance",
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved"
+},
+{
+"id": "mu-art-and-creativity-group-317735444",
+"ti": "Курс вышивки, 4 недели",
+"st": "2026-12-19",
+"en": "2026-12-19",
+"pl": "Late Lounge; 14:00",
+"pr": "платно",
+"sm": "Курс для тех, кто хочет дойти до законченной работы; старт 19 декабря.",
+"tags": [
+"master",
+"hobby",
+"weekend"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/art-and-creativity-group/events/317735444/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved"
+},
+{
+"id": "mu-meetup-group-djikkzgu-317744311",
+"ti": "Reading Room — чтение и разговоры в кафе",
+"st": "2026-12-13",
+"en": "2026-12-13",
+"pl": "Friends Avenue Café; 14:00",
+"pr": "",
+"sm": "Каждый читает свою книгу, потом общение.",
+"tags": [
+"hobby",
+"weekend",
+"games"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/meetup-group-djikkzgu/events/317744311/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved"
+},
+{
+"id": "mu-moms-in-dubai-317669976",
+"ti": "Кофе для мам с малышами в Magic Planet",
+"st": "2026-12-08",
+"en": "2026-12-08",
+"pl": "Magic Planet, Wafi Mall; 13:00",
+"pr": "",
+"sm": "Встреча мам с малышами: кофе и знакомства, пока дети играют.",
+"tags": [
+"games"
+],
+"cats": [
+"kidsfun"
+],
+"aud": "all",
+"u": "https://www.meetup.com/moms-in-dubai/events/317669976/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-08",
+"status": "approved"
+},
+{
+"id": "mu-hardwired-collective-317725595",
+"ti": "Hardwired Collective — встреча креативщиков и художников",
+"st": "2026-12-12",
+"en": "2026-12-12",
+"pl": "Cotti Coffee, рядом с Geant; 19:30",
+"pr": "",
+"sm": "Знакомства и разговоры для художников и людей творческих профессий.",
+"tags": [
+"hobby",
+"games",
+"weekend"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/naming-in-process-too-fun-to-decide/events/317725595/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-08",
 "status": "approved"
 }
 ]

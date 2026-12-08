@@ -182,10 +182,6 @@
 "ti": "Round-up: where to eat pelmeni (dumplings)",
 "sm": "L’ETO, Roll & Boil by Lepim i Varim, Pechka, Babushka and more"
 },
-"tg-dubai_petrovich-15238": {
-"ti": "Formula 1: Abu Dhabi Grand Prix and concerts",
-"sm": "The F1 season finale, race on 6 December. Concerts by Zara Larsson, Lewis Capaldi and Imagine Dragons."
-},
 "tg-dubai_petrovich-15254": {
 "ti": "Round-up: where to get ice cream",
 "sm": "La Romana dal 1947, Massimo Gelato and more — from pistachio to dates and karak.",
@@ -427,11 +423,6 @@
 "ti": "Icons of Porsche — car festival",
 "sm": "1,000+ Porsches, art installations, live music, family zones and food courts. Tickets are sold per day.",
 "pr": "12+: 85 AED, under 12 free"
-},
-"tg-dubaidecode-2925": {
-"ti": "Bolshoi Ballet: “The Nutcracker”",
-"sm": "Grigorovich's production with the Bolshoi orchestra. Tickets sell fast.",
-"pl": "Dubai Opera, shows at 14:00, 19:00, 20:00"
 },
 "tg-dubaidecode-2929-2": {
 "ti": "Beach Canteen — food festival on the beach",
@@ -830,10 +821,6 @@
 "sm": "Russian-speaking club: scheduled games (Mafia, D&D, Cashflow, Catan), a YouTube Academy, holiday camps and birthday parties.",
 "pl": "Dubai Hills, Palm Jumeirah, Creek Harbour"
 },
-"tg-dubaitop777-9541": {
-"sm": "Free pre-auction exhibition: works by Andy Warhol, Claude Monet and pioneers of UAE modern art.",
-"pr": "free"
-},
 "gm-adventure-hq-climbing": {
 "ti": "Adventure HQ — climbing wall",
 "sm": "Climbing wall and rope zones at Adventure Zone, 10:00–22:00.",
@@ -1211,12 +1198,6 @@
 "pl": "Bla Bla by McGettigan's, JBR; from 12:00",
 "pr": "from 99 AED"
 },
-"pl-samaa-festival-dubai-2026": {
-"ti": "Samaa Festival: sitar, ghazals and Sufi music",
-"sm": "Two evenings of live music, poetry and storytelling in the open air; family-friendly.",
-"pl": "Zabeel Park Amphitheatre; from 15:00",
-"pr": "from 50 AED"
-},
 "pl-soul-of-cavo-featuring-chamos-live-in-dubai": {
 "pr": "from 150 AED"
 },
@@ -1319,10 +1300,6 @@
 "dn-2026-11-14-vagabond": {
 "ti": "Vagabond: Adam Ten at Surf Club",
 "sm": "Adam Ten plays house, funk and psychedelic sounds; also Kaytek vs Baron, Miss Rich and Versa."
-},
-"ig-dubai_calendar-DfmlgGlMACH": {
-"sm": "A stage of the women's Triathlon World Cup: swimming, cycling and running in one day; come and cheer.",
-"pl": "Al Mamzar Park; from 07:00"
 },
 "mu-badminton-for-all": {
 "ti": "Badminton For All: Thursday badminton in Jumeirah",
@@ -1917,12 +1894,6 @@
 "pl": "The Agenda, Dubai Media City",
 "pr": "from 350 AED"
 },
-"pl-tesla-science-show-at-toda-in-dubai": {
-"ti": "Tesla Science Show at ToDA",
-"sm": "Tesla-coil lightning, liquid-nitrogen fog and hands-on experiments with the audience.",
-"pl": "Theatre of Digital Art (ToDA), Souk Madinat Jumeirah",
-"pr": ""
-},
 "pl-the-fridge-presents-the-big-christmas-sing-vol-ii-in-dubai": {
 "ti": "The Big Christmas Sing Vol. II at The Fridge",
 "sm": "Festive songs and live choral performances — sing along.",
@@ -2073,12 +2044,6 @@
 "pl": "Nad Al Sheba, off Dubai Al Ain Road; daily 08:00–00:00",
 "pr": "free entry"
 },
-"tg-dubai_petrovich-16282": {
-"ti": "Imaginary Dubai — immersive gastro-theatre at KRASOTA",
-"sm": "Six stories of Dubai over dinner: 360° projections by Anton Nenashev’s studio and a menu by chef Vladimir Mukhin; then The Nutcracker.",
-"pl": "KRASOTA, Address Downtown",
-"pr": "from 1200 AED"
-},
 "tg-c2053986524-2508": {
 "ti": "Intro to Figure Drawing at Tashkeel",
 "sm": "Three hours of academic figure drawing: graphite, Conté and chalk.",
@@ -2097,12 +2062,6 @@
 "pl": "Emirates International School, Jumeirah",
 "pr": "from 125 AED"
 },
-"pl-dreamspeak-at-the-junction-in-dubai": {
-"ti": "Dreamspeak at The Junction",
-"sm": "An evening of spoken word, poetry, music and art; in English.",
-"pl": "The Junction, Al Quoz",
-"pr": "from 75 AED"
-},
 "pl-love-improvised-at-the-junction-in-dubai": {
 "ti": "Love, Improvised — unscripted rom-com",
 "sm": "A romantic comedy with no script, guided by the audience; in English.",
@@ -2111,8 +2070,8 @@
 },
 "ig-otdeliskusstv_uae-Df4YJgllqt1": {
 "ti": "“Silver Age Love” — a play by Otdel Iskusstv",
-"sm": "A play based on the letters, poems and diaries of Blok, Bely and Bryusov, with music and romances of the era; in Russian.",
-"pl": "Cabinet of Curiosity, Al Quoz; 19:30",
+"sm": "A play based on the letters, poems and diaries of Blok, Bely and Bryusov, with music and romances of the era; in Russian. Extra date added: 17 December.",
+"pl": "Cabinet of Curiosity, Al Quoz; 17 and 18 December, 19:30",
 "pr": "300 AED + VAT until 8 Dec, then 330 AED + VAT"
 },
 "ig-dubai_womensclub-DgGUzdYNCoF": {
@@ -2234,16 +2193,6 @@
 "sm": "Group speed intervals.",
 "pl": "Zabeel Park, Gate 1; 19:30"
 },
-"mu-aft-adventures-317450145": {
-"ti": "Wadi Naqab — Koob Canyon hike",
-"sm": "A canyon route with AFT Adventures.",
-"pl": "Wadi Naqab, Ras Al Khaimah; 07:30"
-},
-"mu-aft-adventures-317581209": {
-"ti": "Wadi Abadillah hike with AFT",
-"sm": "A wadi route with AFT Adventures.",
-"pl": "Wadi Abadillah; 08:00"
-},
 "mu-bibliophiles-dubai-book-club-316827750": {
 "ti": "Book club: “Wuthering Heights”",
 "sm": "Discussing Emily Brontë’s novel. In English.",
@@ -2279,27 +2228,10 @@
 "sm": "Dinner with new people.",
 "pl": "Dubai, venue shared after sign-up; 19:00"
 },
-"mu-dubai-booze-book-babes-317513120": {
-"ti": "Book club: “Alchemised”",
-"sm": "Discussing the book over a glass. In English.",
-"pl": "Dubai, venue shared after sign-up; 19:00"
-},
 "mu-dubai-food-lovers-317514746": {
 "ti": "Coffee Connect",
 "sm": "A cosy evening over coffee.",
 "pl": "Dubai, venue shared after sign-up; 19:00"
-},
-"mu-dubai-women-s-art-club-paint-317449444": {
-"ti": "Paint, Sip & Reconnect",
-"sm": "Painting and sketching over coffee; materials included. Women only.",
-"pl": "Starbucks, Spinneys; 10:30",
-"pr": "50 AED"
-},
-"mu-dubai-women-s-art-club-paint-317449541": {
-"ti": "Paint your Mood",
-"sm": "Painting and sketching over coffee; materials included. Women only.",
-"pl": "Raw Coffee Company; 10:30",
-"pr": "65 AED"
 },
 "mu-dubai-yoga-meditation-group-317327267": {
 "ti": "Kundalini yoga at Kite Beach on Fridays",
@@ -2531,12 +2463,6 @@
 "pl": "Marriott Marquis Dubai",
 "pr": "from 245 AED"
 },
-"ig-otdeliskusstv_uae-DgNTA0dxNdF": {
-"ti": "“Christian Dior: A Floral Revolution” — art lecture",
-"sm": "Flowers in painting, the gardens of Granville and why Dior collections look like bouquets. In Russian.",
-"pl": "Babushka, JBR; 13:00",
-"pr": "190 AED + VAT until 1.12, then 210 AED + VAT"
-},
 "ig-paletteparty.ae-DgP2Fl3RZCT": {
 "ti": "The 2027 Vision Edit — vision board workshop",
 "sm": "Create your 2027 vision board: all materials and a drink included, no art skills needed. 18+.",
@@ -2562,12 +2488,6 @@
 "ti": "Book Cellar club: “The Body Keeps the Score”",
 "sm": "Discussing Bessel van der Kolk’s book. In English.",
 "pl": "Dubai, venue shared after sign-up; 19:30"
-},
-"tg-dubaitop777-9711": {
-"ti": "Free entry to Riverland Dubai for National Day",
-"sm": "The Riverland themed boulevard is free during the national holidays; register in advance.",
-"pl": "Riverland Dubai, Dubai Parks and Resorts",
-"pr": "free, advance registration"
 },
 "pl-nye-the-final-slope": {
 "ti": "The Final Slope — alpine-style New Year’s Eve",
@@ -2629,12 +2549,6 @@
 "pl": "Bookends, Digital Park A3, Dubai Silicon Oasis",
 "pr": ""
 },
-"mu-adventure-partners-317629346": {
-"ti": "Sunset hike and beach camping in Khorfakkan",
-"sm": "Sunset hike and an overnight in tents on the beach.",
-"pl": "Khorfakkan",
-"pr": ""
-},
 "mu-aft-adventures-317616133": {
 "ti": "Wadi Bih — Lost Village",
 "sm": "Beginner route (3/10) with AFT Adventures.",
@@ -2665,22 +2579,10 @@
 "pl": "DecodeYou Healing Institute, Mardoof Building, office 208; 19:00",
 "pr": ""
 },
-"mu-dubai-women-s-art-club-pai-317640313": {
-"ti": "Mums & Kids painting workshop",
-"sm": "Creative time together for mums and children.",
-"pl": "Paragone by Roasters; 11:00",
-"pr": "75 AED"
-},
 "mu-exploring-socialising-for-a-317642532": {
 "ti": "Stargazing at Al Quaa",
 "sm": "Night trip to the Al Quaa desert, one of the best stargazing spots in the UAE.",
 "pl": "Al Quaa, Abu Dhabi; 22:00",
-"pr": ""
-},
-"mu-hikeout-adventures-317647616": {
-"ti": "Yallah Bowling at Dubai Bowling Centre",
-"sm": "Sunday bowling with company.",
-"pl": "Dubai International Bowling Centre, Al Mamzar; 21:00",
 "pr": ""
 },
 "dn-bagatelle-joie-de-vivre": {
@@ -3149,6 +3051,150 @@
 "ti": "School of Life: 31 creative sessions on Emirati identity",
 "sm": "December programme of workshops and classes; registration required.",
 "pl": "Dubai Culture venues",
+"pr": ""
+},
+"tg-dubaitop777-9741": {
+"ti": "Christmas at Global Village: tree lighting on 9 December and festivities until 30 December",
+"sm": "Lighting of one of the tallest Christmas trees in the UAE and a parade of Santa and his helpers, then a Christmas and New Year programme until 30 December.",
+"pl": "Global Village; 9.12: drone show at 19:00, fireworks at 19:30",
+"pr": ""
+},
+"tg-dubaidecode-3023": {
+"ti": "Winter Wonderland at Al Barari: snowball fights, Santa and a parade",
+"sm": "Santa’s house, a Christmas parade, a snowball zone and slide, a gingerbread house workshop, a market and food area.",
+"pl": "The Bay Lawn, Al Barari (opposite Global Village); 15:00–21:00, with pool from 12:00",
+"pr": "adult + child 199 AED, adult 89 AED; with pool 279 / 149 AED"
+},
+"tg-c2053986524-2516-1": {
+"ti": "Ceramics workshop: slab building",
+"sm": "Two hours with clay: leave with your own cup or plate.",
+"pl": "The Workshop Dubai; 16:00–18:00",
+"pr": "367.5 AED, materials included"
+},
+"tg-c2053986524-2516-2": {
+"ti": "Fujifilm Short Film Festival at Cinema Akil",
+"sm": "Short films by young directors from the Middle East, Africa and Central Asia: fiction, documentary and experimental.",
+"pl": "Cinema Akil, Alserkal Avenue; 14:00–18:00",
+"pr": ""
+},
+"tg-c2053986524-2516-3": {
+"ti": "The Sky Held It, The Earth Remembered at Ishara Art Foundation",
+"sm": "Photography, video and installations by three artists from Pakistan, India and Bangladesh on how land, water and sky hold memory. Final week.",
+"pl": "Ishara Art Foundation, Alserkal Avenue",
+"pr": ""
+},
+"tg-c3051419488-2502": {
+"ti": "King of the court C/D+ at Rise Padel (LUNA PADEL)",
+"sm": "Daytime King of the court by LUNA PADEL; the winner gets a can of new balls, water included.",
+"pl": "Rise Padel; 13:00–14:30",
+"pr": "120 AED"
+},
+"tg-padel_club-45869": {
+"ti": "King D/D+ at Padel Pro, 8 December",
+"sm": "King of the court for beginners, 12 players.",
+"pl": "Padel Pro; 20:30–22:00",
+"pr": "120 AED"
+},
+"pl-vorovaiki-v-harats-republic-v-dubae": {
+"ti": "Vorovaiki at Harat’s Republic",
+"sm": "A concert of 2000s hits.",
+"pl": "Harat’s Republic, Business Bay",
+"pr": "from 300 AED"
+},
+"ig-dubai_womensclub-DgpazBiDSVm": {
+"ti": "Christmas yacht party: pilates, caviar and Santa (EVA women’s club)",
+"sm": "Pilates on deck, Christmas mocktails, a DJ, caviar, Santa on board, gifts and massage. Women only.",
+"pl": "Yacht, Dubai; 16:00",
+"pr": ""
+},
+"mu-adventure-emarat-317737458": {
+"ti": "Hatta Heights — free morning hike",
+"sm": "A morning route in the Hatta mountains with Adventure Eagles.",
+"pl": "Hatta; 6:30",
+"pr": "free"
+},
+"mu-adventure-emarat-317738148": {
+"ti": "Hatta After Dark — free stargazing campout",
+"sm": "A night in the mountains under the stars.",
+"pl": "Hatta; meet at 15:30",
+"pr": "free"
+},
+"mu-alpinetrekkers-317735693": {
+"ti": "Easy Hatta Signboard hike",
+"sm": "Beginner route (2/10).",
+"pl": "Hatta; 14:00",
+"pr": ""
+},
+"mu-alpinetrekkers-317735552": {
+"ti": "Red Wall and Sanet Village loop hike",
+"sm": "Level 3–4 out of 10, for beginners and intermediates.",
+"pl": "Red Wall / Sanet, Hatta; 8:00",
+"pr": ""
+},
+"mu-uae-outdoor-enthusiasts-317735183": {
+"ti": "Sunset hike in Hatta",
+"sm": "An easy climb at sunset.",
+"pl": "Hatta; 17:00",
+"pr": ""
+},
+"mu-dubai-explorers-hatta-sunrise": {
+"ti": "Sunrise hike in Hatta on Tuesdays",
+"sm": "An easy sunrise climb with the Dubai Explorers group.",
+"pl": "Hatta; Tue 7:00",
+"pr": ""
+},
+"mu-jbr-run-pilates-club-wed": {
+"ti": "JBR Run & Pilates Club on Wednesdays",
+"sm": "An outdoor run and pilates by the sea.",
+"pl": "Green area by JBR beach; Wed 7:00",
+"pr": ""
+},
+"mu-meetup-group-bomogotl-tue": {
+"ti": "Board games night at Lokmet Gibran on Tuesdays",
+"sm": "Board games and socialising; rules explained on the spot.",
+"pl": "Lokmet Gibran; Tue 19:00",
+"pr": ""
+},
+"mu-dice-divergence-dubai-317688001": {
+"ti": "Neurodivergent board game night",
+"sm": "A calm board game evening for neurodivergent people and anyone who values a friendly atmosphere.",
+"pl": "tile Board Game Cafe; 19:00",
+"pr": ""
+},
+"mu-dxb-dance-317673694": {
+"ti": "Afrobeats dance class at MOOV",
+"sm": "An energetic dance class for any level.",
+"pl": "MOOV Dance & Fitness Center; 19:00",
+"pr": ""
+},
+"mu-dxb-dance-317686104": {
+"ti": "Latin dance yacht party, Christmas edition",
+"sm": "Salsa, bachata and a festive mood on board.",
+"pl": "Dubai Creek Harbour; 16:30",
+"pr": ""
+},
+"mu-art-and-creativity-group-317735444": {
+"ti": "Embroidery course, 4 weeks",
+"sm": "A course for those who want to finish a piece; starts 19 December.",
+"pl": "Late Lounge; 14:00",
+"pr": "paid"
+},
+"mu-meetup-group-djikkzgu-317744311": {
+"ti": "Reading Room — reading and conversation at a café",
+"sm": "Everyone reads their own book, then chats.",
+"pl": "Friends Avenue Café; 14:00",
+"pr": ""
+},
+"mu-moms-in-dubai-317669976": {
+"ti": "Coffee for mums with little ones at Magic Planet",
+"sm": "Mums meet over coffee while the kids play.",
+"pl": "Magic Planet, Wafi Mall; 13:00",
+"pr": ""
+},
+"mu-hardwired-collective-317725595": {
+"ti": "Hardwired Collective — creatives and artists meetup",
+"sm": "Meeting and conversation for artists and creative people.",
+"pl": "Cotti Coffee, near Geant; 19:30",
 "pr": ""
 }
 }
