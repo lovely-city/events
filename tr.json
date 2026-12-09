@@ -2425,11 +2425,6 @@
 "sm": "An improv show in the Maestro format: players are eliminated through the night until one winner remains.",
 "pl": "Courtyard Playhouse, Al Quoz 1; Wed 20:00"
 },
-"mu-courtyard-santas-vs-elves-1207": {
-"ti": "Theatresports: Santas vs Elves",
-"sm": "A festive improv battle between two teams.",
-"pl": "Courtyard Playhouse, Al Quoz 1; 20:00"
-},
 "mu-courtyard-jane-austen-1218": {
 "ti": "Jane Austen Improvised — Bridgerton special",
 "sm": "An improvised story in the style of Jane Austen’s novels.",
@@ -2675,12 +2670,6 @@
 "pl": "Mr Toad’s Pub & Kitchen; 18:00",
 "pr": ""
 },
-"tg-c3051419488-2499": {
-"ti": "King of the court C/D+ at Playce (LUNA PADEL)",
-"sm": "King of the court by the LUNA PADEL community; sign-up after payment.",
-"pl": "Playce; 21:00–22:30",
-"pr": "135 AED"
-},
 "tg-padel_club-45844": {
 "ti": "Open game at Rally Padel",
 "sm": "Group game for 20 players of any level by Padel Club UAE.",
@@ -2692,12 +2681,6 @@
 "sm": "Group game for 24 players by Padel Club UAE.",
 "pl": "Padel One; 20:00–22:00",
 "pr": "150 AED (racket 25 AED)"
-},
-"tg-padeldubai-36920": {
-"ti": "King of the court for all levels at Emirates Golf Club, 7 December",
-"sm": "Game for any level by the Padel in Dubai community.",
-"pl": "Emirates Golf Club, Dubai Marina; 21:30",
-"pr": "160 AED"
 },
 "tg-padeldubai-36952": {
 "ti": "Beginners Americano D/D+ at Emirates Golf Club",
@@ -2825,12 +2808,6 @@
 "pl": "Cabinet of Curiosity, Al Quoz; 18:00",
 "pr": "159 AED + 5% VAT until 8.12, then 189 AED + VAT"
 },
-"ig-nyuadartscenter-Dgh6ocmCyHz": {
-"ti": "Youssou N’Dour and Le Super Étoile de Dakar at NYU Abu Dhabi",
-"sm": "The Senegalese star with his longtime band; the Emirati Lewah Maritime Ensemble opens the evening.",
-"pl": "The Arts Center, NYU Abu Dhabi, Saadiyat",
-"pr": ""
-},
 "ig-bookendsae-Dgo3yHjMo5h": {
 "ti": "1 AED book sale at Bookends Abu Dhabi",
 "sm": "In store only, while stocks last.",
@@ -2853,12 +2830,6 @@
 "ti": "Vittorio Grigolo — tribute to Frank Sinatra",
 "sm": "The Italian tenor sings Sinatra.",
 "pl": "Dubai Opera",
-"pr": ""
-},
-"mu-the-expression-lab-317469202": {
-"ti": "Before It’s Funny — joke testing and improv",
-"sm": "An intimate evening of new jokes and improv pieces with feedback; you can come just to listen.",
-"pl": "in5 Media; 19:00",
 "pr": ""
 },
 "mu-rally-crew-badminton-community": {
@@ -3196,5 +3167,143 @@
 "sm": "Meeting and conversation for artists and creative people.",
 "pl": "Cotti Coffee, near Geant; 19:30",
 "pr": ""
+},
+"tg-c3051419488-2505": {
+"ti": "King of the court C/D+ at La Cantine (LUNA PADEL)",
+"sm": "Evening King of the court by LUNA PADEL for level C/D+, 16 spots; registration after payment.",
+"pl": "La Cantine Sports Club (Delano); 19:00–20:30",
+"pr": "160 AED"
+},
+"tg-c3051419488-2504": {
+"ti": "LUNA PADEL game at La Cantine, Saturday",
+"sm": "Saturday game of the LUNA PADEL community; details and sign-up in the community chat.",
+"pl": "La Cantine Sports Club (Delano); 19:00",
+"pr": ""
+},
+"ig-artdep_uae-DguClMZjUGJ": {
+"ti": "Short films on the big screen: from Méliès to Oscar-winning shorts",
+"sm": "An evening with filmmaker Aditya Basu and Art Department: A Trip to the Moon (1902), Paperman, Stutterer, I’m Not a Robot and more, plus a talk on telling a big story in a few minutes.",
+"pl": "Digital Renaissance Music Institute, Black Box; 19:00",
+"pr": "99 AED + 5% VAT until 13 Dec, then 139 AED + VAT"
+},
+"ig-dubai_womensclub-DguJOaxjVfu": {
+"ti": "Sunset pilates and gingerbread on a yacht (EVA women’s club)",
+"sm": "Pilates on deck at sunset, then a workshop: bake and decorate your own gingerbread man (egg- and nut-free). Matcha, tiramisu, massage and a gift voucher. Women only.",
+"pl": "Yacht, Dubai; 16:00",
+"pr": ""
+},
+"dn-pure-sky-lounge-nye-2026": {
+"ti": "New Year’s Eve on the 35th floor: Pure Sky Lounge",
+"sm": "A rooftop NYE party overlooking Ain Dubai and Dubai Marina: live entertainment, brunch-style dining, two open-air terraces and an indoor area.",
+"pl": "Pure Sky Lounge, Hilton Dubai The Walk, JBR",
+"pr": "1,100–1,800 AED (dining and drinks)"
+},
+"mu-wildwonders-317748574": {
+"ti": "Sunset Summit — easy sunset hike in Hatta",
+"sm": "An easy climb in the Hatta mountains at sunset with Wild Wonders.",
+"pl": "Hatta; meet in Business Bay at 17:00",
+"pr": ""
+},
+"mu-adventure-partners-317720234": {
+"ti": "Morning 10 km hike on the Mushrif Park trail",
+"sm": "A ten-kilometre morning route along the Mushrif Park forest trail.",
+"pl": "Mushrif Park, Al Khawaneej St; 6:00",
+"pr": ""
+},
+"mu-adventure-partners-317712728": {
+"ti": "Sunset hike and beach camping in Khorfakkan",
+"sm": "A sunset hike above Khorfakkan and a night camping on the beach with Adventure Partners.",
+"pl": "Khorfakkan; meet at 18:00",
+"pr": ""
+},
+"mu-hikeout-adventures-317738767": {
+"ti": "Sunday bowling at Dubai International Bowling Centre",
+"sm": "A bowling night with Hikeout Adventures: teams, new people, any level.",
+"pl": "Dubai International Bowling Centre; 21:00",
+"pr": "60–80 AED"
+},
+"mu-shahrazad-s-circle-317749275": {
+"ti": "Secret book swap at Stay Bakery",
+"sm": "Bring a favourite book wrapped up with three words about it, leave with a mystery one. A Shahrazad’s Circle book club meetup.",
+"pl": "Stay Bakery and Cafe, Al Wasl Road; 16:00",
+"pr": ""
+},
+"mu-emiratestabletennisclub-thu": {
+"ti": "Thursday table tennis at Danube Sports World",
+"sm": "Open table tennis play for all levels.",
+"pl": "Danube Sports World, Al Habtoor City; Thu 19:00",
+"pr": "25 AED"
+},
+"mu-mk-volley-kitebeach-sun": {
+"ti": "Sunday beach volleyball at Kite Beach",
+"sm": "Weekly beach volleyball games by MK Beach Volley; free water.",
+"pl": "Kite Beach, by Salt; Sun 17:00–19:00",
+"pr": "30 AED"
+},
+"mu-volleyball-empire-sun": {
+"ti": "Morning volleyball with Volleyball Empire at Kite Beach",
+"sm": "Morning volleyball sessions for beginner and intermediate players.",
+"pl": "Volleyball Empire court, Kite Beach; Sun 7:00",
+"pr": ""
+},
+"mu-adventure-partners-volleyball": {
+"ti": "Adventure Partners volleyball: Tuesday and Friday",
+"sm": "Regular evening volleyball games; sign up via the group.",
+"pl": "Tue Kite Beach 21:00 (intermediate and advanced); Fri Heaksport, AA Sons Warehouse, Al Quoz 21:00 (all levels)",
+"pr": ""
+},
+"mu-rally-rabbits": {
+"ti": "Rally Rabbits: badminton on Tuesdays and Thursdays",
+"sm": "Friendly badminton games by the Rally Rabbits community.",
+"pl": "Al Safa Sports Hall; Tue and Thu 20:00",
+"pr": ""
+},
+"mu-nisaafitness-ladies-badminton": {
+"ti": "Ladies-only badminton in Al Twar",
+"sm": "Women’s badminton games for intermediate and advanced players, age 14+.",
+"pl": "Al Salam Community School, Al Twar 2; Wed and Sun 21:00–22:00",
+"pr": ""
+},
+"mu-just-play-football": {
+"ti": "Just Play: friendly football on Wednesdays and Thursdays",
+"sm": "Friendly games for all levels, beginners welcome; sign up via the group’s WhatsApp.",
+"pl": "Wed GEMS Founders School, Al Barsha South 19:40 and 21:00; Thu Al Safa 1 19:40",
+"pr": ""
+},
+"mu-comenplay-basketball-wed": {
+"ti": "Basketball for all on Wednesdays at Al Wasl Club",
+"sm": "Mixed basketball games for any level.",
+"pl": "Al Wasl Sports Club, Oud Metha; Wed 21:00",
+"pr": ""
+},
+"mu-newvision-walk-yoga": {
+"ti": "Morning walk and yoga in Dubai Marina",
+"sm": "An early walk along the Marina and outdoor yoga with the NewVision group.",
+"pl": "Meet at DMCC metro, Dubai Marina; Sat, Sun and Mon 6:00",
+"pr": ""
+},
+"gm-kure-pilates": {
+"ti": "KURE — reformer pilates in Downtown (women only)",
+"sm": "Reformer pilates studio with three levels (ROOT, RISE, RADIATE) and a hydro suite with cold plunge. Schedule and booking on the website.",
+"pl": "Souk Al Manzil Plaza, Downtown Dubai; Mon–Fri 7:00–20:00, Sat–Sun 9:00–18:00",
+"pr": "first class 195 AED + VAT, packs from 145 AED per class"
+},
+"gm-igym": {
+"ti": "i-Gym — kids gymnastics, kickboxing and jiu-jitsu",
+"sm": "Artistic gymnastics for kids from 1.5 years: acrobatics, trampoline, strength. Some branches also offer kickboxing and jiu-jitsu. Schedule by branch and age on the website, booking via WhatsApp.",
+"pl": "Palm Jumeirah Mall, Triple 777 Center (Jumeirah 3), Dubai Creek Harbour, Nad Al Sheba Mall",
+"pr": "registration 150 AED; membership from 700 AED for 4 classes a month"
+},
+"gm-classic-dance-studio": {
+"ti": "Classic Dance Studio — Vaganova ballet",
+"sm": "Ballet school for girls from age 2: Me & Mummy, baby ballet, pre-pointe, acro ballet, ballet fusion, and barre for adults. Schedule by studio and age on the website.",
+"pl": "10 studios: Deira, BurJuman, Dubai Hills, Palm Jumeirah, Marina Gate, JBR, JLT, JVC, Sobha Hartland and more",
+"pr": "trial class 50 AED"
+},
+"gm-emirates-equestrian-centre": {
+"ti": "Emirates Equestrian Centre — riding school and desert hacks",
+"sm": "The region’s only British Horse Society approved centre: lessons for children (lead rein from age 6) and adults of all levels, desert hacks in the Al Marmoom reserve, pony rides. Online booking on the website.",
+"pl": "Seih Al Salam, Dubai–Al Ain Road (E66), Exit 37",
+"pr": "kids group 150 AED, 5 lessons 700 AED; private 275 AED; desert hack from 143 AED"
 }
 }
