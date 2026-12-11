@@ -1126,33 +1126,6 @@
 {
 "aud": "adults",
 "cats": [
-"sport"
-],
-"city": "Дубай",
-"d": "2026-11-24",
-"en": "2026-12-09",
-"id": "ig-dubai_womensclub-DgGUzdYNCoF",
-"p": "",
-"pl": "Конюшня у озера; трансфер из Dubai Marina",
-"pr": "",
-"s": "",
-"sm": "Прогулка по пустыне на закате, инструктор для новичков, кофе и фото; запись на сайте клуба.",
-"src": "ig",
-"st": "2026-12-09",
-"status": "approved",
-"sub": "riding",
-"tags": [
-"sport",
-"date",
-"places"
-],
-"ti": "Конная прогулка на закате, 9 декабря (женский клуб EVA)",
-"ty": "once",
-"u": "https://www.instagram.com/dubai_womensclub/"
-},
-{
-"aud": "adults",
-"cats": [
 "adults"
 ],
 "city": "Дубай",
@@ -2290,31 +2263,6 @@
 "ti": "Dubai Frame",
 "ty": "venue",
 "u": "https://dubai.platinumlist.net/event-tickets/dubai-frame"
-},
-{
-"aud": "adults",
-"cats": [
-"adults"
-],
-"city": "Дубай",
-"d": "2026-11-07",
-"en": "2026-12-09",
-"id": "pl-dunova-london-europe-live-music-concert-at-toda-in-dubai",
-"p": 0,
-"pl": "Theatre of Digital Art (ToDA), 19:00",
-"pr": "от 260 AED",
-"s": "pl",
-"sm": "Концерт живой музыки DuNova.",
-"src": "pl",
-"st": "2026-12-09",
-"status": "approved",
-"sub": null,
-"tags": [
-"concert"
-],
-"ti": "DuNova: London & Europe Live",
-"ty": "once",
-"u": "https://dubai.platinumlist.net/event-tickets/109832/dunova-london-europe-live-music-concert-at-toda-in-dubai"
 },
 {
 "aud": "adults",
@@ -3706,31 +3654,6 @@
 "ti": "The Way Back Home — детский спектакль",
 "ty": "range",
 "u": "https://dubai.platinumlist.net/event-tickets/104028/the-way-back-home-live-on-stage"
-},
-{
-"aud": "all",
-"cats": [
-"adults"
-],
-"city": "Дубай",
-"d": "2026-11-10",
-"en": "2026-12-09",
-"id": "pl-uae-national-orchestra-a-festival-evening-with-orchestra",
-"p": 0,
-"pl": "Dubai Opera; 20:00",
-"pr": "от 200 AED",
-"s": "pl",
-"sm": "Праздничная оркестровая классика с тремя хорами.",
-"src": "pl",
-"st": "2026-12-09",
-"status": "approved",
-"sub": null,
-"tags": [
-"concert"
-],
-"ti": "UAE National Orchestra: праздничный вечер",
-"ty": "once",
-"u": "https://dubai.platinumlist.net/event-tickets/109714/uae-national-orchestra-a-festival-evening-with-orchestra"
 },
 {
 "aud": "all",
@@ -7849,32 +7772,6 @@
 "status": "approved"
 },
 {
-"id": "mu-talk-cafe-317494374",
-"ti": "Английский разговорный клуб для женщин",
-"st": "2026-12-09",
-"en": "2026-12-09",
-"pl": "Dubai Mall, фуд-корт China Town; 10:00",
-"pr": "",
-"sm": "Практика иностранных языков и знакомства в неформальной обстановке.",
-"tags": [
-"hobby",
-"games"
-],
-"cats": [
-"adults"
-],
-"aud": "adults",
-"u": "https://www.meetup.com/talk-cafe/events/317494374/",
-"src": "mu",
-"s": "",
-"p": "",
-"sub": null,
-"ty": "once",
-"city": "Дубай",
-"d": "2026-11-26",
-"status": "approved"
-},
-{
 "id": "mu-top-padel-pickleball-events-317561882",
 "ti": "Open Social: падел и пиклбол в Top Padel",
 "st": "2026-11-26",
@@ -8445,32 +8342,6 @@
 ]
 },
 {
-"id": "mu-dubai-mindful-circle-317426413",
-"ti": "Звуковая медитация на новолуние",
-"st": "2026-12-09",
-"en": "2026-12-09",
-"pl": "DecodeYou Healing Institute, Mardoof Building, офис 208; 19:00",
-"pr": "100 AED + гость бесплатно",
-"sm": "Расслабляющая звуковая медитация.",
-"tags": [
-"sport",
-"hobby"
-],
-"cats": [
-"yoga"
-],
-"aud": "adults",
-"u": "https://www.meetup.com/dubai-mindful-circle/events/317426413/",
-"src": "mu",
-"s": "",
-"p": "",
-"sub": "yoga",
-"ty": "once",
-"city": "Дубай",
-"d": "2026-11-27",
-"status": "approved"
-},
-{
 "id": "mu-courtyard-maestro-wednesdays",
 "ti": "Wednesday Night Improv: Maestro в Courtyard Playhouse",
 "st": "2026-12-02",
@@ -8998,32 +8869,6 @@
 "src": "pl",
 "s": "pl",
 "p": 0,
-"sub": null,
-"ty": "range",
-"city": "Дубай",
-"d": "2026-12-01",
-"status": "approved"
-},
-{
-"id": "ig-alserkalavenue-DgZW2vwzPv6",
-"ti": "«Where the Tide Flows, and the Dunes Gather» в Efie Gallery",
-"st": "2026-12-01",
-"en": "2026-12-08",
-"pl": "Efie Gallery, WH 61, Alserkal Avenue",
-"pr": "",
-"sm": "Выставка Yaw Owusu о наследии и ценности: как она присваивается и накапливается. Последняя неделя.",
-"tags": [
-"expo",
-"places"
-],
-"cats": [
-"adults"
-],
-"aud": "all",
-"u": "https://www.instagram.com/efiegallery/",
-"src": "ig",
-"s": "alserkalavenue",
-"p": "",
 "sub": null,
 "ty": "range",
 "city": "Дубай",
@@ -9669,135 +9514,6 @@
 "status": "approved"
 },
 {
-"id": "tg-padel_club-45844",
-"ti": "Открытая игра в Rally Padel",
-"st": "2026-12-09",
-"en": "2026-12-09",
-"pl": "Rally Padel; 20:00–22:00",
-"pr": "150 AED",
-"sm": "Групповая игра на 20 участников для любого уровня от Padel Club UAE.",
-"tags": [
-"sport",
-"games"
-],
-"cats": [
-"sport"
-],
-"aud": "adults",
-"u": "https://t.me/PadelClubUAEBot",
-"src": "tg",
-"s": "padel_club",
-"p": 45844,
-"sub": "padel",
-"ty": "once",
-"city": "Дубай",
-"d": "2026-12-07",
-"status": "approved"
-},
-{
-"id": "tg-padel_club-45857",
-"ti": "Вечерняя игра D+/C- в Padel One, 8 декабря",
-"st": "2026-12-08",
-"en": "2026-12-08",
-"pl": "Padel One; 20:00–22:00",
-"pr": "150 AED (ракетка 25 AED)",
-"sm": "Групповая игра на 24 участника от Padel Club UAE.",
-"tags": [
-"sport",
-"games"
-],
-"cats": [
-"sport"
-],
-"aud": "adults",
-"u": "https://t.me/PadelClubUAEBot",
-"src": "tg",
-"s": "padel_club",
-"p": 45857,
-"sub": "padel",
-"ty": "once",
-"city": "Дубай",
-"d": "2026-12-07",
-"status": "approved"
-},
-{
-"id": "tg-padeldubai-36952",
-"ti": "Американо для новичков D/D+ в Emirates Golf Club",
-"st": "2026-12-08",
-"en": "2026-12-08",
-"pl": "Emirates Golf Club, Dubai Marina; 21:30",
-"pr": "160 AED",
-"sm": "Формат американо для начинающих на 16 участников от сообщества «Падел в Дубае».",
-"tags": [
-"sport",
-"games"
-],
-"cats": [
-"sport"
-],
-"aud": "adults",
-"u": "https://t.me/PadelDXB_bot",
-"src": "tg",
-"s": "padeldubai",
-"p": 36952,
-"sub": "padel",
-"ty": "once",
-"city": "Дубай",
-"d": "2026-12-07",
-"status": "approved"
-},
-{
-"id": "tg-padeldubai-36946",
-"ti": "«Топор Кинг» для мужчин в Casa Padel, 8 декабря",
-"st": "2026-12-08",
-"en": "2026-12-08",
-"pl": "Casa Padel, Ripe Market, Al Khawaneej; 20:30",
-"pr": "170 AED",
-"sm": "Мужской турнир в формате «король корта», уровень C-/C.",
-"tags": [
-"sport",
-"games"
-],
-"cats": [
-"sport"
-],
-"aud": "adults",
-"u": "https://t.me/PadelDXB_bot",
-"src": "tg",
-"s": "padeldubai",
-"p": 36946,
-"sub": "padel",
-"ty": "once",
-"city": "Дубай",
-"d": "2026-12-07",
-"status": "approved"
-},
-{
-"id": "tg-padeldubai-36909",
-"ti": "Тренировки по паделу для новичков в Dock and Court",
-"st": "2026-12-08",
-"en": "2026-12-08",
-"pl": "Dock and Court Padel Club, Al Quoz; 9:00 (с нуля) и 10:00 (базовая)",
-"pr": "175 AED",
-"sm": "Тренировки с тренером для тех, кто только начинает.",
-"tags": [
-"sport"
-],
-"cats": [
-"sport"
-],
-"aud": "adults",
-"u": "https://t.me/PadelDXB_bot",
-"src": "tg",
-"s": "padeldubai",
-"p": 36909,
-"sub": "padel",
-"ty": "once",
-"city": "Дубай",
-"d": "2026-12-07",
-"status": "approved"
-},
-{
 "id": "pl-mumiy-troll-at-the-agenda-dubai",
 "ti": "«Мумий Тролль» — концерт в Дубае",
 "st": "2027-01-20",
@@ -10121,32 +9837,6 @@
 "hobby",
 "expo",
 "weekend"
-],
-"cats": [
-"adults"
-],
-"aud": "adults",
-"u": "https://www.instagram.com/otdeliskusstv_uae/",
-"src": "ig",
-"s": "otdeliskusstv_uae",
-"p": "",
-"sub": null,
-"ty": "once",
-"city": "Дубай",
-"d": "2026-12-07",
-"status": "approved"
-},
-{
-"id": "ig-otdeliskusstv_uae-DgjerfPROtk",
-"ti": "Арт-прогулка по DIFC с «Отделом Искусств»",
-"st": "2026-12-09",
-"en": "2026-12-09",
-"pl": "DIFC; 12:00",
-"pr": "300 AED + 5% VAT",
-"sm": "Выставочные пространства аукционных домов, галереи и выставка Claire Tabouret.",
-"tags": [
-"expo",
-"places"
 ],
 "cats": [
 "adults"
@@ -11406,58 +11096,6 @@
 "status": "approved"
 },
 {
-"id": "tg-c3051419488-2502",
-"ti": "King of the court C/D+ в Rise Padel (LUNA PADEL)",
-"st": "2026-12-09",
-"en": "2026-12-09",
-"pl": "Rise Padel; 13:00–14:30",
-"pr": "120 AED",
-"sm": "Дневной «король корта» от LUNA PADEL; победителю — банка новых мячей, вода включена.",
-"tags": [
-"sport",
-"games"
-],
-"cats": [
-"sport"
-],
-"aud": "adults",
-"u": "",
-"src": "tg",
-"s": "c/3051419488",
-"p": 2502,
-"sub": "padel",
-"ty": "once",
-"city": "Дубай",
-"d": "2026-12-08",
-"status": "approved"
-},
-{
-"id": "tg-padel_club-45869",
-"ti": "King D/D+ в Padel Pro, 8 декабря",
-"st": "2026-12-08",
-"en": "2026-12-08",
-"pl": "Padel Pro; 20:30–22:00",
-"pr": "120 AED",
-"sm": "«Король корта» для начинающих на 12 игроков.",
-"tags": [
-"sport",
-"games"
-],
-"cats": [
-"sport"
-],
-"aud": "adults",
-"u": "https://t.me/PadelClubUAEBot",
-"src": "tg",
-"s": "padel_club",
-"p": 45869,
-"sub": "padel",
-"ty": "once",
-"city": "Дубай",
-"d": "2026-12-08",
-"status": "approved"
-},
-{
 "id": "pl-vorovaiki-v-harats-republic-v-dubae",
 "ti": "«Воровайки» в Harat’s Republic",
 "st": "2027-01-23",
@@ -11734,58 +11372,6 @@
 ]
 },
 {
-"id": "mu-dice-divergence-dubai-317688001",
-"ti": "Вечер настолок для нейроотличных людей",
-"st": "2026-12-09",
-"en": "2026-12-09",
-"pl": "tile Board Game Cafe; 19:00",
-"pr": "",
-"sm": "Спокойный вечер настольных игр для нейроотличных людей и всех, кому важна дружелюбная атмосфера.",
-"tags": [
-"games"
-],
-"cats": [
-"adults"
-],
-"aud": "adults",
-"u": "https://www.meetup.com/dice-divergence-dubai/events/317688001/",
-"src": "mu",
-"s": "",
-"p": "",
-"sub": null,
-"ty": "once",
-"city": "Дубай",
-"d": "2026-12-08",
-"status": "approved"
-},
-{
-"id": "mu-dxb-dance-317673694",
-"ti": "Урок афробитс в MOOV",
-"st": "2026-12-08",
-"en": "2026-12-08",
-"pl": "MOOV Dance & Fitness Center; 19:00",
-"pr": "",
-"sm": "Энергичный танцевальный урок для любого уровня.",
-"tags": [
-"sport",
-"hobby",
-"master"
-],
-"cats": [
-"sport"
-],
-"aud": "adults",
-"u": "https://www.meetup.com/dxb-dance/events/317673694/",
-"src": "mu",
-"s": "",
-"p": "",
-"sub": "dance",
-"ty": "once",
-"city": "Дубай",
-"d": "2026-12-08",
-"status": "approved"
-},
-{
 "id": "mu-dxb-dance-317686104",
 "ti": "Латино-вечеринка на яхте, рождественский выпуск",
 "st": "2026-12-12",
@@ -11858,31 +11444,6 @@
 ],
 "aud": "adults",
 "u": "https://www.meetup.com/meetup-group-djikkzgu/events/317744311/",
-"src": "mu",
-"s": "",
-"p": "",
-"sub": null,
-"ty": "once",
-"city": "Дубай",
-"d": "2026-12-08",
-"status": "approved"
-},
-{
-"id": "mu-moms-in-dubai-317669976",
-"ti": "Кофе для мам с малышами в Magic Planet",
-"st": "2026-12-08",
-"en": "2026-12-08",
-"pl": "Magic Planet, Wafi Mall; 13:00",
-"pr": "",
-"sm": "Встреча мам с малышами: кофе и знакомства, пока дети играют.",
-"tags": [
-"games"
-],
-"cats": [
-"kidsfun"
-],
-"aud": "all",
-"u": "https://www.meetup.com/moms-in-dubai/events/317669976/",
 "src": "mu",
 "s": "",
 "p": "",
@@ -12550,6 +12111,32 @@
 "ty": "venue",
 "city": "Дубай",
 "d": "2026-12-09",
+"status": "approved"
+},
+{
+"id": "gm-star-football-academy",
+"ti": "Star Football Academy — детский футбол",
+"st": "",
+"en": "",
+"pl": "Al Barsha 1 (Al Arqam Private School), Al Barsha South 2 (GEMS Founders), Mirdif, Al Safa 1, Al Jaddaf, Al Mamzar, Al Warqa, Dubai Silicon Oasis, Remraam и Шарджа",
+"pr": "цены по запросу; есть пробное занятие",
+"sm": "Футбольная академия для мальчиков и девочек 3–18 лет с тренерами с лицензией UEFA: занятия по возрастным группам, матчи по выходным и международные турниры. Расписание по площадкам — на сайте (например, Al Arqam в Al Barsha: пн и ср 17:00–20:00).",
+"tags": [
+"sport"
+],
+"cats": [
+"sport",
+"kidsdev"
+],
+"aud": "kids",
+"u": "https://starfootballacademy.com/locations/",
+"src": "gm",
+"s": "",
+"p": "",
+"sub": "other",
+"ty": "venue",
+"city": "Дубай",
+"d": "2026-12-11",
 "status": "approved"
 }
 ]

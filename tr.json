@@ -1033,10 +1033,6 @@
 "sm": "Bollywood classics reimagined: Sanah Moidutty, orchestra soloists and 360° projections.",
 "pr": "from 75 AED"
 },
-"pl-dunova-london-europe-live-music-concert-at-toda-in-dubai": {
-"sm": "Live music concert by DuNova.",
-"pr": "from 260 AED"
-},
 "pl-eden-presents-ilkay-sencan-live-at-cavo-in-dubai": {
 "ti": "Ilkay Sencan at Cavo",
 "sm": "Melodic house and techno live set.",
@@ -1205,11 +1201,6 @@
 "ti": "Switch: disco brunch at Bla Bla",
 "sm": "Brunch with a disco programme.",
 "pr": "from 249 AED"
-},
-"pl-uae-national-orchestra-a-festival-evening-with-orchestra": {
-"ti": "UAE National Orchestra: festive evening",
-"sm": "Festive orchestral classics with three choirs.",
-"pr": "from 200 AED"
 },
 "pl-united-fc-vs-sharjah-fc-adib-cup-4": {
 "ti": "Football: United FC — Sharjah FC, ADIB Cup",
@@ -2074,12 +2065,6 @@
 "pl": "Cabinet of Curiosity, Al Quoz; 17 and 18 December, 19:30",
 "pr": "300 AED + VAT until 8 Dec, then 330 AED + VAT"
 },
-"ig-dubai_womensclub-DgGUzdYNCoF": {
-"ti": "Sunset horse ride, 9 December (EVA women’s club)",
-"sm": "Desert ride at sunset, instructor for beginners, coffee and photos; book on the club’s website.",
-"pl": "Stables by a lake; transfer from Dubai Marina",
-"pr": ""
-},
 "ig-nyuadartscenter-DgHec2LFNiB": {
 "ti": "Hekayah | The Story: Ren Martin",
 "sm": "NYUAD Arts Center concert: drums and electric guitar between composition and improvisation.",
@@ -2276,11 +2261,6 @@
 "sm": "A group salsa class.",
 "pl": "Dance For You; 20:15"
 },
-"mu-talk-cafe-317494374": {
-"ti": "English conversation club for women",
-"sm": "Practise foreign languages and meet people in a relaxed setting.",
-"pl": "Dubai Mall, China Town food court; 10:00"
-},
 "mu-top-padel-pickleball-events-317561882": {
 "ti": "Open Social: padel and pickleball at Top Padel",
 "sm": "Open padel and pickleball games for everyone.",
@@ -2414,12 +2394,6 @@
 "pl": "Al Tawar Park 1, near Dafza metro; Wed 20:00",
 "pr": "free"
 },
-"mu-dubai-mindful-circle-317426413": {
-"ti": "New Moon Sound Healing Meditation",
-"sm": "A deeply relaxing sound meditation.",
-"pl": "DecodeYou Healing Institute, Mardoof Building, office 208; 19:00",
-"pr": "100 AED + a free guest"
-},
 "mu-courtyard-maestro-wednesdays": {
 "ti": "Wednesday Night Improv: Maestro at Courtyard Playhouse",
 "sm": "An improv show in the Maestro format: players are eliminated through the night until one winner remains.",
@@ -2519,12 +2493,6 @@
 "sm": "South African comedian with a new show; in English.",
 "pl": "Dubai and Abu Dhabi",
 "pr": "from 155 AED"
-},
-"ig-alserkalavenue-DgZW2vwzPv6": {
-"ti": "Where the Tide Flows, and the Dunes Gather at Efie Gallery",
-"sm": "Yaw Owusu’s exhibition on heritage and value: how it is claimed and accumulated. Final week.",
-"pl": "Efie Gallery, WH 61, Alserkal Avenue",
-"pr": ""
 },
 "ig-dubai_womensclub-DgUOLuYDbPo": {
 "ti": "Christmas pilates at Ski Dubai (EVA women’s club)",
@@ -2670,36 +2638,6 @@
 "pl": "Mr Toad’s Pub & Kitchen; 18:00",
 "pr": ""
 },
-"tg-padel_club-45844": {
-"ti": "Open game at Rally Padel",
-"sm": "Group game for 20 players of any level by Padel Club UAE.",
-"pl": "Rally Padel; 20:00–22:00",
-"pr": "150 AED"
-},
-"tg-padel_club-45857": {
-"ti": "Evening game D+/C- at Padel One, 8 December",
-"sm": "Group game for 24 players by Padel Club UAE.",
-"pl": "Padel One; 20:00–22:00",
-"pr": "150 AED (racket 25 AED)"
-},
-"tg-padeldubai-36952": {
-"ti": "Beginners Americano D/D+ at Emirates Golf Club",
-"sm": "Americano for beginners, 16 players, by the Padel in Dubai community.",
-"pl": "Emirates Golf Club, Dubai Marina; 21:30",
-"pr": "160 AED"
-},
-"tg-padeldubai-36946": {
-"ti": "Men-only King of the court at Casa Padel, 8 December",
-"sm": "Men’s King of the court tournament, level C-/C.",
-"pl": "Casa Padel, Ripe Market, Al Khawaneej; 20:30",
-"pr": "170 AED"
-},
-"tg-padeldubai-36909": {
-"ti": "Beginner padel training at Dock and Court",
-"sm": "Coached sessions for those just starting out.",
-"pl": "Dock and Court Padel Club, Al Quoz; 9:00 (from zero) and 10:00 (basic)",
-"pr": "175 AED"
-},
 "tg-padel_club-45835": {
 "ti": "Padel Club UAE games, week of 7–13 December",
 "sm": "Morning and evening games every day for levels D to C+, plus coached sessions; sign up via the bot.",
@@ -2795,12 +2733,6 @@
 "sm": "Serov’s portraits, his sitters and the backstage of artistic life — in an antiques gallery.",
 "pl": "Cabinet of Curiosity, Al Quoz; 19:30",
 "pr": "250 AED + 5% VAT until 8.12, then 289 AED + VAT"
-},
-"ig-otdeliskusstv_uae-DgjerfPROtk": {
-"ti": "DIFC art walk with Otdel Iskusstv",
-"sm": "Auction house exhibition spaces, galleries and the Claire Tabouret show.",
-"pl": "DIFC; 12:00",
-"pr": "300 AED + 5% VAT"
 },
 "ig-artdep_uae-Dgc571gjQXJ": {
 "ti": "Art talk on lost masterpieces (ArtDep)",
@@ -3054,18 +2986,6 @@
 "pl": "Ishara Art Foundation, Alserkal Avenue",
 "pr": ""
 },
-"tg-c3051419488-2502": {
-"ti": "King of the court C/D+ at Rise Padel (LUNA PADEL)",
-"sm": "Daytime King of the court by LUNA PADEL; the winner gets a can of new balls, water included.",
-"pl": "Rise Padel; 13:00–14:30",
-"pr": "120 AED"
-},
-"tg-padel_club-45869": {
-"ti": "King D/D+ at Padel Pro, 8 December",
-"sm": "King of the court for beginners, 12 players.",
-"pl": "Padel Pro; 20:30–22:00",
-"pr": "120 AED"
-},
 "pl-vorovaiki-v-harats-republic-v-dubae": {
 "ti": "Vorovaiki at Harat’s Republic",
 "sm": "A concert of 2000s hits.",
@@ -3126,18 +3046,6 @@
 "pl": "Lokmet Gibran; Tue 19:00",
 "pr": ""
 },
-"mu-dice-divergence-dubai-317688001": {
-"ti": "Neurodivergent board game night",
-"sm": "A calm board game evening for neurodivergent people and anyone who values a friendly atmosphere.",
-"pl": "tile Board Game Cafe; 19:00",
-"pr": ""
-},
-"mu-dxb-dance-317673694": {
-"ti": "Afrobeats dance class at MOOV",
-"sm": "An energetic dance class for any level.",
-"pl": "MOOV Dance & Fitness Center; 19:00",
-"pr": ""
-},
 "mu-dxb-dance-317686104": {
 "ti": "Latin dance yacht party, Christmas edition",
 "sm": "Salsa, bachata and a festive mood on board.",
@@ -3154,12 +3062,6 @@
 "ti": "Reading Room — reading and conversation at a café",
 "sm": "Everyone reads their own book, then chats.",
 "pl": "Friends Avenue Café; 14:00",
-"pr": ""
-},
-"mu-moms-in-dubai-317669976": {
-"ti": "Coffee for mums with little ones at Magic Planet",
-"sm": "Mums meet over coffee while the kids play.",
-"pl": "Magic Planet, Wafi Mall; 13:00",
 "pr": ""
 },
 "mu-hardwired-collective-317725595": {
@@ -3305,5 +3207,11 @@
 "sm": "The region’s only British Horse Society approved centre: lessons for children (lead rein from age 6) and adults of all levels, desert hacks in the Al Marmoom reserve, pony rides. Online booking on the website.",
 "pl": "Seih Al Salam, Dubai–Al Ain Road (E66), Exit 37",
 "pr": "kids group 150 AED, 5 lessons 700 AED; private 275 AED; desert hack from 143 AED"
+},
+"gm-star-football-academy": {
+"ti": "Star Football Academy — kids football",
+"sm": "Football academy for boys and girls aged 3–18 with UEFA-qualified coaches: age-group training, weekend matches and international tournaments. Schedule by venue on the website (e.g. Al Arqam, Al Barsha: Mon and Wed 17:00–20:00).",
+"pl": "Al Barsha 1 (Al Arqam Private School), Al Barsha South 2 (GEMS Founders), Mirdif, Al Safa 1, Al Jaddaf, Al Mamzar, Al Warqa, Dubai Silicon Oasis, Remraam and Sharjah",
+"pr": "prices on request; trial session available"
 }
 }
