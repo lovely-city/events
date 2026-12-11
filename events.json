@@ -10963,15 +10963,16 @@
 },
 {
 "id": "tg-dubaitop777-9741",
-"ti": "Рождество в Global Village: зажжение ёлки 9 декабря и праздники до 30 декабря",
-"st": "2026-12-09",
+"ti": "Рождество в Global Village: зажжение ёлки 11 декабря и праздники до 30 декабря",
+"st": "2026-12-11",
 "en": "2026-12-30",
-"pl": "Global Village; 9.12: шоу дронов в 19:00, фейерверк в 19:30",
+"pl": "Global Village; 11.12: шоу дронов в 19:05, затем парад Санта-Клаусов к ёлке, фейерверк в 19:30",
 "pr": "",
-"sm": "Церемония зажжения одной из самых высоких ёлок ОАЭ, парад Санты и его помощников; затем рождественская и новогодняя программа до 30 декабря.",
+"sm": "Церемонию зажжения ёлки перенесли с 9 на 11 декабря: шоу дронов, парад Санта-Клаусов и фейерверк; затем рождественская и новогодняя программа до 30 декабря.",
 "tags": [
 "newyear",
-"places"
+"places",
+"weekend"
 ],
 "cats": [
 "kidsfun",
@@ -10985,7 +10986,7 @@
 "sub": null,
 "ty": "range",
 "city": "Дубай",
-"d": "2026-12-08",
+"d": "2026-12-11",
 "status": "approved"
 },
 {
@@ -12134,6 +12135,1745 @@
 "s": "",
 "p": "",
 "sub": "other",
+"ty": "venue",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubaidecode-3004-barca",
+"ti": "Зимний лагерь Barça Football Academy",
+"st": "2026-12-14",
+"en": "2026-12-18",
+"pl": "DBS Jumeirah Park; 9:00–12:00",
+"pr": "928 AED за неделю (833 AED для учеников академии)",
+"sm": "Футбольные тренировки с тренерами академии «Барселоны» для детей 5–14 лет.",
+"tags": [
+"camp",
+"sport"
+],
+"cats": [
+"kidsdev",
+"sport"
+],
+"aud": "kids",
+"u": "https://bookings.stryxsports.com/en/course/6951",
+"src": "tg",
+"s": "dubaidecode",
+"p": 3004,
+"sub": "other",
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubaidecode-3004-ellevate",
+"ti": "Ellevate Football Camp — футбольные смены по три дня",
+"st": "2026-12-14",
+"en": "2026-12-23",
+"pl": "GEMS SRI и GEMS Metropole Al Waha; 9:00–12:00",
+"pr": "475 AED за три дня",
+"sm": "Футбольный лагерь для детей 6–14 лет: смены 14–16 и 21–23 декабря.",
+"tags": [
+"camp",
+"sport"
+],
+"cats": [
+"kidsdev",
+"sport"
+],
+"aud": "kids",
+"u": "https://ellevatefootball.okrabook.com/v2/discover/sport/19",
+"src": "tg",
+"s": "dubaidecode",
+"p": 3004,
+"sub": "other",
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubaidecode-3004-elite-football",
+"ti": "Elite Intensive Football Camp (+ смена для вратарей)",
+"st": "2026-12-08",
+"en": "2027-01-02",
+"pl": "Regent, JESS Arabian Ranches, Harrow, NLCS; 8:30–12:30",
+"pr": "210 AED в день или 735 AED за неделю; скидка 10% братьям и сёстрам",
+"sm": "Интенсивный футбольный лагерь для детей 7–14 лет. В Harrow 14–18 декабря — отдельная смена для вратарей.",
+"tags": [
+"camp",
+"sport"
+],
+"cats": [
+"kidsdev",
+"sport"
+],
+"aud": "kids",
+"u": "https://elitesports.ae/app/browse/camps",
+"src": "tg",
+"s": "dubaidecode",
+"p": 3004,
+"sub": "other",
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubaidecode-3004-ism",
+"ti": "ISM Football Camp — зимний футбольный лагерь",
+"st": "2026-12-14",
+"en": "2026-12-31",
+"pl": "DIA Emirates Hills, Dwight, Safa British School; по будням 8:00–13:00",
+"pr": "230 AED в день или 800 AED за неделю",
+"sm": "Техника, тактика и игры каждый будний день.",
+"tags": [
+"camp",
+"sport"
+],
+"cats": [
+"kidsdev",
+"sport"
+],
+"aud": "kids",
+"u": "https://ismsports.org/holiday-camps",
+"src": "tg",
+"s": "dubaidecode",
+"p": 3004,
+"sub": "other",
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubaidecode-3004-onze",
+"ti": "ONZE Football Camp в Мирдифе",
+"st": "2026-12-14",
+"en": "2026-12-24",
+"pl": "Uptown International School, Mirdif; пн–чт 9:00–12:00",
+"pr": "входит в абонемент на январь–март (от 1949 AED за семестр)",
+"sm": "Футбольный лагерь для детей 6–14 лет; для тех, кто записывается на тренировки с января, лагерь входит в стоимость.",
+"tags": [
+"camp",
+"sport"
+],
+"cats": [
+"kidsdev",
+"sport"
+],
+"aud": "kids",
+"u": "https://onze.ae/",
+"src": "tg",
+"s": "dubaidecode",
+"p": 3004,
+"sub": "other",
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubaidecode-3004-psg",
+"ti": "PSG Academy — зимний лагерь",
+"st": "2026-12-14",
+"en": "2026-12-31",
+"pl": "Lycée Georges Pompidou, Academic City; 9:00–15:00",
+"pr": "250 AED в день, 999 AED за неделю",
+"sm": "Тренировки по методике PSG, мини-турниры и матч детей с родителями для 4–16 лет; параллельно идёт мультиспортивный лагерь.",
+"tags": [
+"camp",
+"sport"
+],
+"cats": [
+"kidsdev",
+"sport"
+],
+"aud": "kids",
+"u": "https://psg-academyuae.com/fc_camp/",
+"src": "tg",
+"s": "dubaidecode",
+"p": 3004,
+"sub": "other",
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubaidecode-3004-nba",
+"ti": "NBA Basketball Camp",
+"st": "2026-12-14",
+"en": "2026-12-18",
+"pl": "DBS Jumeirah Park; пн–чт 13:30–16:30, пт 10:00–13:00",
+"pr": "928 AED за неделю (833 AED для учеников школы)",
+"sm": "Баскетбольный лагерь для детей 7–18 лет — и для новичков, и для тех, кто уже играет за школу или клуб.",
+"tags": [
+"camp",
+"sport"
+],
+"cats": [
+"kidsdev",
+"sport"
+],
+"aud": "kids",
+"u": "https://nbaschooluae.com/nba-winter-camp",
+"src": "tg",
+"s": "dubaidecode",
+"p": 3004,
+"sub": "other",
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubaidecode-3004-starsport",
+"ti": "Star Sport Camps — мультиспорт",
+"st": "2026-12-14",
+"en": "2026-12-31",
+"pl": "Al Safa High School, Ash Mount, DBS Mira, GEMS Al Khaleej, RIT Silicon Oasis, South View; 9:00–13:00",
+"pr": "200 AED в день",
+"sm": "Футбол, баскетбол, гимнастика, волейбол и бадминтон для детей 4–18 лет.",
+"tags": [
+"camp",
+"sport"
+],
+"cats": [
+"kidsdev",
+"sport"
+],
+"aud": "kids",
+"u": "https://starsportcamps.com/camp-locations",
+"src": "tg",
+"s": "dubaidecode",
+"p": 3004,
+"sub": "other",
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubaidecode-3004-elite-multi",
+"ti": "Elite Multi-Sport Camp — шесть активностей в день",
+"st": "2026-12-14",
+"en": "2027-01-03",
+"pl": "Regent, JESS Arabian Ranches, Dubai Heights Academy, NLCS, DIA Al Barsha, Jumeirah Baccalaureate; 8:30–15:30",
+"pr": "273 AED в день или 997 AED за неделю",
+"sm": "Мультиспортивный лагерь для детей 4–12 лет: от вышибал до мини-олимпиады.",
+"tags": [
+"camp",
+"sport"
+],
+"cats": [
+"kidsdev",
+"sport"
+],
+"aud": "kids",
+"u": "https://elitesports.ae/",
+"src": "tg",
+"s": "dubaidecode",
+"p": 3004,
+"sub": "other",
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubaidecode-3004-stryx",
+"ti": "StryxSports Winter Camp — футбол, баскетбол, гимнастика",
+"st": "2026-12-14",
+"en": "2026-12-31",
+"pl": "Citizens, DBS Foundation, Dunecrest, Fairgreen, Scholar’s, Swiss International; 9:00–12:00 или 9:00–15:00",
+"pr": "214 AED в день, 833 AED за неделю, 500 AED за неделю коротких дней",
+"sm": "Спортивный лагерь для детей 4–12 лет; в DBS Foundation есть группа 3–5 лет.",
+"tags": [
+"camp",
+"sport"
+],
+"cats": [
+"kidsdev",
+"sport"
+],
+"aud": "kids",
+"u": "https://bookings.stryxsports.com/en/course/6951",
+"src": "tg",
+"s": "dubaidecode",
+"p": 3004,
+"sub": "other",
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubaitop777-9762",
+"ti": "Выставка «Dune: One Desert. Two Worlds» в Музее естественной истории",
+"st": "2026-12-19",
+"en": "2027-06-19",
+"pl": "Natural History Museum Abu Dhabi, Saadiyat",
+"pr": "входной билет в музей 70 AED",
+"sm": "Фотографии, реквизит и костюмы из трилогии «Дюна», которую снимали в пустыне Лива.",
+"tags": [
+"expo"
+],
+"cats": [
+"adults",
+"kidsfun"
+],
+"aud": "all",
+"u": "https://t.me/dubaitop777/9762",
+"src": "tg",
+"s": "dubaitop777",
+"p": 9762,
+"sub": null,
+"ty": "range",
+"city": "Абу-Даби",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubaitop777-9759",
+"ti": "Санта-Клаус на набережной The Beach JBR",
+"st": "2026-12-11",
+"en": "2026-12-25",
+"pl": "The Beach, JBR; каждый вечер около 19:00",
+"pr": "бесплатно",
+"sm": "Каждый вечер до 25 декабря по набережной гуляет Санта и поздравляет всех с праздниками.",
+"tags": [
+"newyear"
+],
+"cats": [
+"kidsfun"
+],
+"aud": "all",
+"u": "https://t.me/dubaitop777/9759",
+"src": "tg",
+"s": "dubaitop777",
+"p": 9759,
+"sub": null,
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubaitop777-9755",
+"ti": "Новогодние декорации на Palm West Beach",
+"st": "2026-12-11",
+"en": "2027-01-07",
+"pl": "Palm West Beach, Palm Jumeirah",
+"pr": "бесплатно",
+"sm": "Праздничное оформление набережной на Пальме до 7 января.",
+"tags": [
+"newyear",
+"places",
+"weekend"
+],
+"cats": [
+"adults",
+"kidsfun"
+],
+"aud": "all",
+"u": "https://t.me/dubaitop777/9755",
+"src": "tg",
+"s": "dubaitop777",
+"p": 9755,
+"sub": null,
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubaidecode-3035",
+"ti": "Topgolf Yas Island — открытие 17 декабря",
+"st": "2026-12-17",
+"en": "",
+"pl": "Yas Island, Абу-Даби",
+"pr": "180–280 AED в час за зону до 6 человек",
+"sm": "Второй Topgolf в ОАЭ: 82 игровые зоны на трёх этажах, гольф-симулятор, шаффлборд, дартс и террасы. Детские клюшки — с 5 лет.",
+"tags": [
+"places",
+"sport"
+],
+"cats": [
+"adults",
+"kidsfun"
+],
+"aud": "all",
+"u": "https://topgolf.ae/abudhabi/",
+"src": "tg",
+"s": "dubaidecode",
+"p": 3035,
+"sub": "other",
+"ty": "venue",
+"city": "Абу-Даби",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubai_pike-9724",
+"ti": "«Один дома» на большом экране в Cinema Akil",
+"st": "2026-12-10",
+"en": "2026-12-31",
+"pl": "Cinema Akil: 25hours Hotel (10, 12, 15–17, 22–25, 27, 30, 31 декабря) и Alserkal Avenue (24–27 декабря)",
+"pr": "",
+"sm": "Новогодняя классика в кино, на английском языке.",
+"tags": [
+"newyear",
+"places",
+"weekend"
+],
+"cats": [
+"adults",
+"kidsfun"
+],
+"aud": "all",
+"u": "https://www.cinemaakil.com/now-showing-booking/1602/home-alone",
+"src": "tg",
+"s": "dubai_pike",
+"p": 9724,
+"sub": null,
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-eventsindubai-13509",
+"ti": "Вечеринка-игра «Мафия» с клубом Mafia Vero",
+"st": "2026-12-13",
+"en": "2026-12-13",
+"pl": "FRNDS Restaurant, Downtown; 18:00",
+"pr": "",
+"sm": "40 гостей за несколькими столами, игра и знакомства; можно приходить одному.",
+"tags": [
+"games",
+"weekend"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://instagram.com/mafiaverodubai",
+"src": "tg",
+"s": "eventsindubai",
+"p": 13509,
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-eventsindubai-13487",
+"ti": "Новогодний гала-вечер Positive Community",
+"st": "2026-12-14",
+"en": "2026-12-14",
+"pl": "Belcanto, Dubai Opera",
+"pr": "300 USD",
+"sm": "Красная дорожка, гала-ужин, праздничная программа и вечеринка на террасе с видом на Бурдж-Халифу. Дресс-код Black Tie.",
+"tags": [
+"newyear",
+"date"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://t.me/eventsindubai/13487",
+"src": "tg",
+"s": "eventsindubai",
+"p": 13487,
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubaidecode-3010-district",
+"ti": "Winter District у Музея будущего",
+"st": "2026-12-12",
+"en": "2026-12-27",
+"pl": "Площадь у Museum of the Future, Jumeirah Emirates Towers",
+"pr": "бесплатно",
+"sm": "Ёлка и праздничные домики у Музея будущего; в прошлом сезоне были снежная зона, домик Санты и ярмарка. Программу лучше уточнить на сайте.",
+"tags": [
+"newyear",
+"places"
+],
+"cats": [
+"adults",
+"kidsfun"
+],
+"aud": "all",
+"u": "https://t.me/dubaidecode/3010",
+"src": "tg",
+"s": "dubaidecode",
+"p": 3010,
+"sub": null,
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubaidecode-3010-cocacola",
+"ti": "Coca-Cola Arena Winter Market в City Walk",
+"st": "2026-12-19",
+"en": "2026-12-20",
+"pl": "Площадка перед Coca-Cola Arena, City Walk; 13:00–22:00",
+"pr": "бесплатно",
+"sm": "Ярмарка на один уикенд: подарки местных мастеров, сезонная еда, семейные активности, хор Harmony Movement и выставка винтажных автомобилей.",
+"tags": [
+"newyear",
+"places"
+],
+"cats": [
+"adults",
+"kidsfun"
+],
+"aud": "all",
+"u": "https://t.me/dubaidecode/3010",
+"src": "tg",
+"s": "dubaidecode",
+"p": 3010,
+"sub": null,
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubaidecode-3011-culinara",
+"ti": "Culinara Festive Market в One Za’abeel",
+"st": "2026-12-07",
+"en": "2027-01-07",
+"pl": "The Link, One Za’abeel; 12:00–23:30",
+"pr": "еда по меню; мастер-класс по пряничному домику 150 AED (дети) / 300 AED (взрослые)",
+"sm": "Рождественский гастрорынок: 11 концепций, раклет, чуррос, штоллен, панеттоне. 21–27 декабря — мастер-класс по пряничным домикам в Aelia.",
+"tags": [
+"newyear",
+"places"
+],
+"cats": [
+"adults",
+"kidsfun"
+],
+"aud": "all",
+"u": "https://t.me/dubaidecode/3011",
+"src": "tg",
+"s": "dubaidecode",
+"p": 3011,
+"sub": null,
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubaidecode-3011-icd",
+"ti": "Рождественская ярмарка в ICD Brookfield Place",
+"st": "2026-12-11",
+"en": "2026-12-12",
+"pl": "ICD Brookfield Place, DIFC, Level 1; 12:00–22:00",
+"pr": "вход свободный",
+"sm": "Подарки и декор от местных брендов, угощения и мастер-классы: роспись ёлочной игрушки, вышивка, свечи (запись заранее).",
+"tags": [
+"newyear",
+"master",
+"weekend",
+"places"
+],
+"cats": [
+"adults",
+"kidsfun"
+],
+"aud": "all",
+"u": "https://t.me/dubaidecode/3011",
+"src": "tg",
+"s": "dubaidecode",
+"p": 3011,
+"sub": null,
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubai_petrovich-16475-cleanbandit",
+"ti": "Clean Bandit — Новый год в Rixos Premium",
+"st": "2026-12-31",
+"en": "2026-12-31",
+"pl": "Rixos Premium Dubai, JBR; 19:00",
+"pr": "от 2899 AED",
+"sm": "Новогодняя ночь с британской группой Clean Bandit.",
+"tags": [
+"newyear",
+"concert"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://t.me/dubai_petrovich/16475",
+"src": "tg",
+"s": "dubai_petrovich",
+"p": 16475,
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubai_petrovich-16475-blondish",
+"ti": "BLOND:ISH — Новый год в Surf Club",
+"st": "2026-12-31",
+"en": "2026-12-31",
+"pl": "Surf Club, Palm West Beach; 18:00",
+"pr": "от 450 AED",
+"sm": "Новогодняя вечеринка с диджеем BLOND:ISH на пляже.",
+"tags": [
+"newyear",
+"concert",
+"date"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://t.me/dubai_petrovich/16475",
+"src": "tg",
+"s": "dubai_petrovich",
+"p": 16475,
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-dubai_pike-9715",
+"ti": "Ourdough — лепёшки на закваске и завтраки на воздухе",
+"st": "2026-12-11",
+"en": "",
+"pl": "HEAL Jumeirah и Al Khawaneej",
+"pr": "блюда 38–56 AED",
+"sm": "Пекарня-кафе вернулась на сезон и открыла постоянный адрес: лепёшки на закваске, врапы, карак.",
+"tags": [
+"places"
+],
+"cats": [
+"adults"
+],
+"aud": "all",
+"u": "https://www.instagram.com/ourdough.ae/",
+"src": "tg",
+"s": "dubai_pike",
+"p": 9715,
+"sub": null,
+"ty": "venue",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "tg-familynewsuae-4221",
+"ti": "Winter Wonderverse в House of Hype",
+"st": "2026-12-04",
+"en": "2027-01-03",
+"pl": "House of Hype, Dubai Mall, первый этаж",
+"pr": "149 AED, семейный билет на 4 человек 449 AED; дети до 3 лет бесплатно",
+"sm": "Праздничная программа иммерсивного парка: Гринч в 25 мирах, парад с Сантой, снежные шары и фотозоны.",
+"tags": [
+"newyear",
+"places",
+"weekend"
+],
+"cats": [
+"kidsfun"
+],
+"aud": "all",
+"u": "https://t.me/familynewsuae/4221",
+"src": "tg",
+"s": "familynewsuae",
+"p": 4221,
+"sub": null,
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "pl-urbn-presents-jason-derulo-at-be-beach-dubai",
+"ti": "Jason Derulo в Be Beach",
+"st": "2026-12-17",
+"en": "2026-12-17",
+"pl": "Be Beach, Dubai Harbour; 21:00",
+"pr": "от 250 AED",
+"sm": "Вечер с Jason Derulo на пляже Dubai Harbour.",
+"tags": [
+"concert",
+"date"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://dubai.platinumlist.net/event-tickets/110630/urbn-presents-jason-derulo-at-be-beach-dubai",
+"src": "pl",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "pl-mathame-at-be-beach-dubai",
+"ti": "Mathame в Be Beach",
+"st": "2026-12-19",
+"en": "2026-12-19",
+"pl": "Be Beach, Dubai Harbour",
+"pr": "от 120 AED",
+"sm": "Итальянский дуэт и кинематографичный мелодичный техно.",
+"tags": [
+"concert",
+"weekend"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://dubai.platinumlist.net/event-tickets/110516/mathame-at-be-beach-dubai",
+"src": "pl",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "pl-jamie-jones-at-be-beach-dubai",
+"ti": "Jamie Jones в Be Beach",
+"st": "2026-12-18",
+"en": "2026-12-18",
+"pl": "Be Beach, Dubai Harbour",
+"pr": "от 120 AED",
+"sm": "Андерграунд-хаус от Jamie Jones и Rolbac.",
+"tags": [
+"concert",
+"weekend"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://dubai.platinumlist.net/event-tickets/110531/jamie-jones-at-be-beach-dubai",
+"src": "pl",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "pl-eran-charmeine-house-rules-at-the-penthouse",
+"ti": "House Rules: Eran и Charmeine в The Penthouse",
+"st": "2026-12-12",
+"en": "2026-12-12",
+"pl": "The Penthouse, FIVE Palm Jumeirah",
+"pr": "от 100 AED",
+"sm": "Хаус, афро-хаус и инди-дэнс.",
+"tags": [
+"concert",
+"weekend"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://dubai.platinumlist.net/event-tickets/110403/eran-charmeine-house-rules-at-the-penthouse",
+"src": "pl",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "pl-bohemia-presents-carlo-the-lo-duvall-hodges-tori-levett",
+"ti": "Bohemia: Carlo The Lo, Duvall, Hodges и Tori Levett",
+"st": "2026-12-26",
+"en": "2026-12-26",
+"pl": "Bohemia, FIVE Palm Jumeirah",
+"pr": "от 125 AED",
+"sm": "Хаус, прогрессив и мелодичный техно.",
+"tags": [
+"concert",
+"weekend"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://dubai.platinumlist.net/event-tickets/110528/bohemia-presents-carlo-the-lo-duvall-hodges-tori-levett",
+"src": "pl",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "pl-the-fixies-new-year-adventure-at-toda-in-dubai",
+"ti": "«Фиксики: Новогоднее приключение» в ToDA",
+"st": "2026-12-12",
+"en": "2026-12-12",
+"pl": "Theatre of Digital Art (ToDA), Madinat Jumeirah",
+"pr": "от 150 AED",
+"sm": "Интерактивное семейное шоу с музыкой и визуальными эффектами.",
+"tags": [
+"newyear",
+"concert",
+"weekend"
+],
+"cats": [
+"kidsfun"
+],
+"aud": "kids",
+"u": "https://dubai.platinumlist.net/event-tickets/110327/the-fixies-new-year-adventure-at-toda-in-dubai",
+"src": "pl",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "pl-le-porteur-d-histoire",
+"ti": "Спектакль «Le Porteur d’Histoire» в The Junction",
+"st": "2027-02-05",
+"en": "2027-02-07",
+"pl": "The Junction, Al Quoz",
+"pr": "от 170 AED",
+"sm": "Загадочный квест сквозь историю и континенты — французская пьеса.",
+"tags": [
+"concert",
+"places",
+"games",
+"weekend"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://dubai.platinumlist.net/event-tickets/le-porteur-d-histoire",
+"src": "pl",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "ig-dubai_womensclub-Dguqs28je-_",
+"ti": "Рождественский киновечер «Один дома» на пляже (женский клуб EVA)",
+"st": "2026-12-22",
+"en": "2026-12-22",
+"pl": "Пляж, Дубай; 19:00",
+"pr": "390 AED, попкорн и напитки включены",
+"sm": "Уютный показ «Один дома» у моря с рождественскими декорациями. Дресс-код — Christmas cosy. Только для женщин.",
+"tags": [
+"newyear",
+"games"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://womensclubeva.com/",
+"src": "ig",
+"s": "dubai_womensclub",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "ig-bookendsae-DgumYfYDeHq-bedazzle",
+"ti": "Bedazzling-воркшоп в Bookends Абу-Даби",
+"st": "2026-12-13",
+"en": "2026-12-13",
+"pl": "Bookends, Flavours Hub, Абу-Даби",
+"pr": "",
+"sm": "Праздничный мастер-класс: украшаем обложку своей книги стразами (можно купить книгу на месте).",
+"tags": [
+"master",
+"newyear",
+"weekend"
+],
+"cats": [
+"adults"
+],
+"aud": "all",
+"u": "https://www.instagram.com/bookendsae/",
+"src": "ig",
+"s": "bookendsae",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Абу-Даби",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "ig-bookendsae-DgumYfYDeHq-adclub",
+"ti": "Книжный клуб Bookends в Абу-Даби",
+"st": "2026-12-19",
+"en": "2026-12-19",
+"pl": "Bookends, Flavours Hub, Абу-Даби",
+"pr": "",
+"sm": "Встреча книжного клуба Bookends в Абу-Даби.",
+"tags": [
+"hobby",
+"games",
+"weekend"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.instagram.com/bookendsae/",
+"src": "ig",
+"s": "bookendsae",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Абу-Даби",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "ig-bookendsae-DgumYfYDeHq-story",
+"ti": "Storytelling with Amal в Bookends Абу-Даби",
+"st": "2026-12-23",
+"en": "2026-12-23",
+"pl": "Bookends, Flavours Hub, Абу-Даби; 16:00",
+"pr": "",
+"sm": "Чтение историй вслух в книжном магазине Bookends.",
+"tags": [
+"hobby"
+],
+"cats": [
+"kidsfun"
+],
+"aud": "all",
+"u": "https://www.instagram.com/bookendsae/",
+"src": "ig",
+"s": "bookendsae",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Абу-Даби",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "ig-dubai_calendar-DgwPX1avif-",
+"ti": "Kyla Cobbler — стендап в Dubai Opera",
+"st": "2027-01-05",
+"en": "2027-01-05",
+"pl": "Dubai Opera",
+"pr": "",
+"sm": "Первое выступление австралийской комедиантки в Dubai Opera в рамках Dubai Shopping Festival.",
+"tags": [
+"concert"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.dubaiopera.com/",
+"src": "ig",
+"s": "dubai_calendar",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "ig-dubai_calendar-DgurjQLsbDr",
+"ti": "Quoz Arts Fest в Alserkal Avenue",
+"st": "2027-01-30",
+"en": "2027-01-31",
+"pl": "Alserkal Avenue, Al Quoz",
+"pr": "",
+"sm": "Фестиваль искусства для всей семьи: работы художников со всего мира, шоу, галереи, мастер-классы и фудтраки.",
+"tags": [
+"expo",
+"places"
+],
+"cats": [
+"adults",
+"kidsfun"
+],
+"aud": "all",
+"u": "https://alserkalavenue.ae/",
+"src": "ig",
+"s": "dubai_calendar",
+"p": "",
+"sub": null,
+"ty": "range",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-aft-adventures-317773140",
+"ti": "Поход к бассейнам Shawkah",
+"st": "2026-12-15",
+"en": "2026-12-15",
+"pl": "Wadi Shawkah, Рас-эль-Хайма; 7:30",
+"pr": "",
+"sm": "Маршрут к горным природным бассейнам с группой AFT Adventures.",
+"tags": [
+"sport",
+"places"
+],
+"cats": [
+"sport"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/aft-adventures/events/317773140/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "outdoor",
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-aft-adventures-317751553",
+"ti": "Jebel Jais: вершина Ghaf Summit",
+"st": "2026-12-13",
+"en": "2026-12-13",
+"pl": "Jebel Jais, Рас-эль-Хайма; 7:30",
+"pr": "",
+"sm": "Горный поход на Джебель-Джайс с AFT Adventures.",
+"tags": [
+"sport",
+"places",
+"weekend"
+],
+"cats": [
+"sport"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/aft-adventures/events/317751553/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "outdoor",
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-aft-adventures-317742226",
+"ti": "Скрытый оазис Sal Shehha",
+"st": "2026-12-18",
+"en": "2026-12-18",
+"pl": "Sal Shehha; 14:30",
+"pr": "",
+"sm": "Дневной поход к оазису в горах с AFT Adventures.",
+"tags": [
+"sport",
+"places",
+"weekend"
+],
+"cats": [
+"sport"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/aft-adventures/events/317742226/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "outdoor",
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-aft-adventures-317771361",
+"ti": "Wadi Naqab: каньон Koob",
+"st": "2026-12-19",
+"en": "2026-12-19",
+"pl": "Wadi Naqab, Рас-эль-Хайма; 8:00",
+"pr": "",
+"sm": "Поход по каньону Koob в вади Накаб.",
+"tags": [
+"sport",
+"places",
+"weekend"
+],
+"cats": [
+"sport"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/aft-adventures/events/317771361/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "outdoor",
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-aft-adventures-317773452",
+"ti": "Поход по Wadi Al Milh",
+"st": "2026-12-20",
+"en": "2026-12-20",
+"pl": "Wadi Al Milh; 8:00",
+"pr": "",
+"sm": "Маршрут по вади с AFT Adventures.",
+"tags": [
+"sport",
+"places",
+"weekend"
+],
+"cats": [
+"sport"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/aft-adventures/events/317773452/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "outdoor",
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-aft-adventures-317771975",
+"ti": "Hatta Sign — поход в Хатте",
+"st": "2026-12-27",
+"en": "2026-12-27",
+"pl": "Hatta; 8:00",
+"pr": "",
+"sm": "Подъём к знаменитой надписи Hatta.",
+"tags": [
+"sport",
+"places",
+"weekend"
+],
+"cats": [
+"sport"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/aft-adventures/events/317771975/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "outdoor",
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-aft-adventures-317675382",
+"ti": "Wadi Dhanha: Радужная долина",
+"st": "2026-12-27",
+"en": "2026-12-27",
+"pl": "Wadi Dhanha; 8:00",
+"pr": "",
+"sm": "Поход к разноцветным скалам Rainbow Valley.",
+"tags": [
+"sport",
+"places",
+"weekend"
+],
+"cats": [
+"sport"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/aft-adventures/events/317675382/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "outdoor",
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-alpinetrekkers-317760485",
+"ti": "Тренировочный поход: 1000 ступеней Hebs Village",
+"st": "2026-12-19",
+"en": "2026-12-19",
+"pl": "Hebs Village; 8:00",
+"pr": "",
+"sm": "Первая тренировка группы Alpine Trekkers к восхождениям на Килиманджаро и К2 — подъём по тысяче ступеней.",
+"tags": [
+"sport",
+"places",
+"weekend"
+],
+"cats": [
+"sport"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/alpinetrekkers/events/317760485/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "outdoor",
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-adventure-trails-317731861",
+"ti": "Однодневная поездка в Мусандам",
+"st": "2026-12-13",
+"en": "2026-12-13",
+"pl": "Сбор в Дубае в 7:00",
+"pr": "",
+"sm": "День у моря и гор Мусандама (Оман) с группой Adventure Trails.",
+"tags": [
+"sport",
+"places",
+"weekend"
+],
+"cats": [
+"sport"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/adventure-trails/events/317731861/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "outdoor",
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-explore-quest-club-dubai-317736109",
+"ti": "Вечерняя квест-прогулка по Downtown",
+"st": "2026-12-12",
+"en": "2026-12-12",
+"pl": "Сбор у Maxzi, Boulevard Plaza, Downtown; 17:30",
+"pr": "",
+"sm": "Прогулка по бульвару в формате квеста — Downtown как открытый мир.",
+"tags": [
+"games",
+"places",
+"weekend"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/explore-quest-club-dubai/events/317736109/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-dubai-social-chess-club-317776773",
+"ti": "Шахматный вечер в Peet’s Coffee (Downtown)",
+"st": "2026-12-16",
+"en": "2026-12-16",
+"pl": "Peet’s Coffee, The Lofts, Downtown; 19:00",
+"pr": "",
+"sm": "Шахматы в кафе: доски, наборы и часы есть, можно прийти любого уровня.",
+"tags": [
+"games",
+"sport",
+"hobby"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/dubai-social-chess-club/events/317776773/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "other",
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-chess-club-dubai-317771941",
+"ti": "Шахматы в Bert’s Cafe (The Greens)",
+"st": "2026-12-13",
+"en": "2026-12-13",
+"pl": "Bert’s Cafe & Restaurant, The Greens & Views; 15:00",
+"pr": "",
+"sm": "Встреча шахматного клуба: игра и знакомства.",
+"tags": [
+"games",
+"weekend"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/chess-club-dubai/events/317771941/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-socializinguae-317701726",
+"ti": "Боулинг-вечер в Loco Bear",
+"st": "2026-12-11",
+"en": "2026-12-11",
+"pl": "Loco Bear (рядом с Al Fan Al Emirati); 20:30",
+"pr": "",
+"sm": "Боулинг и знакомства с группой Socializing UAE.",
+"tags": [
+"games",
+"sport",
+"weekend"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/socializinguae/events/317701726/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-moms-in-dubai-317759773",
+"ti": "Кофе для мам с малышами в Magic Planet",
+"st": "2026-12-15",
+"en": "2026-12-15",
+"pl": "Magic Planet, Wafi Mall; 13:00",
+"pr": "",
+"sm": "Мамы знакомятся за кофе, пока малыши играют.",
+"tags": [
+"games"
+],
+"cats": [
+"kidsfun"
+],
+"aud": "all",
+"u": "https://www.meetup.com/moms-in-dubai/events/317759773/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-dubai-women-s-art-club-317449444",
+"ti": "Paint, Sip & Reconnect — арт-встреча для женщин",
+"st": "2026-12-13",
+"en": "2026-12-13",
+"pl": "Paragone by Roasters, Al Wasl Rd; 11:30",
+"pr": "50 AED",
+"sm": "Рисуем, общаемся и пьём кофе — для женщин с любым опытом.",
+"tags": [
+"master",
+"hobby",
+"weekend",
+"games"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/dubai-women-s-art-club-paint-sketch-art-therapy/events/317449444/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-dubai-women-s-art-club-317449541",
+"ti": "Paint your Mood — арт-терапия под музыку",
+"st": "2026-12-19",
+"en": "2026-12-19",
+"pl": "Raw Coffee Company, Al Quoz; 10:30",
+"pr": "65 AED",
+"sm": "Слушаем музыку и переносим настроение на бумагу: цвет, осознанность и общение.",
+"tags": [
+"master",
+"hobby",
+"weekend",
+"games"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/dubai-women-s-art-club-paint-sketch-art-therapy/events/317449541/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-crafters-dubai-317746068",
+"ti": "Рукоделие в Single Fin Cafe",
+"st": "2026-12-12",
+"en": "2026-12-12",
+"pl": "Single Fin Cafe; 14:00",
+"pr": "",
+"sm": "Встреча рукодельниц: приносите свой проект — вязание, вышивку, что угодно.",
+"tags": [
+"hobby",
+"weekend",
+"games"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/crafters-dubai/events/317746068/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-anime-society-dxb-317758739",
+"ti": "Вечер настолок с Anime Society DXB",
+"st": "2026-12-13",
+"en": "2026-12-13",
+"pl": "Hive Board Game Cafe, The Onyx 1; 18:00",
+"pr": "",
+"sm": "Весёлые вечеринки-игры и вопросы для знакомства.",
+"tags": [
+"games",
+"weekend"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/anime-society-dxb/events/317758739/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-social-space-boardgame-night-317751989",
+"ti": "Настолки и ужин в Rove Deira",
+"st": "2026-12-12",
+"en": "2026-12-12",
+"pl": "The Daily, ROVE Deira City Centre; 18:00",
+"pr": "ужин и напиток включены",
+"sm": "Вечер настольных игр, новичков научат правилам.",
+"tags": [
+"games",
+"weekend"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/social-space-boardgame-night/events/317751989/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-make-mingle-317751934",
+"ti": "Мастер-класс: браслет с шармами",
+"st": "2026-12-20",
+"en": "2026-12-20",
+"pl": "Rove City Centre, Deira; 17:00",
+"pr": "материалы и еда включены",
+"sm": "Собираете свой браслет из шармов и забираете домой; опыт не нужен.",
+"tags": [
+"master",
+"weekend",
+"games"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/make-mingle-by-socialspace/events/317751934/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-dubai-mindful-circle-317426483",
+"ti": "Гонг-медитация в полнолуние",
+"st": "2026-12-24",
+"en": "2026-12-24",
+"pl": "DecodeYou Healing Institute; 19:00–20:00",
+"pr": "100 AED",
+"sm": "Медитация под звуки гонга в вечер полнолуния.",
+"tags": [
+"hobby",
+"sport"
+],
+"cats": [
+"adults",
+"yoga"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/dubai-mindful-circle/events/317426483/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "yoga",
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-dubai-beach-volleyball-fri",
+"ti": "Spike Zone: пляжный волейбол по пятницам",
+"st": "2026-12-11",
+"en": "2027-03-01",
+"pl": "Волейбольные корты Kite Beach; пт 20:00",
+"pr": "",
+"sm": "Двухчасовые игры в пляжный волейбол от Spike Zone DXB.",
+"tags": [
+"sport"
+],
+"cats": [
+"sport"
+],
+"aud": "adults",
+"u": "https://www.meetup.com/dubai-beach-volleyball/events/317714966/",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": "water",
+"ty": "recurring",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved",
+"wd": [
+5
+]
+},
+{
+"id": "mu-courtyard-dropins-1215",
+"ti": "Improv Drop-in: Being Present в Courtyard Playhouse",
+"st": "2026-12-15",
+"en": "2026-12-15",
+"pl": "Courtyard Playhouse, Al Quoz; 19:30",
+"pr": "",
+"sm": "Импровизация для личного развития: учимся быть здесь и сейчас.",
+"tags": [
+"hobby",
+"master",
+"games",
+"places"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://courtyardplayhouse.com/event",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "mu-courtyard-dropins-1222",
+"ti": "Improv Drop-in: Storytelling в Courtyard Playhouse",
+"st": "2026-12-22",
+"en": "2026-12-22",
+"pl": "Courtyard Playhouse, Al Quoz; 19:30",
+"pr": "",
+"sm": "Импровизация для личного развития: искусство рассказывать истории.",
+"tags": [
+"hobby",
+"master",
+"games"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://courtyardplayhouse.com/event",
+"src": "mu",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "dn-offweek-soho-garden-1211",
+"ti": "OFFWEEK в HIVE, Soho Garden",
+"st": "2026-12-11",
+"en": "2026-12-11",
+"pl": "HIVE, Soho Garden DXB, Meydan",
+"pr": "",
+"sm": "Ночь андерграунд-электроники от OFFWEEK.",
+"tags": [
+"concert",
+"weekend"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.instagram.com/sohogardendxb/",
+"src": "dn",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "dn-bresh-be-beach-1212",
+"ti": "BRESH в Be Beach",
+"st": "2026-12-12",
+"en": "2026-12-12",
+"pl": "Be Beach, Dubai Harbour",
+"pr": "",
+"sm": "«Самая красивая вечеринка в мире» из Буэнос-Айреса снова в Дубае.",
+"tags": [
+"concert",
+"weekend",
+"date",
+"places"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://www.instagram.com/bebeachdubai/",
+"src": "dn",
+"s": "",
+"p": "",
+"sub": null,
+"ty": "once",
+"city": "Дубай",
+"d": "2026-12-11",
+"status": "approved"
+},
+{
+"id": "dn-mystic-mist-downtown",
+"ti": "Mystic Mist — House of Rituals у Burj Plaza",
+"st": "2026-12-11",
+"en": "",
+"pl": "Burj Plaza, Downtown Dubai; крыша Skymist открыта 24 часа",
+"pr": "",
+"sm": "Новое место с анатолийским гостеприимством: завтраки в Mystic Yard, лёгкое меню Breakmist, вечерний лаунж и круглосуточная крыша с видом на Бурдж-Халифу.",
+"tags": [
+"places",
+"date"
+],
+"cats": [
+"adults"
+],
+"aud": "adults",
+"u": "https://mysticmist.com/",
+"src": "dn",
+"s": "",
+"p": "",
+"sub": null,
 "ty": "venue",
 "city": "Дубай",
 "d": "2026-12-11",

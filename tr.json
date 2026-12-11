@@ -2957,9 +2957,9 @@
 "pr": ""
 },
 "tg-dubaitop777-9741": {
-"ti": "Christmas at Global Village: tree lighting on 9 December and festivities until 30 December",
-"sm": "Lighting of one of the tallest Christmas trees in the UAE and a parade of Santa and his helpers, then a Christmas and New Year programme until 30 December.",
-"pl": "Global Village; 9.12: drone show at 19:00, fireworks at 19:30",
+"ti": "Christmas at Global Village: tree lighting on 11 December and festivities until 30 December",
+"sm": "The tree lighting moved from 9 to 11 December: a drone show, a Santa parade and fireworks; then a Christmas and New Year programme until 30 December.",
+"pl": "Global Village; 11 Dec: drone show at 19:05, then a Santa parade to the tree, fireworks at 19:30",
 "pr": ""
 },
 "tg-dubaidecode-3023": {
@@ -3213,5 +3213,395 @@
 "sm": "Football academy for boys and girls aged 3–18 with UEFA-qualified coaches: age-group training, weekend matches and international tournaments. Schedule by venue on the website (e.g. Al Arqam, Al Barsha: Mon and Wed 17:00–20:00).",
 "pl": "Al Barsha 1 (Al Arqam Private School), Al Barsha South 2 (GEMS Founders), Mirdif, Al Safa 1, Al Jaddaf, Al Mamzar, Al Warqa, Dubai Silicon Oasis, Remraam and Sharjah",
 "pr": "prices on request; trial session available"
+},
+"tg-dubaidecode-3004-barca": {
+"ti": "Barça Football Academy winter camp",
+"sm": "Football training with Barça academy coaches for children aged 5–14.",
+"pl": "DBS Jumeirah Park; 9:00–12:00",
+"pr": "928 AED per week (833 AED for academy members)"
+},
+"tg-dubaidecode-3004-ellevate": {
+"ti": "Ellevate Football Camp — three-day football sessions",
+"sm": "Football camp for children aged 6–14: sessions on 14–16 and 21–23 December.",
+"pl": "GEMS SRI and GEMS Metropole Al Waha; 9:00–12:00",
+"pr": "475 AED for three days"
+},
+"tg-dubaidecode-3004-elite-football": {
+"ti": "Elite Intensive Football Camp (+ goalkeeper session)",
+"sm": "Intensive football camp for children aged 7–14. A separate goalkeeper session at Harrow on 14–18 December.",
+"pl": "Regent, JESS Arabian Ranches, Harrow, NLCS; 8:30–12:30",
+"pr": "210 AED per day or 735 AED per week; 10% sibling discount"
+},
+"tg-dubaidecode-3004-ism": {
+"ti": "ISM Football Camp — winter football camp",
+"sm": "Technique, tactics and games every weekday.",
+"pl": "DIA Emirates Hills, Dwight, Safa British School; weekdays 8:00–13:00",
+"pr": "230 AED per day or 800 AED per week"
+},
+"tg-dubaidecode-3004-onze": {
+"ti": "ONZE Football Camp in Mirdif",
+"sm": "Football camp for children aged 6–14; included in the price for those who sign up for training from January.",
+"pl": "Uptown International School, Mirdif; Mon–Thu 9:00–12:00",
+"pr": "included in the January–March membership (from 1,949 AED per term)"
+},
+"tg-dubaidecode-3004-psg": {
+"ti": "PSG Academy winter camp",
+"sm": "PSG-method training, mini tournaments and a kids-vs-parents match for ages 4–16; a multi-sport camp runs alongside.",
+"pl": "Lycée Georges Pompidou, Academic City; 9:00–15:00",
+"pr": "250 AED per day, 999 AED per week"
+},
+"tg-dubaidecode-3004-nba": {
+"ti": "NBA Basketball Camp",
+"sm": "Basketball camp for ages 7–18, for beginners and those already playing for a school or club.",
+"pl": "DBS Jumeirah Park; Mon–Thu 13:30–16:30, Fri 10:00–13:00",
+"pr": "928 AED per week (833 AED for school members)"
+},
+"tg-dubaidecode-3004-starsport": {
+"ti": "Star Sport Camps — multi-sport",
+"sm": "Football, basketball, gymnastics, volleyball and badminton for ages 4–18.",
+"pl": "Al Safa High School, Ash Mount, DBS Mira, GEMS Al Khaleej, RIT Silicon Oasis, South View; 9:00–13:00",
+"pr": "200 AED per day"
+},
+"tg-dubaidecode-3004-elite-multi": {
+"ti": "Elite Multi-Sport Camp — six activities a day",
+"sm": "Multi-sport camp for ages 4–12: from dodgeball to a mini Olympics.",
+"pl": "Regent, JESS Arabian Ranches, Dubai Heights Academy, NLCS, DIA Al Barsha, Jumeirah Baccalaureate; 8:30–15:30",
+"pr": "273 AED per day or 997 AED per week"
+},
+"tg-dubaidecode-3004-stryx": {
+"ti": "StryxSports Winter Camp — football, basketball, gymnastics",
+"sm": "Sports camp for ages 4–12; DBS Foundation has a group for ages 3–5.",
+"pl": "Citizens, DBS Foundation, Dunecrest, Fairgreen, Scholar’s, Swiss International; 9:00–12:00 or 9:00–15:00",
+"pr": "214 AED per day, 833 AED per week, 500 AED for a week of short days"
+},
+"tg-dubaitop777-9762": {
+"ti": "Dune: One Desert. Two Worlds at the Natural History Museum",
+"sm": "Photographs, props and costumes from the Dune trilogy, filmed in the Liwa desert.",
+"pl": "Natural History Museum Abu Dhabi, Saadiyat",
+"pr": "museum ticket 70 AED"
+},
+"tg-dubaitop777-9759": {
+"ti": "Santa Claus on The Beach, JBR",
+"sm": "Every evening until 25 December, Santa walks along the promenade greeting everyone.",
+"pl": "The Beach, JBR; every evening around 19:00",
+"pr": "free"
+},
+"tg-dubaitop777-9755": {
+"ti": "Festive decorations at Palm West Beach",
+"sm": "Holiday decorations along the Palm promenade until 7 January.",
+"pl": "Palm West Beach, Palm Jumeirah",
+"pr": "free"
+},
+"tg-dubaidecode-3035": {
+"ti": "Topgolf Yas Island — opening 17 December",
+"sm": "The second Topgolf in the UAE: 82 bays on three floors, a golf simulator, shuffleboard, darts and terraces. Kids’ clubs from age 5.",
+"pl": "Yas Island, Abu Dhabi",
+"pr": "180–280 AED per hour per bay, up to 6 players"
+},
+"tg-dubai_pike-9724": {
+"ti": "Home Alone on the big screen at Cinema Akil",
+"sm": "The Christmas classic in the cinema, in English.",
+"pl": "Cinema Akil: 25hours Hotel (10, 12, 15–17, 22–25, 27, 30, 31 December) and Alserkal Avenue (24–27 December)",
+"pr": ""
+},
+"tg-eventsindubai-13509": {
+"ti": "Mafia game party with Mafia Vero",
+"sm": "40 guests at several tables, a game and new acquaintances; you can come alone.",
+"pl": "FRNDS Restaurant, Downtown; 18:00",
+"pr": ""
+},
+"tg-eventsindubai-13487": {
+"ti": "Positive Community New Year gala",
+"sm": "Red carpet, gala dinner, a festive programme and a terrace party overlooking Burj Khalifa. Black Tie.",
+"pl": "Belcanto, Dubai Opera",
+"pr": "300 USD"
+},
+"tg-dubaidecode-3010-district": {
+"ti": "Winter District at the Museum of the Future",
+"sm": "A Christmas tree and festive chalets by the Museum of the Future; last season had a snow zone, Santa’s house and a market. Check the programme on the website.",
+"pl": "Square by Museum of the Future, Jumeirah Emirates Towers",
+"pr": "free"
+},
+"tg-dubaidecode-3010-cocacola": {
+"ti": "Coca-Cola Arena Winter Market at City Walk",
+"sm": "A one-weekend market: gifts from local makers, seasonal food, family activities, the Harmony Movement choir and a vintage car display.",
+"pl": "In front of Coca-Cola Arena, City Walk; 13:00–22:00",
+"pr": "free"
+},
+"tg-dubaidecode-3011-culinara": {
+"ti": "Culinara Festive Market at One Za’abeel",
+"sm": "A Christmas food market: 11 concepts, raclette, churros, stollen, panettone. Gingerbread house workshop at Aelia on 21–27 December.",
+"pl": "The Link, One Za’abeel; 12:00–23:30",
+"pr": "food à la carte; gingerbread workshop 150 AED (kids) / 300 AED (adults)"
+},
+"tg-dubaidecode-3011-icd": {
+"ti": "Christmas market at ICD Brookfield Place",
+"sm": "Gifts and décor from local brands, treats and workshops: ornament painting, embroidery, candle making (book in advance).",
+"pl": "ICD Brookfield Place, DIFC, Level 1; 12:00–22:00",
+"pr": "free entry"
+},
+"tg-dubai_petrovich-16475-cleanbandit": {
+"ti": "Clean Bandit — New Year’s Eve at Rixos Premium",
+"sm": "New Year’s Eve with British band Clean Bandit.",
+"pl": "Rixos Premium Dubai, JBR; 19:00",
+"pr": "from 2,899 AED"
+},
+"tg-dubai_petrovich-16475-blondish": {
+"ti": "BLOND:ISH — New Year’s Eve at Surf Club",
+"sm": "A New Year’s Eve beach party with DJ BLOND:ISH.",
+"pl": "Surf Club, Palm West Beach; 18:00",
+"pr": "from 450 AED"
+},
+"tg-dubai_pike-9715": {
+"ti": "Ourdough — sourdough flatbreads and outdoor breakfasts",
+"sm": "The bakery-café is back for the season with a permanent address: sourdough flatbreads, wraps, karak.",
+"pl": "HEAL Jumeirah and Al Khawaneej",
+"pr": "dishes 38–56 AED"
+},
+"tg-familynewsuae-4221": {
+"ti": "Winter Wonderverse at House of Hype",
+"sm": "The immersive park’s festive programme: the Grinch across 25 worlds, a parade with Santa, giant snow globes and photo zones.",
+"pl": "House of Hype, Dubai Mall, ground floor",
+"pr": "149 AED, family pass for 4 — 449 AED; under 3 free"
+},
+"pl-urbn-presents-jason-derulo-at-be-beach-dubai": {
+"ti": "Jason Derulo at Be Beach",
+"sm": "An evening with Jason Derulo on the beach at Dubai Harbour.",
+"pl": "Be Beach, Dubai Harbour; 21:00",
+"pr": "from 250 AED"
+},
+"pl-mathame-at-be-beach-dubai": {
+"ti": "Mathame at Be Beach",
+"sm": "The Italian duo’s cinematic melodic techno.",
+"pl": "Be Beach, Dubai Harbour",
+"pr": "from 120 AED"
+},
+"pl-jamie-jones-at-be-beach-dubai": {
+"ti": "Jamie Jones at Be Beach",
+"sm": "Underground house from Jamie Jones and Rolbac.",
+"pl": "Be Beach, Dubai Harbour",
+"pr": "from 120 AED"
+},
+"pl-eran-charmeine-house-rules-at-the-penthouse": {
+"ti": "House Rules: Eran and Charmeine at The Penthouse",
+"sm": "House, Afro house and indie dance.",
+"pl": "The Penthouse, FIVE Palm Jumeirah",
+"pr": "from 100 AED"
+},
+"pl-bohemia-presents-carlo-the-lo-duvall-hodges-tori-levett": {
+"ti": "Bohemia: Carlo The Lo, Duvall, Hodges and Tori Levett",
+"sm": "House, progressive and melodic techno.",
+"pl": "Bohemia, FIVE Palm Jumeirah",
+"pr": "from 125 AED"
+},
+"pl-the-fixies-new-year-adventure-at-toda-in-dubai": {
+"ti": "The Fixies New Year Adventure at ToDA",
+"sm": "An interactive family show with music and visual effects.",
+"pl": "Theatre of Digital Art (ToDA), Madinat Jumeirah",
+"pr": "from 150 AED"
+},
+"pl-le-porteur-d-histoire": {
+"ti": "Le Porteur d’Histoire at The Junction",
+"sm": "A mysterious quest across history and continents — a French play.",
+"pl": "The Junction, Al Quoz",
+"pr": "from 170 AED"
+},
+"ig-dubai_womensclub-Dguqs28je-_": {
+"ti": "Christmas movie night: Home Alone on the beach (EVA women’s club)",
+"sm": "A cosy screening of Home Alone by the sea with Christmas décor. Dress code: Christmas cosy. Women only.",
+"pl": "Beach, Dubai; 19:00",
+"pr": "390 AED, popcorn and drinks included"
+},
+"ig-bookendsae-DgumYfYDeHq-bedazzle": {
+"ti": "Bedazzling workshop at Bookends Abu Dhabi",
+"sm": "A festive workshop: decorate your book cover with rhinestones (books available to buy on site).",
+"pl": "Bookends, Flavours Hub, Abu Dhabi",
+"pr": ""
+},
+"ig-bookendsae-DgumYfYDeHq-adclub": {
+"ti": "Bookends book club in Abu Dhabi",
+"sm": "A meeting of the Bookends book club in Abu Dhabi.",
+"pl": "Bookends, Flavours Hub, Abu Dhabi",
+"pr": ""
+},
+"ig-bookendsae-DgumYfYDeHq-story": {
+"ti": "Storytelling with Amal at Bookends Abu Dhabi",
+"sm": "Stories read aloud at the Bookends bookshop.",
+"pl": "Bookends, Flavours Hub, Abu Dhabi; 16:00",
+"pr": ""
+},
+"ig-dubai_calendar-DgwPX1avif-": {
+"ti": "Kyla Cobbler — stand-up at Dubai Opera",
+"sm": "The Australian comedian’s first show at Dubai Opera, part of Dubai Shopping Festival.",
+"pl": "Dubai Opera",
+"pr": ""
+},
+"ig-dubai_calendar-DgurjQLsbDr": {
+"ti": "Quoz Arts Fest at Alserkal Avenue",
+"sm": "A family arts festival: works by artists from around the world, shows, galleries, workshops and food trucks.",
+"pl": "Alserkal Avenue, Al Quoz",
+"pr": ""
+},
+"mu-aft-adventures-317773140": {
+"ti": "Shawkah pools hike",
+"sm": "A route to natural mountain pools with AFT Adventures.",
+"pl": "Wadi Shawkah, Ras Al Khaimah; 7:30",
+"pr": ""
+},
+"mu-aft-adventures-317751553": {
+"ti": "Jebel Jais: Ghaf Summit",
+"sm": "A mountain hike on Jebel Jais with AFT Adventures.",
+"pl": "Jebel Jais, Ras Al Khaimah; 7:30",
+"pr": ""
+},
+"mu-aft-adventures-317742226": {
+"ti": "Hidden oasis of Sal Shehha",
+"sm": "A day hike to a mountain oasis with AFT Adventures.",
+"pl": "Sal Shehha; 14:30",
+"pr": ""
+},
+"mu-aft-adventures-317771361": {
+"ti": "Wadi Naqab: Koob Canyon",
+"sm": "A hike through Koob Canyon in Wadi Naqab.",
+"pl": "Wadi Naqab, Ras Al Khaimah; 8:00",
+"pr": ""
+},
+"mu-aft-adventures-317773452": {
+"ti": "Wadi Al Milh hike",
+"sm": "A wadi route with AFT Adventures.",
+"pl": "Wadi Al Milh; 8:00",
+"pr": ""
+},
+"mu-aft-adventures-317771975": {
+"ti": "Hatta Sign hike",
+"sm": "A climb to the famous Hatta sign.",
+"pl": "Hatta; 8:00",
+"pr": ""
+},
+"mu-aft-adventures-317675382": {
+"ti": "Wadi Dhanha: Rainbow Valley",
+"sm": "A hike to the colourful rocks of Rainbow Valley.",
+"pl": "Wadi Dhanha; 8:00",
+"pr": ""
+},
+"mu-alpinetrekkers-317760485": {
+"ti": "Training hike: 1,000 steps of Hebs Village",
+"sm": "Alpine Trekkers’ first training hike towards Kilimanjaro and K2 — climbing a thousand steps.",
+"pl": "Hebs Village; 8:00",
+"pr": ""
+},
+"mu-adventure-trails-317731861": {
+"ti": "Day trip to Musandam",
+"sm": "A day of sea and mountains in Musandam (Oman) with Adventure Trails.",
+"pl": "Meet in Dubai at 7:00",
+"pr": ""
+},
+"mu-explore-quest-club-dubai-317736109": {
+"ti": "Evening quest walk in Downtown",
+"sm": "A quest-style walk along the Boulevard — Downtown as an open world.",
+"pl": "Meet at Maxzi, Boulevard Plaza, Downtown; 17:30",
+"pr": ""
+},
+"mu-dubai-social-chess-club-317776773": {
+"ti": "Chess night at Peet’s Coffee (Downtown)",
+"sm": "Chess at a café: boards, sets and clocks provided, all levels welcome.",
+"pl": "Peet’s Coffee, The Lofts, Downtown; 19:00",
+"pr": ""
+},
+"mu-chess-club-dubai-317771941": {
+"ti": "Chess at Bert’s Cafe (The Greens)",
+"sm": "A chess club meetup: games and new acquaintances.",
+"pl": "Bert’s Cafe & Restaurant, The Greens & Views; 15:00",
+"pr": ""
+},
+"mu-socializinguae-317701726": {
+"ti": "Bowling night at Loco Bear",
+"sm": "Bowling and socialising with Socializing UAE.",
+"pl": "Loco Bear (near Al Fan Al Emirati); 20:30",
+"pr": ""
+},
+"mu-moms-in-dubai-317759773": {
+"ti": "Coffee for mums with little ones at Magic Planet",
+"sm": "Mums meet over coffee while the kids play.",
+"pl": "Magic Planet, Wafi Mall; 13:00",
+"pr": ""
+},
+"mu-dubai-women-s-art-club-317449444": {
+"ti": "Paint, Sip & Reconnect — art meetup for women",
+"sm": "Painting, chatting and coffee — for women of any experience.",
+"pl": "Paragone by Roasters, Al Wasl Rd; 11:30",
+"pr": "50 AED"
+},
+"mu-dubai-women-s-art-club-317449541": {
+"ti": "Paint your Mood — art therapy to music",
+"sm": "Listen to music and put your mood on paper: colour, mindfulness and conversation.",
+"pl": "Raw Coffee Company, Al Quoz; 10:30",
+"pr": "65 AED"
+},
+"mu-crafters-dubai-317746068": {
+"ti": "Crafting at Single Fin Cafe",
+"sm": "A crafters’ meetup: bring your own project — knitting, embroidery, anything.",
+"pl": "Single Fin Cafe; 14:00",
+"pr": ""
+},
+"mu-anime-society-dxb-317758739": {
+"ti": "Board game night with Anime Society DXB",
+"sm": "Fun party games and icebreaker questions.",
+"pl": "Hive Board Game Cafe, The Onyx 1; 18:00",
+"pr": ""
+},
+"mu-social-space-boardgame-night-317751989": {
+"ti": "Board games and dinner at Rove Deira",
+"sm": "A board game night; beginners will be taught the rules.",
+"pl": "The Daily, ROVE Deira City Centre; 18:00",
+"pr": "dinner and a drink included"
+},
+"mu-make-mingle-317751934": {
+"ti": "Workshop: make a charm bracelet",
+"sm": "Build your own charm bracelet and take it home; no experience needed.",
+"pl": "Rove City Centre, Deira; 17:00",
+"pr": "materials and food included"
+},
+"mu-dubai-mindful-circle-317426483": {
+"ti": "Full moon gong bath meditation",
+"sm": "Meditation to the sound of gongs on the full moon evening.",
+"pl": "DecodeYou Healing Institute; 19:00–20:00",
+"pr": "100 AED"
+},
+"mu-dubai-beach-volleyball-fri": {
+"ti": "Spike Zone: beach volleyball on Fridays",
+"sm": "Two-hour beach volleyball sessions by Spike Zone DXB.",
+"pl": "Kite Beach volleyball courts; Fri 20:00",
+"pr": ""
+},
+"mu-courtyard-dropins-1215": {
+"ti": "Improv Drop-in: Being Present at Courtyard Playhouse",
+"sm": "Improv for personal development: learning to be in the moment.",
+"pl": "Courtyard Playhouse, Al Quoz; 19:30",
+"pr": ""
+},
+"mu-courtyard-dropins-1222": {
+"ti": "Improv Drop-in: Storytelling at Courtyard Playhouse",
+"sm": "Improv for personal development: the art of telling stories.",
+"pl": "Courtyard Playhouse, Al Quoz; 19:30",
+"pr": ""
+},
+"dn-offweek-soho-garden-1211": {
+"ti": "OFFWEEK at HIVE, Soho Garden",
+"sm": "A night of underground electronic music by OFFWEEK.",
+"pl": "HIVE, Soho Garden DXB, Meydan",
+"pr": ""
+},
+"dn-bresh-be-beach-1212": {
+"ti": "BRESH at Be Beach",
+"sm": "“The most beautiful party in the world” from Buenos Aires is back in Dubai.",
+"pl": "Be Beach, Dubai Harbour",
+"pr": ""
+},
+"dn-mystic-mist-downtown": {
+"ti": "Mystic Mist — House of Rituals at Burj Plaza",
+"sm": "A new venue with Anatolian hospitality: breakfasts at Mystic Yard, a lighter Breakmist menu, an evening lounge and a 24-hour rooftop overlooking Burj Khalifa.",
+"pl": "Burj Plaza, Downtown Dubai; Skymist rooftop open 24 hours",
+"pr": ""
 }
 }
