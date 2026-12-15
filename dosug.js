@@ -11,6 +11,33 @@ let DB=null, EDITOR=false, view="site", edOn=false;
 const CATS = EN?{newyear:"New Year",camp:"Camps",concert:"Concerts & shows",places:"Places to visit",food:"Where to eat",sport:"Sport",sportev:"Sports events",master:"Workshops",hobby:"Hobbies & courses",expo:"Exhibitions & talks",weekend:"Weekend ideas",date:"Date ideas",games:"Games & socialising"}:{newyear:"Новый год",camp:"Лагеря",concert:"Концерты и шоу",places:"Интересные места",food:"Где поесть",sport:"Спорт",sportev:"Спортивные события",master:"Мастер-классы",hobby:"Хобби и курсы",expo:"Выставки и лекции",weekend:"Куда сходить на выходные",date:"Куда сходить на свидание",games:"Игры и общение"};
 const SUBS = EN?{padel:"Padel",tennis:"Tennis",dance:"Dance",yoga:"Yoga & Pilates",water:"Water sports",riding:"Horse riding",winter:"Ice & ski",run:"Running",cycle:"Cycling",fight:"Combat sports",outdoor:"Hiking & trips",other:"Other"}:{padel:"Падел",tennis:"Теннис",dance:"Танцы",yoga:"Йога и пилатес",water:"Водный спорт",riding:"Верховая езда",winter:"Каток и лыжи",run:"Бег",cycle:"Вело",fight:"Единоборства",outdoor:"Хайкинг и выезды",other:"Другое"};
 const FSUBS = EN?{promo:"Deals",brunch:"Brunches",music:"Live music",breakfast:"Breakfasts"}:{promo:"Акции",brunch:"Бранчи",music:"Живая музыка",breakfast:"Завтраки"};
+const AREAS = EN?{marina:"Marina, JBR, JLT",palm:"Palm Jumeirah",downtown:"Downtown, DIFC, Business Bay",jumeirah:"Jumeirah, Umm Suqeim",barsha:"Al Quoz, Al Barsha",old:"Deira, Bur Dubai, Creek",east:"Mirdif, Festival City, Nad Al Sheba",south:"Dubai Hills, JVC, Sports City",outer:"Expo, Global Village, theme parks",hatta:"Hatta and out-of-town trips",saadiyat:"Saadiyat",yas:"Yas",adcity:"Abu Dhabi city",alain:"Al Ain",dhafra:"Al Dhafra, Liwa"}:{marina:"Марина, JBR, JLT",palm:"Пальма",downtown:"Даунтаун, DIFC, Бизнес-Бей",jumeirah:"Джумейра, Умм-Сукейм",barsha:"Аль-Куоз, Аль-Барша",old:"Дейра, Бур-Дубай, Крик",east:"Мирдиф, Фестивал-Сити, Над-аш-Шиба",south:"Дубай-Хиллс, JVC, Спортс-Сити",outer:"Экспо, Global Village, парки",hatta:"Хатта и выезды за город",saadiyat:"Саадият",yas:"Яс",adcity:"Абу-Даби, центр",alain:"Аль-Айн",dhafra:"Аль-Дафра, Лива"};
+const AREA_OF_CITY = {"Дубай":["marina","palm","downtown","jumeirah","barsha","old","east","south","outer","hatta"],"Абу-Даби":["saadiyat","yas","adcity","alain","dhafra"]};
+const AREA_RULES = [
+ ["hatta",/hatta|хатт|wadi |jebel jais|ras al khaimah|рас.эль.хайм|khorfakkan|восточное побережье|kebdah|hebs village|sal shehha|al ruwayyah|al quaa|al qudra|seih al salam|madinat hind|lisaili|al lisaili|marmoom|dubai.al ain road|dubai–al ain|пустын/i,1],
+ ["palm",/palm jumeirah|palm west|the palm|five palm|atlantis|zabeel saray|st\.? regis gardens|six senses the palm|bohemia|the penthouse|surf club|club vista mare|nakheel mall|palm jumeirah mall|пальм/i],
+ ["marina",/jumeirah lakes|jumeirah beach residence|marina(?! rashid)|jbr|jlt|dmcc|bluewaters|emaar beachfront|dubai harbour|ushua|be beach|media city|media one|internet city|al sufouh|mina seyahi|barsha heights|tecom|the onyx|the greens|p7 arena|the agenda|paddington|playa pacha|pacha icons|five luxe|pure sky|rixos premium|cluster [a-z]|lucky voice|la cantine|delano|dubai college|emirates golf club|sirene beach|little mykonos|марин/i],
+ ["south",/jumeirah village|jumeirah park|jumeirah golf|jvc|jvt|dubai hills|sports city|motor city|arabian ranches|damac hills|al barari|studio city|al barsha south|the springs|springs \d|emirates hills|the els club|silicon oasis|miracle garden|me.aisem|academic city|town square|polo & equestrian/i],
+ ["downtown",/downtown|dubai mall|burj khalifa|souk al bahar|difc|gate village|gate avenue|brookfield|business bay|бизнес.?бей|za.abeel|zabeel|trade cent|world trade|dwtc|jumeirah emirates towers|emirates towers|museum of the future|dubai opera|coca.cola arena|city walk|al wasl(?! road| rd| plaza)|boulevard|paramount|loop|marriott marquis|sls dubai|hushh|social district|sheikh zayed road|the lofts|frnds|le piaf|raspoutine|shanghai me|ramee dream|bagatelle|sobremesa|haratbillionaire|ce la vi|cé la vi|address sky view|habtoor|blu dubai|one central|cavo|troy|helipad|galleria|даунтаун/i],
+ ["jumeirah",/madinat jumeirah|toda|theatre of digital art|jumeirah beach hotel|meyana|burj al arab|mina a.salam|umm suqeim|kite beach|sunset beach|al manara|al safa|pearl jumeira|four seasons resort jumeirah|nammos|mandarin oriental jumeira|al wasl road|al wasl rd|police academy park|jumeirah|джумейр/i],
+ ["barsha",/al quoz|alserkal|courtyard playhouse|the junction|mall of the emirates|\bmoe\b|ski dubai|covent garden|al barsha|times square center|msk eastside|scarab|raw coffee|the fridge|аль.куоз/i],
+ ["old",/deira|bur dubai|al fahidi|al seef|shindagha|dubai creek|creek harbour|al garhoud|garhoud|wafi|jaddaf|port rashid|mina rashid|qe2|karama|etihad museum|abu hail|rashid stadium|al mamzar|al jalila|creek park|dolphinarium|creek beach|khalid bin al waleed|дейр/i],
+ ["east",/mirdif|al nahda|al twar|al tawar|dafza|al khawaneej|al qusais|bowling centre|festival city|nad al sheba|meydan|mushrif|al warqa|safari park/i],
+ ["outer",/expo city|al wasl plaza|global village|dubai parks|riverland|legoland|motiongate|img worlds|jafza|dubai investments\? park|\bdip\b|jebel ali|dubai south/i],
+ ["saadiyat",/saadiyat|саадият/i],
+ ["yas",/yas |yas$|yas,|yas island|etihad arena|ferrari world|warner bros|seaworld|yas bay|яс /i],
+ ["alain",/al ain|аль.айн|jebel hafit/i],
+ ["dhafra",/al dhafra|liwa|tal moreeb|лива/i],
+ ["adcity",/emirates palace|corniche|al maryah|reem island|zayed sports city|qasr al watan|sheikh zayed grand mosque|mangrove|al bateen|flavours hub|marina mall|cultural foundation|abu dhabi|абу.даби/i]
+];
+function areasOf(e){
+  if(e.ar) return String(e.ar).split(",").filter(Boolean);
+  const own=AREA_OF_CITY[e.city]; if(!own) return [];
+  let s=" "+String(e.pl||"").replace(/\(напротив[^)]*\)/ig,"").replace(/;\s*сбор[^;]*/ig,"").replace(/рядом с dubai.?al ain road/ig,"").replace(/(mina rashid|marasi bay) marina/ig,"$1")+" ", out=[];
+  for(const [k,re,stop] of AREA_RULES){ if(!own.includes(k)) continue; const g=new RegExp(re.source,"ig"); if(g.test(s)){out.push(k); if(stop) break; s=s.replace(g," ");} }
+  if(e.city==="Абу-Даби" && out.length>1) out=out.filter(k=>k!=="adcity");
+  return out;
+}
 const SUBOF = c => c==="food"?FSUBS:SUBS;
 const hasSub = c => c==="sport"||c==="sportev"||c==="food";
 const OLD2NEW = {kidsfun:"weekend",kidsdev:"hobby",adults:"date",sport:"sport",yoga:"sport",food:"date",beauty:"date",cowork:"places",other:"weekend"};
@@ -19,7 +46,7 @@ const SURVEY = EN?{newyear:"en/entertainment",camp:"en/kidsentertainment",sporte
 const AUDS = EN?{any:"All",kids:"With kids",adults:"Adults"}:{any:"Все",kids:"С детьми",adults:"Взрослым"};
 const MON = EN?["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]:["янв","фев","мар","апр","мая","июн","июл","авг","сен","окт","ноя","дек"];
 const WD = EN?["Sun","Mon","Tue","Wed","Thu","Fri","Sat"]:["вс","пн","вт","ср","чт","пт","сб"];
-const state = {w:"weekend", cat:null, sub:null, aud:"any", city:"all", q:"", d1:"", d2:""};
+const state = {w:"weekend", cat:null, sub:null, ar:null, aud:"any", city:"all", q:"", d1:"", d2:""};
 try{const s=JSON.parse(localStorage.getItem("leisure-f")||"null"); if(s){state.w=s.w||state.w; state.aud=s.aud||"any"; state.city=s.city||"all";}}catch(e){}
 
 const iso = d => d.toISOString().slice(0,10);
@@ -51,7 +78,9 @@ function matches(e,a,b){
 function weekendWin(){const g=parse(TODAY).getUTCDay(); if(g===0) return [TODAY,TODAY]; const sat=add(TODAY,(6-g+7)%7); return [sat,add(sat,1)];}
 const NY_OFF=Date.now()>=new Date(2027,0,1).getTime();
 function tagsOf(e){const s=new Set(tagsRaw(e)); if(NY_OFF) s.delete("newyear"); if(e.ty!=="venue"){const [a,b]=weekendWin(); if(matches(e,a,b)) s.add("weekend");} return s;}
-function passFilters(e,{cat=true}={}){
+const areaKeys = e => state.city==="other" ? [e.city] : areasOf(e);
+const areaLabel = k => state.city==="other" ? cityName(k) : (AREAS[k]||k);
+function passFilters(e,{cat=true,ar=true}={}){
   if(cat && state.cat && !tagsOf(e).has(state.cat)) return false;
   if(cat && (state.cat==="sport"||state.cat==="sportev") && state.sub && e.sub!==state.sub) return false;
   if(cat && state.cat==="food" && state.sub && e.fs!==state.sub) return false;
@@ -60,7 +89,8 @@ function passFilters(e,{cat=true}={}){
   if(state.city==="dubai" && e.city!=="Дубай") return false;
   if(state.city==="ad" && e.city!=="Абу-Даби") return false;
   if(state.city==="other" && (e.city==="Дубай"||e.city==="Абу-Даби")) return false;
-  if(state.q){const h=(e.ti+" "+e.pl+" "+e.sm+" "+e.city).toLowerCase(); if(!h.includes(state.q)) return false;}
+  if(ar && state.ar && state.city!=="all" && !areaKeys(e).includes(state.ar)) return false;
+  if(state.q){const h=(e.ti+" "+e.pl+" "+e.sm+" "+e.city+" "+areasOf(e).map(k=>AREAS[k]).join(" ")).toLowerCase(); if(!h.includes(state.q)) return false;}
   return true;
 }
 const esc = s => String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -104,6 +134,7 @@ function editor(e){
   return `<div class="ed">
     <div class="row"><span class="st ${st}">${st==="approved"?"на сайте":st==="pending"?"на проверке":"отклонено"}</span><input type="text" aria-label="Название" data-act="f" data-f="ti" data-id="${id}" value="${esc(e.ti)}"></div>
     <div class="row">${chips}</div>
+    ${AREA_OF_CITY[e.city]?`<div class="row"><label>Район</label><select aria-label="Район" data-act="f" data-f="ar" data-id="${id}"><option value=""${e.ar?"":" selected"}>авто: ${esc(areasOf(Object.assign({},e,{ar:""})).map(k=>AREAS[k]).join(", ")||"не определён")}</option>${AREA_OF_CITY[e.city].map(k=>`<option value="${k}"${e.ar===k?" selected":""}>${AREAS[k]}</option>`).join("")}</select></div>`:""}
     <div class="row"><label>Ссылка организатора</label><input type="text" aria-label="Ссылка организатора" data-act="f" data-f="u" data-id="${id}" value="${esc(e.u)}" placeholder="https://…"></div>
     <div class="row"><label>Для кого</label><select data-act="f" data-f="aud" data-id="${id}">${[["all","всей семье"],["kids","детям"],["adults","взрослым"]].map(([v,l])=>`<option value="${v}"${e.aud===v?" selected":""}>${l}</option>`).join("")}</select>
       ${e.ty==="venue"?"":`<label>с</label><input type="date" data-act="f" data-f="st" data-id="${id}" value="${esc(e.st)}"><label>по</label><input type="date" data-act="f" data-f="en" data-id="${id}" value="${esc(e.en)}">`}</div>
@@ -156,6 +187,12 @@ function render(){
   document.getElementById("subs").innerHTML = `<button class="chip" data-sub="" aria-pressed="${!state.sub}">${state.cat==="food"?T("Всё","All"):T("Все виды","All sports")}</button>` + Object.keys(SUBOF(state.cat)).filter(k=>scnt[k]||state.sub===k).map(k=>`<button class="chip" data-sub="${k}" aria-pressed="${state.sub===k}">${SUBOF(state.cat)[k]}<span class="n">${scnt[k]||0}</span></button>`).join("");
   document.getElementById("auds").innerHTML = Object.entries(AUDS).map(([k,v])=>`<button class="chip" data-aud="${k}" aria-pressed="${state.aud===k}">${v}</button>`).join("");
   document.getElementById("cities").innerHTML = [["all",T("Все","All")],["dubai",T("Дубай","Dubai")],["ad",T("Абу-Даби","Abu Dhabi")],["other",T("Другие эмираты","Other emirates")]].map(([k,v])=>`<button class="chip" data-city="${k}" aria-pressed="${state.city===k}">${v}</button>`).join("");
+  {let r=document.getElementById("areaRow"); if(!r){const c=document.getElementById("cities"); r=document.createElement("div"); r.className="row"; r.id="areaRow"; r.innerHTML=`<span class="lbl">${T("Район","Area")}</span><div class="row" id="areas"></div>`; (c.closest(".filters > .row")||c.parentNode).insertAdjacentElement("afterend",r);}
+   const acnt={}; if(state.city!=="all") inWin.filter(e=>passFilters(e,{ar:false})).forEach(e=>areaKeys(e).forEach(k=>acnt[k]=(acnt[k]||0)+1));
+   const order = state.city==="dubai"?AREA_OF_CITY["Дубай"]:state.city==="ad"?AREA_OF_CITY["Абу-Даби"]:Object.keys(acnt).sort();
+   const keys = order.filter(k=>acnt[k]||state.ar===k);
+   r.hidden = state.city==="all" || !keys.length;
+   document.getElementById("areas").innerHTML = `<button class="chip" data-ar="" aria-pressed="${!state.ar}">${state.city==="other"?T("Все эмираты","All emirates"):T("Все районы","All areas")}</button>` + keys.map(k=>`<button class="chip" data-ar="${esc(k)}" aria-pressed="${state.ar===k}">${esc(areaLabel(k))}<span class="n">${acnt[k]||0}</span></button>`).join("");}
   const shown = inWin.filter(passFilters);
   const evs = shown.filter(e=>e.ty!=="venue").sort((x,y)=>{const xs=(x.st||"")<a?a:x.st, ys=(y.st||"")<a?a:y.st; return xs<ys?-1:xs>ys?1:(x.en||x.st||"").localeCompare(y.en||y.st||"");});
   const vns = shown.filter(e=>e.ty==="venue").sort((x,y)=>(y.st||y.d).localeCompare(x.st||x.d));
@@ -174,7 +211,8 @@ document.querySelector(".filters").addEventListener("click",ev=>{const t=ev.targ
   if(t.dataset.cat!==undefined){const k=t.dataset.cat||null; state.cat = state.cat===k?null:k; state.sub=null;}
   if(t.dataset.sub!==undefined){state.sub=t.dataset.sub||null;}
   if(t.dataset.aud) state.aud=t.dataset.aud;
-  if(t.dataset.city) state.city=t.dataset.city;
+  if(t.dataset.city){ if(state.city!==t.dataset.city) state.ar=null; state.city=t.dataset.city; }
+  if(t.dataset.ar!==undefined) state.ar=t.dataset.ar||null;
   render();});
 const d1=document.getElementById("d1"), d2=document.getElementById("d2");
 d1.addEventListener("change",()=>{state.d1=d1.value; render();});
