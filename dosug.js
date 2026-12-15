@@ -8,11 +8,14 @@ const cityName=c=>EN?(CITY_EN[c]||c):c;
 const EVENTS = [];
 let ITEMS = EVENTS.map(e=>Object.assign({status:"approved"},e));
 let DB=null, EDITOR=false, view="site", edOn=false;
-const CATS = EN?{newyear:"New Year",camp:"Camps",concert:"Concerts & shows",places:"Places to visit",sport:"Sport",sportev:"Sports events",master:"Workshops",hobby:"Hobbies & courses",expo:"Exhibitions & talks",weekend:"Weekend ideas",date:"Date ideas",games:"Games & socialising"}:{newyear:"Новый год",camp:"Лагеря",concert:"Концерты и шоу",places:"Интересные места",sport:"Спорт",sportev:"Спортивные события",master:"Мастер-классы",hobby:"Хобби и курсы",expo:"Выставки и лекции",weekend:"Куда сходить на выходные",date:"Куда сходить на свидание",games:"Игры и общение"};
+const CATS = EN?{newyear:"New Year",camp:"Camps",concert:"Concerts & shows",places:"Places to visit",food:"Where to eat",sport:"Sport",sportev:"Sports events",master:"Workshops",hobby:"Hobbies & courses",expo:"Exhibitions & talks",weekend:"Weekend ideas",date:"Date ideas",games:"Games & socialising"}:{newyear:"Новый год",camp:"Лагеря",concert:"Концерты и шоу",places:"Интересные места",food:"Где поесть",sport:"Спорт",sportev:"Спортивные события",master:"Мастер-классы",hobby:"Хобби и курсы",expo:"Выставки и лекции",weekend:"Куда сходить на выходные",date:"Куда сходить на свидание",games:"Игры и общение"};
 const SUBS = EN?{padel:"Padel",tennis:"Tennis",dance:"Dance",yoga:"Yoga & Pilates",water:"Water sports",riding:"Horse riding",winter:"Ice & ski",run:"Running",cycle:"Cycling",fight:"Combat sports",outdoor:"Hiking & trips",other:"Other"}:{padel:"Падел",tennis:"Теннис",dance:"Танцы",yoga:"Йога и пилатес",water:"Водный спорт",riding:"Верховая езда",winter:"Каток и лыжи",run:"Бег",cycle:"Вело",fight:"Единоборства",outdoor:"Хайкинг и выезды",other:"Другое"};
+const FSUBS = EN?{promo:"Deals",brunch:"Brunches",music:"Live music",breakfast:"Breakfasts"}:{promo:"Акции",brunch:"Бранчи",music:"Живая музыка",breakfast:"Завтраки"};
+const SUBOF = c => c==="food"?FSUBS:SUBS;
+const hasSub = c => c==="sport"||c==="sportev"||c==="food";
 const OLD2NEW = {kidsfun:"weekend",kidsdev:"hobby",adults:"date",sport:"sport",yoga:"sport",food:"date",beauty:"date",cowork:"places",other:"weekend"};
 const tagsRaw = e => Array.isArray(e.tags)&&e.tags.length ? e.tags : [...new Set((e.cats||[]).map(c=>OLD2NEW[c]||"weekend"))];
-const SURVEY = EN?{newyear:"en/entertainment",camp:"en/kidsentertainment",sportev:"en/sport",sport:"en/sport",weekend:"en/kidsentertainment",concert:"en/entertainment",places:"en/entertainment",master:"en/entertainment",hobby:"en/entertainment",expo:"en/entertainment",date:"en/entertainment",games:"en/entertainment"}:{newyear:"razvlecheniya-dlya-vzroslyh",camp:"razvlecheniya-dlya-detej",sportev:"sport",concert:"razvlecheniya-dlya-vzroslyh",places:"razvlecheniya-dlya-vzroslyh",sport:"sport",master:"razvlecheniya-dlya-vzroslyh",hobby:"razvlecheniya-dlya-vzroslyh",expo:"razvlecheniya-dlya-vzroslyh",weekend:"razvlecheniya-dlya-detej",date:"razvlecheniya-dlya-vzroslyh",games:"razvlecheniya-dlya-vzroslyh"};
+const SURVEY = EN?{newyear:"en/entertainment",camp:"en/kidsentertainment",sportev:"en/sport",sport:"en/sport",weekend:"en/kidsentertainment",concert:"en/entertainment",places:"en/entertainment",food:"en/entertainment",master:"en/entertainment",hobby:"en/entertainment",expo:"en/entertainment",date:"en/entertainment",games:"en/entertainment"}:{newyear:"razvlecheniya-dlya-vzroslyh",camp:"razvlecheniya-dlya-detej",sportev:"sport",concert:"razvlecheniya-dlya-vzroslyh",places:"razvlecheniya-dlya-vzroslyh",food:"razvlecheniya-dlya-vzroslyh",sport:"sport",master:"razvlecheniya-dlya-vzroslyh",hobby:"razvlecheniya-dlya-vzroslyh",expo:"razvlecheniya-dlya-vzroslyh",weekend:"razvlecheniya-dlya-detej",date:"razvlecheniya-dlya-vzroslyh",games:"razvlecheniya-dlya-vzroslyh"};
 const AUDS = EN?{any:"All",kids:"With kids",adults:"Adults"}:{any:"Все",kids:"С детьми",adults:"Взрослым"};
 const MON = EN?["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]:["янв","фев","мар","апр","мая","июн","июл","авг","сен","окт","ноя","дек"];
 const WD = EN?["Sun","Mon","Tue","Wed","Thu","Fri","Sat"]:["вс","пн","вт","ср","чт","пт","сб"];
@@ -51,6 +54,7 @@ function tagsOf(e){const s=new Set(tagsRaw(e)); if(NY_OFF) s.delete("newyear"); 
 function passFilters(e,{cat=true}={}){
   if(cat && state.cat && !tagsOf(e).has(state.cat)) return false;
   if(cat && (state.cat==="sport"||state.cat==="sportev") && state.sub && e.sub!==state.sub) return false;
+  if(cat && state.cat==="food" && state.sub && e.fs!==state.sub) return false;
   if(state.aud==="kids" && !(e.aud==="kids"||e.aud==="all")) return false;
   if(state.aud==="adults" && !(e.aud==="adults"||e.aud==="all")) return false;
   if(state.city==="dubai" && e.city!=="Дубай") return false;
@@ -83,7 +87,7 @@ function card(e,a){
   return `<article class="item" data-id="${esc(e.id)}"><div class="date">${dateCell(e,a)}</div><div style="min-width:0">
     <h3>${esc(e.ti)}</h3><div class="meta">${esc(e.pl)}${e.city&&!String(e.pl).includes(e.city)&&!String(e.pl).includes(cityName(e.city))?" · "+esc(cityName(e.city)):""}</div>
     <p>${esc(e.sm)}</p>
-    <div class="tags">${[...tagsOf(e)].map(c=>`<span class="tag">${c==="sport"&&e.sub&&SUBS[e.sub]?SUBS[e.sub]:CATS[c]}</span>`).join("")}<span class="tag">${audT}</span>${e.pr?`<span class="tag price">${esc(e.pr)}</span>`:""}</div>
+    <div class="tags">${[...tagsOf(e)].map(c=>`<span class="tag">${c==="sport"&&e.sub&&SUBS[e.sub]?SUBS[e.sub]:c==="food"&&e.fs&&FSUBS[e.fs]?CATS[c]+": "+FSUBS[e.fs]:CATS[c]}</span>`).join("")}<span class="tag">${audT}</span>${e.pr?`<span class="tag price">${esc(e.pr)}</span>`:""}</div>
     <div class="links">${links.join("")}</div>${(EDITOR&&(edOn||view!=="site"))?editor(e):""}</div></article>`;
 }
 
@@ -91,7 +95,8 @@ function editor(e){
   const id=esc(e.id);
   const tg=tagsRaw(e);
   const chips=Object.keys(CATS).map(k=>`<button class="chip" data-act="cat" data-id="${id}" data-c="${k}" aria-pressed="${tg.includes(k)}">${CATS[k]}</button>`).join("")
-    + ((tg.includes("sport")||tg.includes("sportev"))?`<select aria-label="Вид спорта" data-act="f" data-f="sub" data-id="${id}">${Object.entries(SUBS).map(([k,v])=>`<option value="${k}"${(e.sub||"other")===k?" selected":""}>${v}</option>`).join("")}</select>`:"");
+    + ((tg.includes("sport")||tg.includes("sportev"))?`<select aria-label="Вид спорта" data-act="f" data-f="sub" data-id="${id}">${Object.entries(SUBS).map(([k,v])=>`<option value="${k}"${(e.sub||"other")===k?" selected":""}>${v}</option>`).join("")}</select>`:"")
+    + (tg.includes("food")?`<select aria-label="Где поесть" data-act="f" data-f="fs" data-id="${id}">${Object.entries(FSUBS).map(([k,v])=>`<option value="${k}"${(e.fs||"promo")===k?" selected":""}>${v}</option>`).join("")}</select>`:"");
   const st=e.status||"approved";
   const acts = st==="approved" ? `<button class="btn no" data-act="status" data-id="${id}" data-s="rejected">Снять с сайта</button>`
     : st==="pending" ? `<button class="btn ok" data-act="status" data-id="${id}" data-s="approved">Опубликовать</button><button class="btn no" data-act="status" data-id="${id}" data-s="rejected">Отклонить</button>`
@@ -117,7 +122,7 @@ function save(id,patch){
 function onEdit(ev){
   const t=ev.target.closest("[data-act]"); if(!t||!EDITOR) return;
   const id=t.dataset.id, it=ITEMS.find(x=>x.id===id); if(!it) return;
-  if(ev.type==="click"&&t.dataset.act==="cat"){const c=t.dataset.c, cur=tagsRaw(it); let cs=cur.includes(c)?cur.filter(x=>x!==c):[...cur,c]; if(!cs.length) return; const p={tags:cs}; if((c==="sport"||c==="sportev")&&cs.includes(c)&&!it.sub) p.sub="other"; save(id,p);}
+  if(ev.type==="click"&&t.dataset.act==="cat"){const c=t.dataset.c, cur=tagsRaw(it); let cs=cur.includes(c)?cur.filter(x=>x!==c):[...cur,c]; if(!cs.length) return; const p={tags:cs}; if((c==="sport"||c==="sportev")&&cs.includes(c)&&!it.sub) p.sub="other"; if(c==="food"&&cs.includes(c)&&!it.fs) p.fs="promo"; save(id,p);}
   if(ev.type==="click"&&t.dataset.act==="status") save(id,{status:t.dataset.s});
   if(ev.type==="change"&&t.dataset.act==="f"){const v=t.value.trim(); if(t.dataset.f==="ti"&&!v) return; save(id,{[t.dataset.f]:v});}
 }
@@ -145,10 +150,10 @@ function render(){
   const inWin = ITEMS.filter(e=>(e.status||"approved")==="approved" && matches(e,a,b));
   // счётчики категорий по текущему окну и прочим фильтрам
   const base = inWin.filter(e=>passFilters(e,{cat:false}));
-  const cnt={}, scnt={}; base.forEach(e=>{const t=tagsOf(e); t.forEach(c=>cnt[c]=(cnt[c]||0)+1); if(state.cat&&t.has(state.cat)){const k=e.sub||"other"; scnt[k]=(scnt[k]||0)+1;}});
+  const cnt={}, scnt={}; base.forEach(e=>{const t=tagsOf(e); t.forEach(c=>cnt[c]=(cnt[c]||0)+1); if(state.cat&&t.has(state.cat)){const k=state.cat==="food"?(e.fs||"promo"):(e.sub||"other"); scnt[k]=(scnt[k]||0)+1;}});
   document.getElementById("cats").innerHTML = `<button class="chip" data-cat="" aria-pressed="${!state.cat}">${T("Все","All")}</button>` + Object.keys(CATS).filter(k=>cnt[k]||state.cat===k).map(k=>`<button class="chip" data-cat="${k}" aria-pressed="${state.cat===k}">${CATS[k]}<span class="n">${cnt[k]||0}</span></button>`).join("");
-  document.getElementById("subRow").hidden = !(state.cat==="sport"||state.cat==="sportev");
-  document.getElementById("subs").innerHTML = `<button class="chip" data-sub="" aria-pressed="${!state.sub}">${T("Все виды","All sports")}</button>` + Object.keys(SUBS).filter(k=>scnt[k]||state.sub===k).map(k=>`<button class="chip" data-sub="${k}" aria-pressed="${state.sub===k}">${SUBS[k]}<span class="n">${scnt[k]||0}</span></button>`).join("");
+  document.getElementById("subRow").hidden = !hasSub(state.cat); {const l=document.querySelector("#subRow .lbl"); if(l) l.textContent = state.cat==="food"?T("Что ищете","Looking for"):T("Вид спорта","Sport");}
+  document.getElementById("subs").innerHTML = `<button class="chip" data-sub="" aria-pressed="${!state.sub}">${state.cat==="food"?T("Всё","All"):T("Все виды","All sports")}</button>` + Object.keys(SUBOF(state.cat)).filter(k=>scnt[k]||state.sub===k).map(k=>`<button class="chip" data-sub="${k}" aria-pressed="${state.sub===k}">${SUBOF(state.cat)[k]}<span class="n">${scnt[k]||0}</span></button>`).join("");
   document.getElementById("auds").innerHTML = Object.entries(AUDS).map(([k,v])=>`<button class="chip" data-aud="${k}" aria-pressed="${state.aud===k}">${v}</button>`).join("");
   document.getElementById("cities").innerHTML = [["all",T("Все","All")],["dubai",T("Дубай","Dubai")],["ad",T("Абу-Даби","Abu Dhabi")],["other",T("Другие эмираты","Other emirates")]].map(([k,v])=>`<button class="chip" data-city="${k}" aria-pressed="${state.city===k}">${v}</button>`).join("");
   const shown = inWin.filter(passFilters);
