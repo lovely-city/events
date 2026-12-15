@@ -126,7 +126,7 @@ function editor(e){
   const tg=tagsRaw(e);
   const chips=Object.keys(CATS).map(k=>`<button class="chip" data-act="cat" data-id="${id}" data-c="${k}" aria-pressed="${tg.includes(k)}">${CATS[k]}</button>`).join("")
     + ((tg.includes("sport")||tg.includes("sportev"))?`<select aria-label="Вид спорта" data-act="f" data-f="sub" data-id="${id}">${Object.entries(SUBS).map(([k,v])=>`<option value="${k}"${(e.sub||"other")===k?" selected":""}>${v}</option>`).join("")}</select>`:"")
-    + (tg.includes("food")?`<div style="flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:4px"><span style="font-size:12px;opacity:.7">Где поесть:</span>${Object.entries(FSUBS).map(([k,v])=>`<button class="chip" data-act="fs" data-id="${id}" data-v="${k}" aria-pressed="${(e.fs||"promo")===k}">${v}</button>`).join("")}</div>`:"");
+    + (tg.includes("food")?`<div style="flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:4px"><span style="font-size:12px;opacity:.7">Где поесть:</span>${Object.entries(FSUBS).map(([k,v])=>`<button class="chip" data-act="fs" data-id="${id}" data-v="${k}" aria-pressed="${e.fs===k}">${v}</button>`).join("")}</div>`:"");
   const st=e.status||"approved";
   const acts = st==="approved" ? `<button class="btn no" data-act="status" data-id="${id}" data-s="rejected">Снять с сайта</button>`
     : st==="pending" ? `<button class="btn ok" data-act="status" data-id="${id}" data-s="approved">Опубликовать</button><button class="btn no" data-act="status" data-id="${id}" data-s="rejected">Отклонить</button>`
@@ -153,8 +153,8 @@ function save(id,patch){
 function onEdit(ev){
   const t=ev.target.closest("[data-act]"); if(!t||!EDITOR) return;
   const id=t.dataset.id, it=ITEMS.find(x=>x.id===id); if(!it) return;
-  if(ev.type==="click"&&t.dataset.act==="cat"){const c=t.dataset.c, cur=tagsRaw(it); let cs=cur.includes(c)?cur.filter(x=>x!==c):[...cur,c]; if(!cs.length) return; const p={tags:cs}; if((c==="sport"||c==="sportev")&&cs.includes(c)&&!it.sub) p.sub="other"; if(c==="food"&&cs.includes(c)&&!it.fs) p.fs="promo"; save(id,p);}
-  if(ev.type==="click"&&t.dataset.act==="fs") save(id,{fs:t.dataset.v});
+  if(ev.type==="click"&&t.dataset.act==="cat"){const c=t.dataset.c, cur=tagsRaw(it); let cs=cur.includes(c)?cur.filter(x=>x!==c):[...cur,c]; if(!cs.length) return; const p={tags:cs}; if((c==="sport"||c==="sportev")&&cs.includes(c)&&!it.sub) p.sub="other"; save(id,p);}
+  if(ev.type==="click"&&t.dataset.act==="fs") save(id,{fs:it.fs===t.dataset.v?"":t.dataset.v});
   if(ev.type==="click"&&t.dataset.act==="status") save(id,{status:t.dataset.s});
   if(ev.type==="change"&&t.dataset.act==="f"){const v=t.value.trim(); if(t.dataset.f==="ti"&&!v) return; save(id,{[t.dataset.f]:v});}
 }
@@ -182,7 +182,7 @@ function render(){
   const inWin = ITEMS.filter(e=>(e.status||"approved")==="approved" && matches(e,a,b));
   // счётчики категорий по текущему окну и прочим фильтрам
   const base = inWin.filter(e=>passFilters(e,{cat:false}));
-  const cnt={}, scnt={}; base.forEach(e=>{const t=tagsOf(e); t.forEach(c=>cnt[c]=(cnt[c]||0)+1); if(state.cat&&t.has(state.cat)){const k=state.cat==="food"?(e.fs||"promo"):(e.sub||"other"); scnt[k]=(scnt[k]||0)+1;}});
+  const cnt={}, scnt={}; base.forEach(e=>{const t=tagsOf(e); t.forEach(c=>cnt[c]=(cnt[c]||0)+1); if(state.cat&&t.has(state.cat)){const k=state.cat==="food"?(e.fs||""):(e.sub||"other"); if(k) scnt[k]=(scnt[k]||0)+1;}});
   document.getElementById("cats").innerHTML = `<button class="chip" data-cat="" aria-pressed="${!state.cat}">${T("Все","All")}</button>` + Object.keys(CATS).filter(k=>cnt[k]||state.cat===k).map(k=>`<button class="chip" data-cat="${k}" aria-pressed="${state.cat===k}">${CATS[k]}<span class="n">${cnt[k]||0}</span></button>`).join("");
   document.getElementById("subRow").hidden = !hasSub(state.cat); {const l=document.querySelector("#subRow .lbl"); if(l) l.textContent = state.cat==="food"?T("Что ищете","Looking for"):T("Вид спорта","Sport");}
   document.getElementById("subs").innerHTML = `<button class="chip" data-sub="" aria-pressed="${!state.sub}">${state.cat==="food"?T("Всё","All"):T("Все виды","All sports")}</button>` + Object.keys(SUBOF(state.cat)).filter(k=>scnt[k]||state.sub===k).map(k=>`<button class="chip" data-sub="${k}" aria-pressed="${state.sub===k}">${SUBOF(state.cat)[k]}<span class="n">${scnt[k]||0}</span></button>`).join("");
