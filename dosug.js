@@ -126,7 +126,7 @@ function editor(e){
   const tg=tagsRaw(e);
   const chips=Object.keys(CATS).map(k=>`<button class="chip" data-act="cat" data-id="${id}" data-c="${k}" aria-pressed="${tg.includes(k)}">${CATS[k]}</button>`).join("")
     + ((tg.includes("sport")||tg.includes("sportev"))?`<select aria-label="Вид спорта" data-act="f" data-f="sub" data-id="${id}">${Object.entries(SUBS).map(([k,v])=>`<option value="${k}"${(e.sub||"other")===k?" selected":""}>${v}</option>`).join("")}</select>`:"")
-    + (tg.includes("food")?`<select aria-label="Где поесть" data-act="f" data-f="fs" data-id="${id}">${Object.entries(FSUBS).map(([k,v])=>`<option value="${k}"${(e.fs||"promo")===k?" selected":""}>${v}</option>`).join("")}</select>`:"");
+    + (tg.includes("food")?`<div style="flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:4px"><span style="font-size:12px;opacity:.7">Где поесть:</span>${Object.entries(FSUBS).map(([k,v])=>`<button class="chip" data-act="fs" data-id="${id}" data-v="${k}" aria-pressed="${(e.fs||"promo")===k}">${v}</button>`).join("")}</div>`:"");
   const st=e.status||"approved";
   const acts = st==="approved" ? `<button class="btn no" data-act="status" data-id="${id}" data-s="rejected">Снять с сайта</button>`
     : st==="pending" ? `<button class="btn ok" data-act="status" data-id="${id}" data-s="approved">Опубликовать</button><button class="btn no" data-act="status" data-id="${id}" data-s="rejected">Отклонить</button>`
@@ -154,6 +154,7 @@ function onEdit(ev){
   const t=ev.target.closest("[data-act]"); if(!t||!EDITOR) return;
   const id=t.dataset.id, it=ITEMS.find(x=>x.id===id); if(!it) return;
   if(ev.type==="click"&&t.dataset.act==="cat"){const c=t.dataset.c, cur=tagsRaw(it); let cs=cur.includes(c)?cur.filter(x=>x!==c):[...cur,c]; if(!cs.length) return; const p={tags:cs}; if((c==="sport"||c==="sportev")&&cs.includes(c)&&!it.sub) p.sub="other"; if(c==="food"&&cs.includes(c)&&!it.fs) p.fs="promo"; save(id,p);}
+  if(ev.type==="click"&&t.dataset.act==="fs") save(id,{fs:t.dataset.v});
   if(ev.type==="click"&&t.dataset.act==="status") save(id,{status:t.dataset.s});
   if(ev.type==="change"&&t.dataset.act==="f"){const v=t.value.trim(); if(t.dataset.f==="ti"&&!v) return; save(id,{[t.dataset.f]:v});}
 }
