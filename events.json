@@ -5809,10 +5809,10 @@
 "en": "2027-01-30",
 "id": "tg-dubaitop777-9606",
 "p": 9606,
-"pl": "JLT Park, за кластером Q; по субботам",
-"pr": "бесплатно",
+"pl": "JLT Park, за кластером Q; сб 19:30",
+"pr": "бесплатно; место у экрана — 30 AED",
 "s": "dubaitop777",
-"sm": "Каждую субботу фильмы и мультфильмы на большом экране, свободная рассадка: 21.11 «Головоломка 2», 28.11 «История игрушек», 5.12 «Марсианин», далее по расписанию до 30 января.",
+"sm": "Каждую субботу фильмы и мультфильмы на большом экране до 30 января. Можно прийти со своими пледами, стульями и закусками.",
 "src": "tg",
 "st": "2026-11-14",
 "status": "approved",
@@ -5822,9 +5822,9 @@
 "weekend",
 "places"
 ],
-"ti": "Бесплатное кино под открытым небом в JLT Park",
+"ti": "Cinema Under the Stars — бесплатное кино под открытым небом в JLT Park",
 "ty": "recurring",
-"u": "https://t.me/dubaitop777/9606",
+"u": "https://jlt.ae/calendar/cinema-under-the-stars",
 "wd": [
 6
 ]
@@ -7093,36 +7093,6 @@
 "status": "approved",
 "wd": [
 5
-]
-},
-{
-"id": "tg-dubaimap-15060",
-"ti": "Cinema Under the Stars в парке JLT по субботам",
-"st": "2026-11-28",
-"en": "2027-01-30",
-"pl": "JLT Park; сб 19:30",
-"pr": "бесплатно; место у экрана — 30 AED",
-"sm": "Кино под открытым небом: можно прийти со своими пледами, стульями и закусками. 28 ноября — «История игрушек».",
-"tags": [
-"weekend",
-"places"
-],
-"cats": [
-"kidsfun",
-"adults"
-],
-"aud": "all",
-"u": "https://jlt.ae/calendar/cinema-under-the-stars",
-"src": "tg",
-"s": "dubaimap",
-"p": 15060,
-"sub": null,
-"ty": "recurring",
-"city": "Дубай",
-"d": "2026-11-26",
-"status": "approved",
-"wd": [
-6
 ]
 },
 {
@@ -8447,32 +8417,6 @@
 "status": "approved"
 },
 {
-"id": "ig-dubai_calendar-DgfCg_5MARr",
-"ti": "Vittorio Grigolo — трибьют Фрэнку Синатре",
-"st": "2026-12-20",
-"en": "2026-12-20",
-"pl": "Dubai Opera",
-"pr": "",
-"sm": "Итальянский тенор исполнит песни Синатры.",
-"tags": [
-"concert",
-"weekend"
-],
-"cats": [
-"adults"
-],
-"aud": "adults",
-"u": "https://www.dubaicalendar.com/",
-"src": "ig",
-"s": "dubai_calendar",
-"p": "",
-"sub": null,
-"ty": "once",
-"city": "Дубай",
-"d": "2026-12-07",
-"status": "approved"
-},
-{
 "id": "mu-rally-crew-badminton-community",
 "ti": "Rally Crew — бадминтон по вторникам и средам",
 "st": "2026-12-08",
@@ -8679,6 +8623,7 @@
 "tags": [
 "concert",
 "date",
+"food",
 "places"
 ],
 "cats": [
@@ -8696,7 +8641,8 @@
 "status": "approved",
 "wd": [
 3
-]
+],
+"fs": "music"
 },
 {
 "id": "dc-arabic-calligraphy-dec-2026",
@@ -11348,36 +11294,6 @@
 "ti": "Minds of Lust в Gigi Rigolatto",
 "ty": "once",
 "u": "https://www.sevenrooms.com/reservations/gigirigolatto"
-},
-{
-"aud": "adults",
-"cats": [
-"adults"
-],
-"city": "Дубай",
-"d": "2026-12-15",
-"en": "2027-03-01",
-"fs": "music",
-"id": "dn-sips-serenata-cucina-wed",
-"p": "",
-"pl": "Cucina, Дубай; ср",
-"pr": "",
-"s": "",
-"sm": "Итальянский вечер с живой музыкой.",
-"src": "dn",
-"st": "2026-12-16",
-"status": "approved",
-"sub": null,
-"tags": [
-"food",
-"date"
-],
-"ti": "Sips & Serenata в Cucina по средам",
-"ty": "recurring",
-"u": "",
-"wd": [
-3
-]
 },
 {
 "aud": "adults",
