@@ -77,7 +77,7 @@ function matches(e,a,b){
 }
 function weekendWin(){const g=parse(TODAY).getUTCDay(); if(g===0) return [TODAY,TODAY]; const sat=add(TODAY,(6-g+7)%7); return [sat,add(sat,1)];}
 const NY_OFF=Date.now()>=new Date(2027,0,1).getTime();
-function tagsOf(e){const s=new Set(tagsRaw(e)); if(NY_OFF) s.delete("newyear"); if(e.ty!=="venue"){const [a,b]=weekendWin(); if(matches(e,a,b)) s.add("weekend");} return s;}
+function tagsOf(e){const s=new Set(tagsRaw(e)); if(NY_OFF) s.delete("newyear"); if(e.ty!=="venue"&&!s.has("camp")){const [a,b]=weekendWin(); if(matches(e,a,b)) s.add("weekend");} return s;}
 const areaKeys = e => state.city==="other" ? [e.city] : areasOf(e);
 const areaLabel = k => state.city==="other" ? cityName(k) : (AREAS[k]||k);
 function passFilters(e,{cat=true,ar=true}={}){
