@@ -117,7 +117,7 @@ function card(e,a){
   return `<article class="item" data-id="${esc(e.id)}"><div class="date">${dateCell(e,a)}</div><div style="min-width:0">
     <h3>${esc(e.ti)}</h3><div class="meta">${esc(e.pl)}${e.city&&!String(e.pl).includes(e.city)&&!String(e.pl).includes(cityName(e.city))?" · "+esc(cityName(e.city)):""}</div>
     <p>${esc(e.sm)}</p>
-    <div class="tags">${[...tagsOf(e)].map(c=>`<span class="tag">${c==="sport"&&e.sub&&SUBS[e.sub]?SUBS[e.sub]:c==="food"&&e.fs&&FSUBS[e.fs]?CATS[c]+": "+FSUBS[e.fs]:CATS[c]}</span>`).join("")}<span class="tag">${audT}</span>${e.pr?`<span class="tag price">${esc(e.pr)}</span>`:""}</div>
+    ${EDITOR?`<div class="tags">${[...tagsOf(e)].map(c=>`<span class="tag">${c==="sport"&&e.sub&&SUBS[e.sub]?SUBS[e.sub]:c==="food"&&e.fs&&FSUBS[e.fs]?CATS[c]+": "+FSUBS[e.fs]:CATS[c]}</span>`).join("")}<span class="tag">${audT}</span>${e.pr?`<span class="tag price">${esc(e.pr)}</span>`:""}</div>`:(e.pr?`<div class="meta">${esc(e.pr)}</div>`:"")}
     <div class="links">${links.join("")}</div>${(EDITOR&&(edOn||view!=="site"))?editor(e):""}</div></article>`;
 }
 
