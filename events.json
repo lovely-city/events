@@ -6261,10 +6261,10 @@
 "en": "2026-12-20",
 "id": "tg-sysoevfmdubai-7847",
 "p": 7847,
-"pl": "Raj Mahal Theatre, Riverland, Dubai Parks and Resorts",
+"pl": "Raj Mahal Theatre, The World of Riverland, Dubai Parks and Resorts",
 "pr": "",
 "s": "sysoevfmdubai",
-"sm": "Рождественский мюзикл по фильму 2003 года.",
+"sm": "Семейный рождественский мюзикл по фильму «Эльф» 2003 года с артистами Вест-Энда.",
 "src": "tg",
 "st": "2026-12-12",
 "status": "approved",
@@ -11568,34 +11568,6 @@
 "ti": "HYBRDX — соревнования по гибридному фитнесу на Kite Beach",
 "ty": "range",
 "u": "https://www.instagram.com/dubai_calendar/"
-},
-{
-"aud": "all",
-"cats": [
-"kidsfun",
-"adults"
-],
-"city": "Дубай",
-"d": "2026-12-14",
-"en": "2026-12-20",
-"id": "ig-dubai_calendar-Dg7E1lEsKoU",
-"p": "",
-"pl": "Raj Mahal Theatre, The World of Riverland, Dubai Parks and Resorts",
-"pr": "",
-"s": "",
-"sm": "Семейный мюзикл по фильму «Эльф» с артистами Вест-Энда.",
-"src": "ig",
-"st": "2026-12-18",
-"status": "approved",
-"sub": null,
-"tags": [
-"newyear",
-"concert",
-"weekend"
-],
-"ti": "Elf The Musical в Raj Mahal Theatre",
-"ty": "range",
-"u": "https://dubai.platinumlist.net/event-tickets/109282/elf-the-musical-at-the-world-of-riverland-raj-mahal-theatre"
 },
 {
 "aud": "adults",
