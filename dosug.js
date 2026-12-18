@@ -48,7 +48,7 @@ const AUDS = EN?{any:"All",kids:"With kids",adults:"Adults"}:{any:"Все",kids:
 const MON = EN?["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]:["янв","фев","мар","апр","мая","июн","июл","авг","сен","окт","ноя","дек"];
 const WD = EN?["Sun","Mon","Tue","Wed","Thu","Fri","Sat"]:["вс","пн","вт","ср","чт","пт","сб"];
 const state = {w:"weekend", cat:null, sub:null, ar:null, aud:"any", city:"all", q:"", d1:"", d2:""};
-try{const s=JSON.parse(localStorage.getItem("leisure-f")||"null"); if(s){state.w=s.w||state.w; state.aud=s.aud||"any"; state.city=s.city||"all";}}catch(e){}
+try{const s=JSON.parse(localStorage.getItem("leisure-f")||"null"); if(s){state.w=s.w||state.w; state.aud=s.aud||"any"; state.city=s.city||"all"; if(state.city==="other") state.city="all";}}catch(e){}
 
 const iso = d => d.toISOString().slice(0,10);
 const parse = s => new Date(s+"T00:00:00Z");
@@ -89,7 +89,7 @@ function passFilters(e,{cat=true,ar=true}={}){
   if(state.aud==="adults" && !(e.aud==="adults"||e.aud==="all")) return false;
   if(state.city==="dubai" && e.city!=="Дубай") return false;
   if(state.city==="ad" && e.city!=="Абу-Даби") return false;
-  if(state.city==="other" && (e.city==="Дубай"||e.city==="Абу-Даби")) return false;
+  if(state.city==="sharjah" && e.city!=="Шарджа") return false;
   if(ar && state.ar && state.city!=="all" && !areaKeys(e).includes(state.ar)) return false;
   if(state.q){const h=(e.ti+" "+e.pl+" "+e.sm+" "+e.city+" "+areasOf(e).map(k=>AREAS[k]).join(" ")).toLowerCase(); if(!h.includes(state.q)) return false;}
   return true;
@@ -188,7 +188,7 @@ function render(){
   document.getElementById("subRow").hidden = !hasSub(state.cat) || (!Object.keys(scnt).length && !state.sub); {const l=document.querySelector("#subRow .lbl"); if(l) l.textContent = state.cat==="food"?T("Что ищете","Looking for"):T("Вид спорта","Sport");}
   document.getElementById("subs").innerHTML = `<button class="chip" data-sub="" aria-pressed="${!state.sub}">${state.cat==="food"?T("Всё","All"):T("Все виды","All sports")}</button>` + Object.keys(SUBOF(state.cat)).filter(k=>scnt[k]||state.sub===k).map(k=>`<button class="chip" data-sub="${k}" aria-pressed="${state.sub===k}">${SUBOF(state.cat)[k]}<span class="n">${scnt[k]||0}</span></button>`).join("");
   document.getElementById("auds").innerHTML = Object.entries(AUDS).map(([k,v])=>`<button class="chip" data-aud="${k}" aria-pressed="${state.aud===k}">${v}</button>`).join("");
-  document.getElementById("cities").innerHTML = [["all",T("Все","All")],["dubai",T("Дубай","Dubai")],["ad",T("Абу-Даби","Abu Dhabi")],["other",T("Другие эмираты","Other emirates")]].map(([k,v])=>`<button class="chip" data-city="${k}" aria-pressed="${state.city===k}">${v}</button>`).join("");
+  document.getElementById("cities").innerHTML = [["all",T("Все","All")],["dubai",T("Дубай","Dubai")],["ad",T("Абу-Даби","Abu Dhabi")],["sharjah",T("Шарджа","Sharjah")]].map(([k,v])=>`<button class="chip" data-city="${k}" aria-pressed="${state.city===k}">${v}</button>`).join("");
   {let r=document.getElementById("areaRow"); if(!r){const c=document.getElementById("cities"); r=document.createElement("div"); r.className="row"; r.id="areaRow"; r.innerHTML=`<span class="lbl">${T("Район","Area")}</span><div class="row" id="areas"></div>`; (c.closest(".filters > .row")||c.parentNode).insertAdjacentElement("afterend",r);}
    const acnt={}; if(state.city!=="all") inWin.filter(e=>passFilters(e,{ar:false})).forEach(e=>areaKeys(e).forEach(k=>acnt[k]=(acnt[k]||0)+1));
    const order = state.city==="dubai"?AREA_OF_CITY["Дубай"]:state.city==="ad"?AREA_OF_CITY["Абу-Даби"]:Object.keys(acnt).sort();
