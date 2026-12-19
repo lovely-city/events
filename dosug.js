@@ -79,6 +79,20 @@ function matches(e,a,b){
 function weekendWin(){const g=parse(TODAY).getUTCDay(); if(g===0) return [TODAY,TODAY]; const sat=add(TODAY,(6-g+7)%7); return [sat,add(sat,1)];}
 const NY_OFF=Date.now()>=new Date(2027,0,1).getTime();
 function tagsOf(e){const s=new Set(tagsRaw(e)); if(NY_OFF) s.delete("newyear"); return s;}
+const AREA_NAMES={marina:["Marina","JBR","JLT"],palm:["Palm Jumeirah"],downtown:["Downtown","DIFC","Business Bay"],jumeirah:["Jumeirah","Umm Suqeim"],barsha:["Al Quoz","Al Barsha"],old:["Deira","Bur Dubai","Creek"],east:["Mirdif","Festival City","Nad Al Sheba"],south:["Dubai Hills","JVC","Sports City"],outer:["Expo","Global Village"],hatta:["Hatta"],saadiyat:["Saadiyat"],yas:["Yas"],adcity:["Abu Dhabi City"],alain:["Al Ain"],dhafra:["Al Dhafra","Liwa"]};
+let AR_OPTS=[];
+function arShow(q){const L=document.getElementById("arList"); if(!L) return; q=(q||"").trim().toLowerCase();
+  const m=AR_OPTS.filter(o=>!q||o.n.toLowerCase().split(/[\s,]+/).concat([o.n.toLowerCase()]).some(w=>w.startsWith(q)));
+  L.innerHTML=m.length?m.map(o=>`<li class="chip" data-ar="${esc(o.k)}" data-arn="${esc(o.n)}" style="display:block;margin:0;border:0;border-radius:0;text-align:left;cursor:pointer">${esc(o.n)}${(AREA_NAMES[o.k]||[]).length>1?` <span style="opacity:.55;font-weight:400">· ${esc(AREAS[o.k])}</span>`:""}<span class="n">${o.c}</span></li>`).join(""):`<li style="padding:8px 14px;opacity:.6">${T("Ничего не найдено","No matches")}</li>`; L.hidden=false;}
+function arCombo(opts){AR_OPTS=opts; const box=document.getElementById("areas"); if(!box) return;
+  if(!document.getElementById("arInp")){box.innerHTML=`<div style="position:relative;display:inline-flex;gap:6px;align-items:center"><input id="arInp" type="text" autocomplete="off" placeholder="${T("Начните вводить район","Start typing an area")}" style="font:inherit;padding:8px 12px;border:1px solid #ddd;min-width:240px"><button type="button" class="chip" data-ar="" id="arClr" aria-label="${T("Сбросить район","Clear area")}">×</button><ul id="arList" hidden style="position:absolute;left:0;top:100%;z-index:30;background:#fff;border:1px solid #ddd;list-style:none;margin:4px 0 0;padding:4px 0;max-height:280px;overflow:auto;min-width:240px;box-shadow:0 4px 14px rgba(0,0,0,.08)"></ul></div>`;
+    const inp=document.getElementById("arInp");
+    inp.addEventListener("focus",()=>arShow(inp.value===(state.arName||"")?"":inp.value));
+    inp.addEventListener("input",()=>arShow(inp.value));
+    inp.addEventListener("keydown",ev=>{if(ev.key==="Enter"){const f=document.querySelector("#arList li[data-ar]"); if(f){ev.preventDefault(); f.click();}} if(ev.key==="Escape"){document.getElementById("arList").hidden=true; inp.blur();}});
+    inp.addEventListener("blur",()=>setTimeout(()=>{const L=document.getElementById("arList"); if(L) L.hidden=true; inp.value=state.arName||"";},180));}
+  const inp=document.getElementById("arInp"); if(document.activeElement!==inp) inp.value=state.ar?(state.arName||AREAS[state.ar]||""):"";
+  document.getElementById("arClr").hidden=!state.ar;}
 const areaKeys = e => state.city==="other" ? [e.city] : areasOf(e);
 const areaLabel = k => state.city==="other" ? cityName(k) : (AREAS[k]||k);
 function passFilters(e,{cat=true,ar=true}={}){
@@ -196,7 +210,7 @@ function render(){
    const order = state.city==="dubai"?AREA_OF_CITY["Дубай"]:state.city==="ad"?AREA_OF_CITY["Абу-Даби"]:Object.keys(acnt).sort();
    const keys = order.filter(k=>acnt[k]||state.ar===k);
    r.hidden = state.city==="all" || !keys.length;
-   document.getElementById("areas").innerHTML = `<button class="chip" data-ar="" aria-pressed="${!state.ar}">${state.city==="other"?T("Все эмираты","All emirates"):T("Все районы","All areas")}</button>` + keys.map(k=>`<button class="chip" data-ar="${esc(k)}" aria-pressed="${state.ar===k}">${esc(areaLabel(k))}<span class="n">${acnt[k]||0}</span></button>`).join("");}
+   arCombo(keys.flatMap(k=>(AREA_NAMES[k]||[areaLabel(k)]).map(n=>({n,k,c:acnt[k]||0}))));}
   const shown = inWin.filter(passFilters);
   const evs = shown.filter(e=>e.ty!=="venue").sort((x,y)=>{const xs=(x.st||"")<a?a:x.st, ys=(y.st||"")<a?a:y.st; return xs<ys?-1:xs>ys?1:(x.en||x.st||"").localeCompare(y.en||y.st||"");});
   const vns = shown.filter(e=>e.ty==="venue").sort((x,y)=>(y.st||y.d).localeCompare(x.st||x.d));
@@ -215,8 +229,8 @@ document.querySelector(".filters").addEventListener("click",ev=>{const t=ev.targ
   if(t.dataset.cat!==undefined){const k=t.dataset.cat||null; state.cat = state.cat===k?null:k; state.sub=null;}
   if(t.dataset.sub!==undefined){state.sub=t.dataset.sub||null;}
   if(t.dataset.aud) state.aud=t.dataset.aud;
-  if(t.dataset.city){ if(state.city!==t.dataset.city) state.ar=null; state.city=t.dataset.city; }
-  if(t.dataset.ar!==undefined) state.ar=t.dataset.ar||null;
+  if(t.dataset.city){ if(state.city!==t.dataset.city){ state.ar=null; state.arName=null; } state.city=t.dataset.city; }
+  if(t.dataset.ar!==undefined){ state.ar=t.dataset.ar||null; state.arName=t.dataset.arn||null; const L=document.getElementById("arList"); if(L) L.hidden=true; const i=document.getElementById("arInp"); if(i) i.blur(); }
   render();});
 const d1=document.getElementById("d1"), d2=document.getElementById("d2");
 d1.addEventListener("change",()=>{state.d1=d1.value; render();});
