@@ -71,7 +71,7 @@ function matches(e,a,b){
   if(e.ty==="venue") return (!e.st || e.st<=b) && (!e.en || e.en>=a);
   const st=e.st||"1900-01-01", en=e.en||(e.ty==="recurring"?FAR:st);
   if(st>b||en<a) return false;
-  if(e.ty!=="recurring") return true;
+  if(e.ty!=="recurring" && !(e.wd&&e.wd.length)) return true;
   let from = a>st?a:st, to = b<en?b:en, n=0;
   for(let d=from; d<=to && n<8; d=add(d,1), n++) if(e.wd.includes(parse(d).getUTCDay())) return true;
   return false;

@@ -22,7 +22,14 @@
 ],
 "ti": "Зимний лагерь Al Jalila Cultural Centre for Children",
 "ty": "range",
-"u": "https://dubaiculture.gov.ae/en/events/AJCCC-Winter-Camp---2026"
+"u": "https://dubaiculture.gov.ae/en/events/AJCCC-Winter-Camp---2026",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "aud": "kids",
@@ -47,7 +54,14 @@
 ],
 "ti": "Зимний лагерь Dubai Public Libraries",
 "ty": "range",
-"u": "https://dubaiculture.gov.ae/en/events/DPL-Winter-Camp---2026"
+"u": "https://dubaiculture.gov.ae/en/events/DPL-Winter-Camp---2026",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "aud": "adults",
@@ -1171,7 +1185,14 @@
 ],
 "ti": "Winter Game Lab — зимний лагерь Skill Kid",
 "ty": "range",
-"u": "https://www.instagram.com/skillkid.events/"
+"u": "https://www.instagram.com/skillkid.events/",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "aud": "adults",
@@ -7881,7 +7902,14 @@
 "ty": "range",
 "city": "Дубай",
 "d": "2026-12-07",
-"status": "approved"
+"status": "approved",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "id": "pl-mumiy-troll-at-the-agenda-dubai",
@@ -9497,7 +9525,14 @@
 "ty": "range",
 "city": "Дубай",
 "d": "2026-12-11",
-"status": "approved"
+"status": "approved",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "id": "tg-dubaidecode-3004-ellevate",
@@ -9523,7 +9558,14 @@
 "ty": "range",
 "city": "Дубай",
 "d": "2026-12-11",
-"status": "approved"
+"status": "approved",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "id": "tg-dubaidecode-3004-elite-football",
@@ -9549,7 +9591,14 @@
 "ty": "range",
 "city": "Дубай",
 "d": "2026-12-11",
-"status": "approved"
+"status": "approved",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "id": "tg-dubaidecode-3004-ism",
@@ -9575,7 +9624,14 @@
 "ty": "range",
 "city": "Дубай",
 "d": "2026-12-11",
-"status": "approved"
+"status": "approved",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "id": "tg-dubaidecode-3004-onze",
@@ -9601,7 +9657,13 @@
 "ty": "range",
 "city": "Дубай",
 "d": "2026-12-11",
-"status": "approved"
+"status": "approved",
+"wd": [
+1,
+2,
+3,
+4
+]
 },
 {
 "id": "tg-dubaidecode-3004-psg",
@@ -9627,7 +9689,14 @@
 "ty": "range",
 "city": "Дубай",
 "d": "2026-12-11",
-"status": "approved"
+"status": "approved",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "id": "tg-dubaidecode-3004-nba",
@@ -9653,7 +9722,14 @@
 "ty": "range",
 "city": "Дубай",
 "d": "2026-12-11",
-"status": "approved"
+"status": "approved",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "id": "tg-dubaidecode-3004-starsport",
@@ -9679,7 +9755,14 @@
 "ty": "range",
 "city": "Дубай",
 "d": "2026-12-11",
-"status": "approved"
+"status": "approved",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "id": "tg-dubaidecode-3004-elite-multi",
@@ -9705,7 +9788,14 @@
 "ty": "range",
 "city": "Дубай",
 "d": "2026-12-11",
-"status": "approved"
+"status": "approved",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "id": "tg-dubaidecode-3004-stryx",
@@ -9731,7 +9821,14 @@
 "ty": "range",
 "city": "Дубай",
 "d": "2026-12-11",
-"status": "approved"
+"status": "approved",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "id": "tg-dubaitop777-9762",
@@ -12006,7 +12103,14 @@
 ],
 "ti": "Elf Camp в Winter City — лагерь помощников Санты",
 "ty": "range",
-"u": "https://dubai.platinumlist.net/event-tickets/elf-camp-in-winter-city"
+"u": "https://dubai.platinumlist.net/event-tickets/elf-camp-in-winter-city",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "aud": "adults",
@@ -13261,7 +13365,14 @@
 ],
 "ti": "Зимний лагерь Abracadabra",
 "ty": "range",
-"u": "https://kidzapp.com/"
+"u": "https://kidzapp.com/",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "aud": "kids",
@@ -13286,7 +13397,14 @@
 ],
 "ti": "Зимний лагерь Air Maniax",
 "ty": "range",
-"u": "https://kidzapp.com/"
+"u": "https://kidzapp.com/",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "aud": "kids",
@@ -13311,7 +13429,14 @@
 ],
 "ti": "Зимний лагерь Black Bunny",
 "ty": "range",
-"u": "https://kidzapp.com/"
+"u": "https://kidzapp.com/",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "aud": "kids",
@@ -13362,7 +13487,14 @@
 ],
 "ti": "Зимний лагерь Dubai Circus School",
 "ty": "range",
-"u": "https://kidzapp.com/"
+"u": "https://kidzapp.com/",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "aud": "kids",
@@ -13387,7 +13519,14 @@
 ],
 "ti": "Expo City Camps — Winter Edition",
 "ty": "range",
-"u": "https://kidzapp.com/"
+"u": "https://kidzapp.com/",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "aud": "kids",
@@ -13412,7 +13551,14 @@
 ],
 "ti": "Зимний лагерь Kids HQ",
 "ty": "range",
-"u": "https://kidzapp.com/"
+"u": "https://kidzapp.com/",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "aud": "kids",
@@ -13437,7 +13583,14 @@
 ],
 "ti": "Little Explorers — три тематические недели",
 "ty": "range",
-"u": "https://kidzapp.com/"
+"u": "https://kidzapp.com/",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "aud": "kids",
@@ -13462,7 +13615,14 @@
 ],
 "ti": "Зимний лагерь Loco Bear",
 "ty": "range",
-"u": "https://kidzapp.com/"
+"u": "https://kidzapp.com/",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "aud": "kids",
@@ -13487,7 +13647,14 @@
 ],
 "ti": "Orange Wheels — Wheely’s Winter Studio",
 "ty": "range",
-"u": "https://kidzapp.com/"
+"u": "https://kidzapp.com/",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "aud": "kids",
@@ -13512,7 +13679,14 @@
 ],
 "ti": "Зимний лагерь Petit Paradis",
 "ty": "range",
-"u": "https://kidzapp.com/"
+"u": "https://kidzapp.com/",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "aud": "kids",
@@ -13537,7 +13711,14 @@
 ],
 "ti": "Зимний лагерь Ready Set Go!",
 "ty": "range",
-"u": "https://kidzapp.com/"
+"u": "https://kidzapp.com/",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "aud": "kids",
@@ -13562,7 +13743,14 @@
 ],
 "ti": "Story Time Chess — шахматный интенсив",
 "ty": "range",
-"u": "https://kidzapp.com/"
+"u": "https://kidzapp.com/",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "aud": "kids",
@@ -13587,7 +13775,14 @@
 ],
 "ti": "Зимний лагерь Street Maniax",
 "ty": "range",
-"u": "https://kidzapp.com/"
+"u": "https://kidzapp.com/",
+"wd": [
+1,
+2,
+3,
+4,
+5
+]
 },
 {
 "aud": "kids",
@@ -13612,7 +13807,13 @@
 ],
 "ti": "Зимний лагерь Switch Bowling",
 "ty": "range",
-"u": "https://kidzapp.com/"
+"u": "https://kidzapp.com/",
+"wd": [
+1,
+2,
+3,
+4
+]
 },
 {
 "aud": "all",
