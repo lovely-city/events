@@ -181,11 +181,12 @@ function render(){
   document.querySelectorAll(".seg").forEach(x=>x.setAttribute("aria-pressed",x.dataset.w===state.w));
   document.getElementById("rangeBox").hidden = state.w!=="custom";
   document.getElementById("span").textContent = b===FAR ? T(`с ${fmt(a)} и дальше`,`from ${fmt(a)} onwards`) : (a===b?`${fmt(a)}, ${wdOf(a)}`:`${fmtRange(a,b)} · ${wdOf(a)}–${wdOf(b)}`);
+  if(state.w==="weekend" && state.cat==="weekend") state.cat=null;
   const inWin = ITEMS.filter(e=>(e.status||"approved")==="approved" && matches(e,a,b));
   // счётчики категорий по текущему окну и прочим фильтрам
   const base = inWin.filter(e=>passFilters(e,{cat:false}));
   const cnt={}, scnt={}; base.forEach(e=>{const t=tagsOf(e); t.forEach(c=>cnt[c]=(cnt[c]||0)+1); if(state.cat&&t.has(state.cat)){const ks=state.cat==="food"?fsOf(e):[e.sub||"other"]; ks.forEach(k=>scnt[k]=(scnt[k]||0)+1);}});
-  document.getElementById("cats").innerHTML = `<button class="chip" data-cat="" aria-pressed="${!state.cat}">${T("Все","All")}</button>` + Object.keys(CATS).filter(k=>cnt[k]||state.cat===k).map(k=>`<button class="chip" data-cat="${k}" aria-pressed="${state.cat===k}">${CATS[k]}<span class="n">${cnt[k]||0}</span></button>`).join("");
+  document.getElementById("cats").innerHTML = `<button class="chip" data-cat="" aria-pressed="${!state.cat}">${T("Все","All")}</button>` + Object.keys(CATS).filter(k=>(cnt[k]||state.cat===k) && !(k==="weekend"&&state.w==="weekend")).map(k=>`<button class="chip" data-cat="${k}" aria-pressed="${state.cat===k}">${CATS[k]}<span class="n">${cnt[k]||0}</span></button>`).join("");
   document.getElementById("subRow").hidden = !hasSub(state.cat) || (!Object.keys(scnt).length && !state.sub); {const l=document.querySelector("#subRow .lbl"); if(l) l.textContent = state.cat==="food"?T("Что ищете","Looking for"):T("Вид спорта","Sport");}
   document.getElementById("subs").innerHTML = `<button class="chip" data-sub="" aria-pressed="${!state.sub}">${state.cat==="food"?T("Всё","All"):T("Все виды","All sports")}</button>` + Object.keys(SUBOF(state.cat)).filter(k=>scnt[k]||state.sub===k).map(k=>`<button class="chip" data-sub="${k}" aria-pressed="${state.sub===k}">${SUBOF(state.cat)[k]}<span class="n">${scnt[k]||0}</span></button>`).join("");
   document.getElementById("auds").innerHTML = Object.entries(AUDS).map(([k,v])=>`<button class="chip" data-aud="${k}" aria-pressed="${state.aud===k}">${v}</button>`).join("");
